@@ -1,0 +1,128 @@
+{
+ "schema": "alan/tupian/scenes@1",
+ "film": "09-保龄球馆尖叫女郎",
+ "era": "1988 American",
+ "style_suffix": "1988 film still, empty location with no people, 35mm Kodak color negative, fine grain, period-accurate production design, cinematic lighting, wide establishing composition, no text",
+ "negative": "people, faces, hands, text, watermark, modern cars, LED lighting, smartphone, CGI look, cartoon, oversaturated HDR",
+ "scenes": [
+  {
+   "id": "scene_bath",
+   "name": "姐妹会浴室",
+   "used_by": [
+    "S01",
+    "S02"
+   ],
+   "prompt": "1988 sorority house bathroom, empty: peach and mint ceramic tiles, thick steam, three shower stalls with frosted glass, tungsten sconce above a large mirror, wet floor with footprints, towels on hooks, half-used soap, warm humid air, wide establishing shot"
+  },
+  {
+   "id": "scene_dorm_window",
+   "name": "宿舍走廊窗外机位",
+   "used_by": [
+    "S03"
+   ],
+   "prompt": "dark 1980s dormitory corridor looking through a bathroom window from outside, wet glass and reflection, overgrown bushes, porch lamp glow, cracked paint on the frame, wooden handrail, shallow depth of field, voyeur framing"
+  },
+  {
+   "id": "scene_sorority_house",
+   "name": "姐妹会宿舍楼外观（可派生客厅）",
+   "used_by": [
+    "S11",
+    "S12a",
+    "S12b"
+   ],
+   "prompt": "1988 American sorority house exterior at night on a campus street: three-storey brick house, warm lit windows, white porch columns, autumn trees dropping leaves, parked 1980s sedans, porch lamp, distant streetlamp halo, wide angle"
+  },
+  {
+   "id": "scene_alley_ext",
+   "name": "保龄球馆外观",
+   "used_by": [
+    "S04",
+    "S06",
+    "S10a"
+   ],
+   "prompt": "suburban shopping-mall bowling alley exterior at night, 1988: dusty neon sign buzzing, weathered stucco facade, empty wet parking lot with sodium reflections, one flickering lamp, chain-link fence, cracked asphalt, cold teal shadows with warm neon"
+  },
+  {
+   "id": "scene_trophy_cabinet",
+   "name": "球馆大厅 · 奖杯柜",
+   "used_by": [
+    "S05",
+    "S07",
+    "S08"
+   ],
+   "prompt": "shabby 1980s bowling alley lobby: wood-panelled wall, glass trophy cabinet with faded trophies and a tarnished brass urn on the top shelf, cobwebs, dust, scuffed linoleum, rental shoes on shelves, dim fluorescent and a distant lane glow"
+  },
+  {
+   "id": "scene_livingroom",
+   "name": "姐妹会客厅",
+   "used_by": [
+    "S11"
+   ],
+   "prompt": "1980s sorority living room, empty: floral print sofa and armchairs, wood-panelled walls, two warm wall sconces, shag rug, crepe streamers and party decorations, vinyl record player on a sideboard, framed composite sorority photos, coffee table with paper cups, warm tungsten light, wide establishing shot"
+  },
+  {
+   "id": "scene_monitor_room",
+   "name": "监控室",
+   "used_by": [
+    "后段"
+   ],
+   "prompt": "1980s bowling alley back office monitor room: wall of CRT screens showing empty lanes, grey-green glow, metal desk with a mug and ashtray, coiled cables, filing cabinet, single desk lamp, cramped dim space"
+  },
+  {
+   "id": "scene_lanes",
+   "name": "保龄球馆 · 球道区",
+   "used_by": [
+    "S35",
+    "S36",
+    "S43",
+    "S44",
+    "S45",
+    "S46"
+   ],
+   "prompt": "1988 suburban bowling alley lane deck, empty: long polished maple lanes with dark oil-worn boards, ball return racks and house balls, pin decks at the far end with standing white pins, low upholstered scoring seats behind, acoustic drop ceiling with fluorescent tubes mixed with warm tungsten, blank signage panels with NO lettering"
+  },
+  {
+   "id": "scene_backroom",
+   "name": "保龄球馆 · 杂物间",
+   "used_by": [
+    "S35c",
+    "S47",
+    "S48"
+   ],
+   "prompt": "1988 bowling alley back storage room, empty: narrow cluttered closet with metal shelving stacked with cardboard boxes and shoe spray cans, mop bucket and broom in the corner, old grey locker with a half-open drawer, bare bulb on a cord, cracked concrete floor, faded paint, blank signage with NO lettering"
+  },
+  {
+   "id": "scene_office",
+   "name": "球馆后办公室",
+   "used_by": [
+    "S117",
+    "S118",
+    "S136"
+   ],
+   "prompt": "1988 bowling alley back office, empty: cramped room with an old wooden desk, rotary phone, overflowing ashtray, metal filing cabinet, coat rack with a cardigan, a wall calendar with NO lettering, dim green desk lamp, worn carpet, blank framed certificates with no readable text"
+  },
+  {
+   "id": "scene_bar",
+   "name": "球馆吧台",
+   "used_by": [
+    "S168",
+    "S169",
+    "S170",
+    "S171",
+    "S172",
+    "S173"
+   ],
+   "prompt": "1988 bowling alley bar counter, empty: long laminate bar with worn vinyl stools, back bar shelves of beer bottles and glasses, a cigarette machine, dim green bar light and one warm bulb, blank signage panels with NO lettering, ashtrays and coasters"
+  },
+  {
+   "id": "scene_parking",
+   "name": "球馆停车场",
+   "used_by": [
+    "S178",
+    "S183",
+    "S184"
+   ],
+   "prompt": "1988 bowling alley parking lot before dawn, empty: cracked asphalt with faded parking lines, a 1970s sedan parked under a sodium lamp, chain-link fence, low brick wall, deep blue pre-dawn sky, wet patches reflecting light, blank signage with NO lettering"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+  "shots": [
+    {
+      "id": "S01a",
+      "src": "keys/S01a.png",
+      "frames": 53,
+      "move": "push_in",
+      "seed": 11
+    },
+    {
+      "id": "S01b",
+      "src": "keys/S01b.png",
+      "frames": 54,
+      "move": "handheld",
+      "seed": 48
+    },
+    {
+      "id": "S01c",
+      "src": "keys/S01c.png",
+      "frames": 56,
+      "move": "handheld",
+      "seed": 85
+    },
+    {
+      "id": "S02",
+      "src": "keys/S02.png",
+      "frames": 76,
+      "move": "handheld",
+      "seed": 122
+    },
+    {
+      "id": "S03",
+      "src": "keys/S03.png",
+      "frames": 96,
+      "move": "pan_x",
+      "seed": 159
+    },
+    {
+      "id": "S04",
+      "src": "keys/S04.png",
+      "frames": 75,
+      "move": "handheld",
+      "seed": 196
+    },
+    {
+      "id": "S05",
+      "src": "keys/S05.png",
+      "frames": 62,
+      "move": "handheld",
+      "seed": 233
+    },
+    {
+      "id": "S06",
+      "src": "keys/S06.png",
+      "frames": 100,
+      "move": "push_in",
+      "seed": 270
+    },
+    {
+      "id": "S07",
+      "src": "keys/S07.png",
+      "frames": 82,
+      "move": "pan_x",
+      "seed": 307
+    },
+    {
+      "id": "S08a",
+      "src": "keys/S08a.png",
+      "frames": 54,
+      "move": "handheld",
+      "seed": 344
+    },
+    {
+      "id": "S08b",
+      "src": "keys/S08b.png",
+      "frames": 54,
+      "move": "push_in",
+      "seed": 381
+    },
+    {
+      "id": "S09",
+      "src": "keys/S09.png",
+      "frames": 72,
+      "move": "handheld",
+      "seed": 418
+    },
+    {
+      "id": "S10",
+      "src": "keys/S10.png",
+      "frames": 82,
+      "move": "push_in",
+      "seed": 455
+    },
+    {
+      "id": "S11",
+      "src": "keys/S11.png",
+      "frames": 97,
+      "move": "push_in",
+      "seed": 492
+    },
+    {
+      "id": "S12a",
+      "src": "keys/S12a.png",
+      "frames": 62,
+      "move": "push_in",
+      "seed": 529
+    },
+    {
+      "id": "S12b",
+      "src": "keys/S12b.png",
+      "frames": 61,
+      "move": "handheld",
+      "seed": 566
+    },
+    {
+      "id": "S13a",
+      "src": "keys/S13a.png",
+      "frames": 53,
+      "move": "push_in",
+      "seed": 603
+    },
+    {
+      "id": "S13b",
+      "src": "keys/S13b.png",
+      "frames": 53,
+      "move": "push_in",
+      "seed": 640
+    },
+    {
+      "id": "S14",
+      "src": "keys/S14.png",
+      "frames": 49,
+      "move": "push_in",
+      "seed": 677
+    },
+    {
+      "id": "S15",
+      "src": "keys/S15.png",
+      "frames": 67,
+      "move": "handheld",
+      "seed": 714
+    },
+    {
+      "id": "S16",
+      "src": "keys/S16.png",
+      "frames": 88,
+      "move": "push_in",
+      "seed": 751
+    },
+    {
+      "id": "S17",
+      "src": "keys/S17.png",
+      "frames": 91,
+      "move": "push_in",
+      "seed": 788
+    },
+    {
+      "id": "S18",
+      "src": "keys/S18.png",
+      "frames": 53,
+      "move": "handheld",
+      "seed": 825
+    },
+    {
+      "id": "S19",
+      "src": "keys/S19.png",
+      "frames": 90,
+      "move": "push_in",
+      "seed": 862
+    },
+    {
+      "id": "S20",
+      "src": "keys/S20.png",
+      "frames": 85,
+      "move": "push_in",
+      "seed": 899
+    },
+    {
+      "id": "S21a",
+      "src": "keys/S21a.png",
+      "frames": 55,
+      "move": "handheld",
+      "seed": 936
+    },
+    {
+      "id": "S21b",
+      "src": "keys/S21b.png",
+      "frames": 58,
+      "move": "push_in",
+      "seed": 973
+    },
+    {
+      "id": "S22",
+      "src": "keys/S22.png",
+      "frames": 80,
+      "move": "pan_x",
+      "seed": 1010
+    },
+    {
+      "id": "S23",
+      "src": "keys/S23.png",
+      "frames": 75,
+      "move": "push_in",
+      "seed": 1047
+    },
+    {
+      "id": "S24",
+      "src": "keys/S24.png",
+      "frames": 93,
+      "move": "push_in",
+      "seed": 1084
+    },
+    {
+      "id": "S25",
+      "src": "keys/S25.png",
+      "frames": 64,
+      "move": "push_in",
+      "seed": 1121
+    },
+    {
+      "id": "S26",
+      "src": "keys/S26.png",
+      "frames": 29,
+      "move": "push_in",
+      "seed": 1158
+    }
+  ]
+}
