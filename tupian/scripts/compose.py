@@ -103,6 +103,8 @@ def main():
     ap.add_argument("--wear-png", default=str(ROOT / "assets" / "film_wear.png"))
     ap.add_argument("--bgm", default=str(ROOT / "assets" / "bgm" / "铅黄 悲伤 Spirit_of_the_Dead.mp3"))
     ap.add_argument("--bgm-vol", type=float, default=0.22)
+    ap.add_argument("--sfx", default="", help="音效轨 wav，默认 <段>/sfx.wav，存在即混入")
+    ap.add_argument("--sfx-vol", type=float, default=0.55)
     ap.add_argument("--no-subs", action="store_true")
     ap.add_argument("--suffix", default="",
                     help="版本后缀，如 _douyin：读 {项目}_silent{suffix}.mp4，写 {项目}_1080p24{suffix}.mp4")
@@ -183,24 +185,40 @@ def main():
     af = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[vo]"
     bgm = Path(a.bgm)
     use_bgm = bgm.exists() and a.bgm_vol > 0
+    sfx = Path(a.sfx) if a.sfx else (proj / "sfx.wav")
+    use_sfx = sfx.exists() and a.sfx_vol > 0
     wear_png = Path(a.wear_png)
     use_wear = wear_png.exists() and not a.no_wear
 
     inputs = [ffmpeg_bin(), "-y", "-i", str(silent), "-ss", f"{a.t0:.3f}", "-t", f"{seg:.3f}", "-i", str(voice)]
-    wi = None
+    wi = bi = si = None
+    nxt = 2
     if use_wear:
-        wi = 2
+        wi = nxt; nxt += 1
         inputs += ["-loop", "1", "-framerate", "24", "-i", str(wear_png)]
     if use_bgm:
-        bi = 3 if use_wear else 2
+        bi = nxt; nxt += 1
         inputs += ["-stream_loop", "-1", "-i", str(bgm)]
+    if use_sfx:
+        si = nxt; nxt += 1
+        inputs += ["-i", str(sfx)]
+
+    labels, tail = ["[vo]"], f"loudnorm=I=-14:TP=-2.0:LRA=11,volume=0.6dB,alimiter=limit=0.80:level=false[a]"
+    if use_bgm:
         fade_out = max(0.0, seg - 2.0)
         af += (f";[{bi}:a]atrim=0:{seg:.3f},asetpts=N/SR/TB,volume={a.bgm_vol},"
-               f"afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2,aresample=48000[bg]"
-               f";[vo][bg]amix=inputs=2:duration=first:normalize=0[a]")
+               f"afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2,aresample=48000[bg]")
+        labels.append("[bg]")
         print(f"BGM: {bgm.name} vol={a.bgm_vol}")
+    if use_sfx:
+        af += (f";[{si}:a]atrim=0:{seg:.3f},asetpts=N/SR/TB,volume={a.sfx_vol},"
+               f"afade=t=in:d=0.3,afade=t=out:st={max(0.0, seg - 0.6):.2f}:d=0.6,aresample=48000[sx]")
+        labels.append("[sx]")
+        print(f"SFX: {sfx.name} vol={a.sfx_vol}")
+    if len(labels) > 1:
+        af += (f";{''.join(labels)}amix=inputs={len(labels)}:duration=first:normalize=0,{tail}")
     else:
-        af = af.replace("[vo]", "[a]")
+        af += ";" + tail
 
     vchain = "[0:v]" + ",".join(vf) + "[v0]"
     cur = "[v0]"

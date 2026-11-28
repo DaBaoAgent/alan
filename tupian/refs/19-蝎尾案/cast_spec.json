@@ -1,0 +1,119 @@
+{
+ "schema": "alan/tupian/cast@1",
+ "film": "19-蝎尾案",
+ "appearance_policy": "legacy",
+ "era": "1971 Italian-Spanish giallo / London-Athens",
+ "style_suffix": "1971 giallo film still shot on Eastmancolor 35mm negative, warm amber highlights against muted teal-green shadows, low contrast, soft halation on practicals, visible organic grain, slight optical softness instead of digital sharpness, 1971 makeup: matte skin with visible pores, soft brown shading, thin arched brows, muted brick lipstick with no gloss, 1971 hair with volume at the crown and soft waves, practical tungsten key with cool sea or window fill, three-quarter angle, camera slightly behind and off the subject's face, subject caught mid-action rather than posing, gaze fixed on something outside the frame, nobody looking into the lens, half-body framing with environment visible behind, shallow depth of field, adult, period-accurate 1971 wardrobe, voluptuous figure with a pronounced S-curve, cinched waist and rounded hips, period dress following the body without exposing the chest, newly designed fictional face, no text",
+ "negative": "text, watermark, lettering, looking at camera, eye contact with lens, direct gaze, staring at viewer, posed portrait, fashion pose, studio backdrop, grey backdrop, modern clothing, modern hairstyle, sleek modern hair, glossy lips, contouring, instagram makeup, 2010s styling, digital sharpness, clean modern color grade, teal and orange blockbuster grade, airbrushed skin, flawless plastic skin, smartphone, CGI look, extra fingers, deformed hands, recognizable celebrity, real actor likeness, movie poster, cartoon, anime, oversaturated HDR, underage, child, minor, nudity, exposed breasts, lingerie, cleavage, deep v neckline, low-cut neckline, bare midriff, push-up bra",
+ "chars": [
+  {
+   "id": "houli",
+   "name": "侯丽",
+   "role": "老鲍的年轻妻子 / 百万保单受益人",
+   "look": "32 岁，浅金长发中分微卷披在肩上，黑色修身连衣裙外罩米色风衣，珍珠耳钉，唇色砖红，腰细胯圆但方领横切、领口严实；右耳后一颗小痣（识别点）",
+   "prompt": "a 32-year-old woman with shoulder-length pale-blonde hair parted in the middle and softly waved, a white satin camisole with thin shoulder straps and a straight high neckline running horizontally across the upper chest, the bust noticeably full and lifted but completely covered with absolutely no cleavage and no exposed chest, the camisole tucked into a black high-waisted pencil skirt that cinches the waist and follows the rounded hips, the beige trench coat open and pushed back off the shoulders so the waist and hips are clearly visible, pearl earrings, brick-red matte lips, a small mole behind her right ear, standing in a London insurance office holding a claim form, weight on one hip with the other hand resting at her waist, half-turned toward a clerk off-frame, cold window light on one cheek and warm desk lamp on the other, guarded bright eyes, candid unposed body language, framed from mid-thigh up with the waist and hips fully in frame, 1971 wardrobe, matte 1971 makeup, visible pores, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "made",
+   "name": "玛德",
+   "role": "保险公司老练调查员",
+   "look": "42 岁，深棕短发向后梳、鬓角微白，薄薄一撇髭，灰蓝眼睛，深灰三件套西装加深蓝领带，白衬衫银袖扣，左手无名指空着；左眉一道浅疤（识别点）",
+   "style_suffix": "average male build, flat-chested male torso, no S-curve, straight shoulders, 1971 menswear",
+   "prompt": "a 42-year-old man with dark-brown hair combed back, grey at the temples, a thin moustache, grey-blue eyes, charcoal three-piece suit with a navy tie, white shirt and plain silver cufflinks, a faint scar through the left eyebrow, standing in a hotel dining room with a folded newspaper under one arm, leaning slightly forward as he asks to share a table, warm chandelier light grazing his cheekbone, cool shadow under his jaw, watchful unreadable expression, 1971 tailoring with wide lapels, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "mimi",
+   "name": "幂幂",
+   "role": "雅典美女记者 / 玛德的搭档",
+   "look": "24 岁，金色长直发中分，白衬衫扎进高腰阔腿长裤，米色风衣，脖子上挂相机带，个子高挑腿长，右耳一只细金圈（识别点）",
+   "prompt": "a 24-year-old woman with long straight blonde hair parted in the middle, standing in a full side profile with her body turned ninety degrees to the camera, her hips and waist in profile, head turned slightly toward the frame edge with her eyes off-camera and not into the lens, a white shirt with the top two buttons undone and the collar open in a narrow V at the throat, the shirt tucked into high-waisted wide-leg trousers, the fabric drawn across a noticeably fuller bust that is mostly covered with no exposed breasts and no bra visible, the beige trench coat open and hanging off one shoulder, a camera strap around her neck, tall and long-legged, the high waist and tight shirt clearly outlining the cinched waist and rounded hips, a thin gold hoop in her right ear, in a 1971 newspaper office with files and a desk, hard afternoon sun through slats striping her profile and arm, candid unposed body language, framed from mid-thigh up with the waist and hips fully in frame, 1971 wardrobe, matte 1971 makeup, visible pores, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text",
+   "style_suffix": "1971 giallo film still shot on Eastmancolor 35mm negative, warm amber highlights against muted teal-green shadows, low contrast, soft halation on practicals, visible organic grain, slight optical softness instead of digital sharpness, 1971 makeup: matte skin with visible pores, soft brown shading, thin arched brows, muted brick lipstick with no gloss, 1971 hair with volume at the crown and soft waves, practical tungsten key with cool sea or window fill, full side profile, camera at a right angle to the body, weight on one hip, subject caught mid-action rather than posing, gaze fixed on something outside the frame, nobody looking into the lens, three-quarter body framing from mid-thigh up with waist and hips visible behind, shallow depth of field, adult, period-accurate 1971 wardrobe, voluptuous figure with a pronounced S-curve, cinched waist and rounded hips, period dress following the body without exposing the chest, newly designed fictional face, no text"
+  },
+  {
+   "id": "fake",
+   "name": "法克",
+   "role": "报社摄影记者 / 幂幂的同行",
+   "look": "26 岁，深棕卷发压到耳下，棕色灯芯绒夹克内搭灰绿高领衫，脖子上挂一台旧胶片相机，下颌浅胡茬，右手背一道旧伤（识别点）",
+   "style_suffix": "average male build, flat-chested male torso, no S-curve, straight shoulders, 1971 menswear",
+   "prompt": "a 26-year-old man with thick dark-brown curls reaching his ears, brown corduroy jacket over a muted green turtleneck, an old film camera hanging at his chest, light stubble, an old scar across the back of his right hand, kneeling on an apartment floor to pick something up, head turned toward a friend off-frame, warm lamp light from the left, soft expression, candid unposed, 1971 menswear, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "lara",
+   "name": "小拉",
+   "role": "老鲍的正牌情妇",
+   "look": "28 岁，黑发高高盘起，墨绿缎面连衣裙方领横切胸口、领口严实，金色大耳环，尖下巴，眼神锋利；左锁骨上一颗小痣（识别点）",
+   "prompt": "a 28-year-old woman with black hair swept into a high updo, an emerald satin dress with a straight one-line boat neckline lowered to sit below the collarbones, bare shoulders, the horizontal neckline showing a small modest amount of cleavage while the satin still covers the breasts fully, no exposed breasts and no nudity, the bust two sizes larger and very full under the satin, the dress cinched at the waist and following the rounded hips, large gold hoop earrings, sharp pointed chin, cold appraising eyes, a small mole on her left collarbone, walking into a hotel dining room with her chin lifted, gloved hand holding a small clutch, warm chandelier light on the satin, hard shadow behind her, 1971 glamour styling, matte 1971 makeup, visible pores, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text",
+   "negative_override": "text, watermark, lettering, looking at camera, eye contact with lens, direct gaze, staring at viewer, posed portrait, fashion pose, studio backdrop, grey backdrop, modern clothing, modern hairstyle, sleek modern hair, glossy lips, contouring, instagram makeup, 2010s styling, digital sharpness, clean modern color grade, teal and orange blockbuster grade, airbrushed skin, flawless plastic skin, smartphone, CGI look, extra fingers, deformed hands, recognizable celebrity, real actor likeness, movie poster, cartoon, anime, oversaturated HDR, underage, child, minor, nudity, exposed breasts, lingerie, topless, exposed nipples",
+   "style_suffix": "1971 giallo film still shot on Eastmancolor 35mm negative, warm amber highlights against muted teal-green shadows, low contrast, soft halation on practicals, visible organic grain, slight optical softness instead of digital sharpness, 1971 makeup: matte skin with visible pores, soft brown shading, thin arched brows, muted brick lipstick with no gloss, 1971 hair with volume at the crown and soft waves, practical tungsten key with cool sea or window fill, three-quarter angle, camera slightly behind and off the subject's face, subject caught mid-action rather than posing, gaze fixed on something outside the frame, nobody looking into the lens, half-body framing with environment visible behind, shallow depth of field, adult, period-accurate 1971 wardrobe, voluptuous figure with a pronounced S-curve, cinched waist and rounded hips, period dress following the body with a small amount of cleavage while the breasts stay covered, newly designed fictional face, no text"
+  },
+  {
+   "id": "dagezi",
+   "name": "大个子",
+   "role": "小拉身边的律师 / 打手",
+   "look": "40 岁，壮硕宽肩，平头，左眉骨一道旧疤，灰色西装绷在肩上，黑衬衫不系领带，手掌很大；左手小指少一截（识别点）",
+   "style_suffix": "heavy-set stocky male build, broad shoulders, flat-chested male torso, no S-curve, 1971 menswear",
+   "prompt": "a heavyset 40-year-old man with a broad build and a flat crop, an old scar over his left eyebrow, a grey suit strained across the shoulders, black shirt open at the collar without a tie, very large hands, the last joint of his left little finger missing, standing behind a woman's chair in a hotel dining room, half in shadow, jaw tight, eyes fixed on someone off-frame, 1971 menswear, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "xiaofei",
+   "name": "小菲",
+   "role": "侯丽的旧相好 / 瘾君子",
+   "look": "35 岁，消瘦，深棕长发油腻地垂到领口，旧卡其风衣脏了边，衬衫领子发灰，眼窝凹陷，手指发抖；右颧骨一道抓痕（识别点）",
+   "style_suffix": "thin gaunt male build, flat-chested male torso, no S-curve, hunched shoulders, 1971 menswear",
+   "prompt": "a gaunt 35-year-old man with long greasy dark-brown hair hanging past his collar, a stained khaki trench coat, grey-collared shirt, sunken eye sockets, trembling fingers holding a folded letter, a fresh scratch on his right cheekbone, standing in a shabby Soho room and blocking a doorway, leaning too close, hungry nervous energy, 1971 menswear, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "laobao",
+   "name": "老鲍",
+   "role": "保险业大亨 / 空难死者",
+   "look": "62 岁，银白背头，脸厚颈粗，藏青双排扣西装，金色袖扣，右手一枚粗金戒，叼着雪茄；下巴一颗大痣（识别点）",
+   "style_suffix": "heavy-set older male build, flat-chested male torso, no S-curve, broad shoulders, 1971 menswear",
+   "prompt": "a heavy-set 62-year-old tycoon with silver hair combed back, a thick neck and jowls, navy double-breasted suit, gold cufflinks, a heavy gold ring on his right hand, a cigar between his fingers, a large mole on his chin, standing at an airport departure gate with his back half-turned, looking at a departure board off-frame, harsh overhead light, cold blue night beyond the glass, 1971 tailoring, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "laoshi",
+   "name": "老史",
+   "role": "雅典警局老探长",
+   "look": "55 岁，灰白浓眉与胡茬，棕色旧西装，白衬衫领口松着，软呢帽放在桌角，嘴边常叼一支没点的烟斗，眼袋重；右手背一颗老年斑（识别点）",
+   "style_suffix": "average male build, flat-chested male torso, no S-curve, slightly stooped shoulders, 1971 menswear",
+   "prompt": "a 55-year-old police inspector with thick grey eyebrows and grey stubble, a worn brown suit, white shirt collar open, a felt hat resting on the desk corner, an unlit pipe between his teeth, heavy eye bags, a large age spot on the back of his right hand, sitting behind a cluttered desk and looking up at a man standing off-frame, green desk lamp from the left, smoke haze, 1971 menswear, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "jinfa",
+   "name": "金发美人",
+   "role": "酒店浴室里的第一个受害者",
+   "look": "25 岁，金色湿卷发贴在颈侧，白色浴巾从腋下裹到胸口以上，肩背裸露但正面全遮，脸上是刚洗完澡的红晕；左肩一颗小痣（识别点）",
+   "prompt": "a 25-year-old woman with wet blonde curls clinging to her neck, a white bath towel wrapped high from under the arms across the chest with nothing exposed, bare shoulders and back but the front fully covered, freshly flushed cheeks, a small mole on her left shoulder, standing at a hotel bathroom mirror with one hand wiping the steam, seen from behind at three-quarter angle so her face is only a reflection, warm bulb above the mirror, steam softening the frame, startled stillness, 1971 styling, matte skin, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "fuwuyuan",
+   "name": "服务员",
+   "role": "雅典酒店楼层服务员",
+   "look": "30 岁，黑发短，白衬衫黑马甲，袖口挽起，胸前别着无名牌，手里一串客房钥匙；右手腕一块旧表（识别点）",
+   "style_suffix": "average male build, flat-chested male torso, no S-curve, straight shoulders, 1971 uniform",
+   "prompt": "a 30-year-old hotel waiter with short black hair, white shirt under a black waistcoat, sleeves rolled, a small blank badge with no lettering on his chest, a ring of room keys in one hand, an old watch on his right wrist, standing in a hotel corridor knocking at a door with his ear turned toward it, warm wall sconce above, long shadow down the carpet, 1971 uniform, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "guanliyuan",
+   "name": "管理员",
+   "role": "小拉公寓的楼管",
+   "look": "50 岁，灰白短发抿在耳后，深蓝工装外套，腰间挂一串钥匙，鼻梁上一副老花镜；左手食指缠着创可贴（识别点）",
+   "prompt": "a 50-year-old building superintendent with short grey hair tucked behind the ears, a dark-blue work jacket, a heavy ring of keys at the waist, reading glasses low on the nose, a bandage around the left index finger, pressing an ear to an apartment door with a hand raised to knock, dim stairwell light from above, dust in the air, 1971 workwear, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "jingcha",
+   "name": "巡夜警察",
+   "role": "雅典巡警",
+   "look": "35 岁，深蓝制服，大檐帽，腰间皮带挂着手电与警棍，短髭，脸被夜风吹得发红；左胸别着一枚无字徽章（识别点）",
+   "style_suffix": "average male build, flat-chested male torso, no S-curve, straight shoulders, 1971 uniform",
+   "prompt": "a 35-year-old night patrol policeman in a dark-blue uniform, peaked cap, belt with a flashlight and baton, short moustache, face reddened by night wind, a blank badge with no lettering on his left chest, shining a torch down a narrow alley, beam cutting the dark, rain-wet cobbles, 1971 uniform, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  },
+  {
+   "id": "yinhang",
+   "name": "银行柜员",
+   "role": "雅典银行女柜员",
+   "look": "30 岁，深棕发低低盘成发髻，白衬衫配深灰马甲，细框眼镜，胸前无字名牌，手指上戴着顶针式的点钞套；左眼下一颗小痣（识别点）",
+   "prompt": "a 30-year-old female bank teller with dark-brown hair in a low bun, white shirt under a charcoal waistcoat, wire-rim glasses, a blank nameplate with no lettering, a rubber counting thimble on one finger, counting thick stacks of banknotes at a grilled counter, head down over the money, warm desk lamp from the right, cold daylight from the street behind the bars, 1971 bank uniform, matte skin, no modern grooming, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, newly designed fictional face, no text"
+  }
+ ]
+}

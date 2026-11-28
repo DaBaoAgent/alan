@@ -1,5 +1,7 @@
 # 封面 / 发布信息流（即梦图生图版）
 
+> **2026-11-25 注**：本文为 2026-09 旧封面流（选帧底图 + 即梦图生图），已过时；现行封面规范见 `docs\封面规范-2026-11-25.md`（独立 AI 海报，禁止抽成片帧拼字）。
+
 2026-09 从 AutoYY 移植（对应 AutoYY 的 build_topic_covers_from_video.py + gen_jimeng_cover_prompts.py +
 validate_publication_info.py），按艾伦频道标准改造：**不本地合成封面图**，
 改为「选帧底图 + 即梦图生图提示词」，由用户到即梦出图。

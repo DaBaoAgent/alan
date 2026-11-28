@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """ComfyUI API 客户端：Qwen-Image 2.1 (GGUF) 出图 / 编辑，Wan2.2 TI2V I2V（备用）。"""
-import json, os, shutil, time, urllib.request, urllib.error, urllib.parse, uuid
+import json, os, shutil, subprocess, time, urllib.request, urllib.error, urllib.parse, uuid
 from pathlib import Path
 
-SRV = os.environ.get("COMFY_URL", "http://127.0.0.1:8188")
+SRV = os.environ.get("COMFY_URL", "http://127.0.0.1:8288")
 COMFY = Path(r"D:\@kaifa\ComfyUI\ComfyUI")
 CANVAS = "canvas_1536x864.png"          # 1536x864 空画布，只用来定尺寸
 UNET = "qwen-image-2.1-Q4_K_M.gguf"
@@ -21,6 +21,39 @@ def wait_ready(timeout=180):
         except Exception:
             time.sleep(5)
     return False
+
+
+# ---- 服务自愈：CUDA 上下文丢失后 ComfyUI 会假死，这里静默重启一次 ----
+VBS = Path(r"D:\@kaifa\ComfyUI\start_hidden.vbs")
+
+
+def alive(timeout=3):
+    try:
+        with urllib.request.urlopen(f"{SRV}/system_stats", timeout=timeout) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+
+def ensure_server(wait=300):
+    """服务正常返回 False；已静默重启返回 True；重启失败抛异常。"""
+    if alive():
+        return False
+    subprocess.Popen(["wscript.exe", str(VBS)], cwd=str(VBS.parent),
+                     creationflags=getattr(subprocess, "DETACHED_PROCESS", 0),
+                     close_fds=True)
+    if not wait_ready(wait):
+        raise RuntimeError(f"ComfyUI 重启后仍未就绪: {SRV}")
+    return True
+
+
+def interrupt():
+    try:
+        req = urllib.request.Request(SRV + "/interrupt", data=b"{}",
+                                     headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=10).close()
+    except Exception:
+        pass
 
 
 def _post(payload):
@@ -73,13 +106,18 @@ def run(wf, timeout=900, quiet=False):
     """提交并等待，返回 (subfolder, filename, seconds)。"""
     pid = _post({"prompt": wf, "client_id": str(uuid.uuid4())})
     t0 = time.time()
+    fails = 0
     while time.time() - t0 < timeout:
         time.sleep(3)
         try:
             with urllib.request.urlopen(f"{SRV}/history/{pid}", timeout=10) as r:
                 h = json.loads(r.read())
         except Exception:
+            fails += 1
+            if fails > 40 and not alive():
+                raise RuntimeError("ComfyUI 服务已失联（疑似 CUDA 上下文丢失）")
             continue
+        fails = 0
         if pid in h:
             st = h[pid].get("status", {})
             if st.get("status_str") == "error":
@@ -88,6 +126,7 @@ def run(wf, timeout=900, quiet=False):
             for out in h[pid].get("outputs", {}).values():
                 for im in out.get("images", []):
                     return im.get("subfolder", ""), im.get("filename"), time.time() - t0
+    interrupt()
     raise TimeoutError("出图超时")
 
 

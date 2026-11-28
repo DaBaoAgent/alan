@@ -2,227 +2,178 @@
   "shots": [
     {
       "id": "S01a",
-      "src": "keys/S01a.png",
-      "frames": 53,
+      "src": "keys/02_第八段_结局/S01a.png",
+      "frames": 57,
       "move": "push_in",
       "seed": 11
     },
     {
       "id": "S01b",
-      "src": "keys/S01b.png",
-      "frames": 54,
-      "move": "handheld",
+      "src": "keys/02_第八段_结局/S01b.png",
+      "frames": 58,
+      "move": "push_in",
       "seed": 48
     },
     {
-      "id": "S01c",
-      "src": "keys/S01c.png",
-      "frames": 56,
-      "move": "handheld",
+      "id": "S02a",
+      "src": "keys/02_第八段_结局/S02a.png",
+      "frames": 59,
+      "move": "pan_x",
       "seed": 85
     },
     {
-      "id": "S02",
-      "src": "keys/S02.png",
-      "frames": 76,
-      "move": "handheld",
+      "id": "S02b",
+      "src": "keys/02_第八段_结局/S02b.png",
+      "frames": 60,
+      "move": "push_in",
       "seed": 122
     },
     {
-      "id": "S03",
-      "src": "keys/S03.png",
-      "frames": 96,
-      "move": "pan_x",
+      "id": "S03a",
+      "src": "keys/02_第八段_结局/S03a.png",
+      "frames": 70,
+      "move": "push_in",
       "seed": 159
     },
     {
-      "id": "S04",
-      "src": "keys/S04.png",
-      "frames": 75,
-      "move": "handheld",
+      "id": "S03b",
+      "src": "keys/02_第八段_结局/S03b.png",
+      "frames": 70,
+      "move": "pan_x",
       "seed": 196
     },
     {
-      "id": "S05",
-      "src": "keys/S05.png",
-      "frames": 62,
-      "move": "handheld",
+      "id": "S04a",
+      "src": "keys/02_第八段_结局/S04a.png",
+      "frames": 47,
+      "move": "push_in",
       "seed": 233
     },
     {
-      "id": "S06",
-      "src": "keys/S06.png",
-      "frames": 100,
+      "id": "S04b",
+      "src": "keys/02_第八段_结局/S04b.png",
+      "frames": 46,
       "move": "push_in",
       "seed": 270
     },
     {
-      "id": "S07",
-      "src": "keys/S07.png",
-      "frames": 82,
-      "move": "pan_x",
+      "id": "S05a",
+      "src": "keys/02_第八段_结局/S05a.png",
+      "frames": 64,
+      "move": "push_in",
       "seed": 307
     },
     {
-      "id": "S08a",
-      "src": "keys/S08a.png",
-      "frames": 54,
-      "move": "handheld",
+      "id": "S05b",
+      "src": "keys/02_第八段_结局/S05b.png",
+      "frames": 65,
+      "move": "push_in",
       "seed": 344
     },
     {
-      "id": "S08b",
-      "src": "keys/S08b.png",
-      "frames": 54,
+      "id": "S06a",
+      "src": "keys/02_第八段_结局/S06a.png",
+      "frames": 61,
       "move": "push_in",
       "seed": 381
     },
     {
-      "id": "S09",
-      "src": "keys/S09.png",
-      "frames": 72,
-      "move": "handheld",
+      "id": "S06b",
+      "src": "keys/02_第八段_结局/S06b.png",
+      "frames": 60,
+      "move": "push_in",
       "seed": 418
     },
     {
-      "id": "S10",
-      "src": "keys/S10.png",
-      "frames": 82,
+      "id": "S07a",
+      "src": "keys/02_第八段_结局/S07a.png",
+      "frames": 47,
       "move": "push_in",
       "seed": 455
     },
     {
-      "id": "S11",
-      "src": "keys/S11.png",
-      "frames": 97,
+      "id": "S07b",
+      "src": "keys/02_第八段_结局/S07b.png",
+      "frames": 46,
       "move": "push_in",
       "seed": 492
     },
     {
-      "id": "S12a",
-      "src": "keys/S12a.png",
-      "frames": 62,
+      "id": "S07c",
+      "src": "keys/02_第八段_结局/S07c.png",
+      "frames": 46,
       "move": "push_in",
       "seed": 529
     },
     {
-      "id": "S12b",
-      "src": "keys/S12b.png",
-      "frames": 61,
-      "move": "handheld",
+      "id": "S08a",
+      "src": "keys/02_第八段_结局/S08a.png",
+      "frames": 68,
+      "move": "push_in",
       "seed": 566
     },
     {
-      "id": "S13a",
-      "src": "keys/S13a.png",
-      "frames": 53,
+      "id": "S08b",
+      "src": "keys/02_第八段_结局/S08b.png",
+      "frames": 69,
       "move": "push_in",
       "seed": 603
     },
     {
-      "id": "S13b",
-      "src": "keys/S13b.png",
-      "frames": 53,
+      "id": "S09a",
+      "src": "keys/02_第八段_结局/S09a.png",
+      "frames": 46,
       "move": "push_in",
       "seed": 640
     },
     {
-      "id": "S14",
-      "src": "keys/S14.png",
-      "frames": 49,
-      "move": "push_in",
+      "id": "S09b",
+      "src": "keys/02_第八段_结局/S09b.png",
+      "frames": 45,
+      "move": "pull_out",
       "seed": 677
     },
     {
-      "id": "S15",
-      "src": "keys/S15.png",
-      "frames": 67,
-      "move": "handheld",
+      "id": "S10a",
+      "src": "keys/02_第八段_结局/S10a.png",
+      "frames": 37,
+      "move": "push_in",
       "seed": 714
     },
     {
-      "id": "S16",
-      "src": "keys/S16.png",
-      "frames": 88,
+      "id": "S10b",
+      "src": "keys/02_第八段_结局/S10b.png",
+      "frames": 37,
       "move": "push_in",
       "seed": 751
     },
     {
-      "id": "S17",
-      "src": "keys/S17.png",
-      "frames": 91,
+      "id": "S11a",
+      "src": "keys/02_第八段_结局/S11a.png",
+      "frames": 54,
       "move": "push_in",
       "seed": 788
     },
     {
-      "id": "S18",
-      "src": "keys/S18.png",
-      "frames": 53,
-      "move": "handheld",
+      "id": "S11b",
+      "src": "keys/02_第八段_结局/S11b.png",
+      "frames": 54,
+      "move": "push_in",
       "seed": 825
     },
     {
-      "id": "S19",
-      "src": "keys/S19.png",
-      "frames": 90,
-      "move": "push_in",
+      "id": "S12",
+      "src": "keys/02_第八段_结局/S12.png",
+      "frames": 21,
+      "move": "flat",
       "seed": 862
     },
     {
-      "id": "S20",
-      "src": "keys/S20.png",
-      "frames": 85,
-      "move": "push_in",
+      "id": "S13",
+      "src": "keys/02_第八段_结局/S13.png",
+      "frames": 39,
+      "move": "flat",
       "seed": 899
-    },
-    {
-      "id": "S21a",
-      "src": "keys/S21a.png",
-      "frames": 55,
-      "move": "handheld",
-      "seed": 936
-    },
-    {
-      "id": "S21b",
-      "src": "keys/S21b.png",
-      "frames": 58,
-      "move": "push_in",
-      "seed": 973
-    },
-    {
-      "id": "S22",
-      "src": "keys/S22.png",
-      "frames": 80,
-      "move": "pan_x",
-      "seed": 1010
-    },
-    {
-      "id": "S23",
-      "src": "keys/S23.png",
-      "frames": 75,
-      "move": "push_in",
-      "seed": 1047
-    },
-    {
-      "id": "S24",
-      "src": "keys/S24.png",
-      "frames": 93,
-      "move": "push_in",
-      "seed": 1084
-    },
-    {
-      "id": "S25",
-      "src": "keys/S25.png",
-      "frames": 64,
-      "move": "push_in",
-      "seed": 1121
-    },
-    {
-      "id": "S26",
-      "src": "keys/S26.png",
-      "frames": 29,
-      "move": "push_in",
-      "seed": 1158
     }
   ]
 }

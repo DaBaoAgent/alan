@@ -1,0 +1,15 @@
+{
+ "style_suffix": "1980s film still shot on Eastman 5247 35mm stock, warm yellow highlights against muted cyan-green shadows, low contrast, soft halation on practicals, visible organic grain, slight optical softness instead of digital sharpness, 1980s makeup: matte skin with visible pores, soft brown shading, thin brows, muted brick lipstick, no gloss, 1980s hair with feathered layers and volume at the crown, practical tungsten key with cold snow fill, three-quarter angle, camera slightly behind and off the subject's face, subject caught mid-action rather than posing, gaze fixed on something outside the frame, nobody looking into the lens, half-body framing with environment visible behind, shallow depth of field, adult, period-accurate 1980 wardrobe, newly designed fictional face, no text",
+ "negative": "text, watermark, lettering, looking at camera, eye contact with lens, direct gaze, staring at viewer, posed portrait, fashion pose, studio backdrop, grey backdrop, modern clothing, modern hairstyle, sleek straight hair, glossy lips, contouring, instagram makeup, 2010s styling, digital sharpness, clean modern color grade, teal and orange blockbuster grade, airbrushed skin, flawless plastic skin, smartphone, CGI look, extra fingers, deformed hands, recognizable celebrity, real actor likeness, movie poster, cartoon, anime, oversaturated HDR, underage, child, minor, nudity, exposed breasts, lingerie, cleavage, deep v neckline, bare midriff, cleavage, exposed breasts, deep neckline, bare midriff, low-cut, push-up bra, wet look",
+ "chars": [
+  {
+   "id": "girlb5",
+   "name": "芙-牛仔长裙",
+   "refs": [
+    "D:\\@kaifa\\Alan\\tupian\\projects\\18_女主候选\\cast\\girlb_a.png",
+    "D:\\@kaifa\\Alan\\tupian\\projects\\18_女主候选\\cast\\girlb4_a.png"
+   ],
+   "prompt": "a 19-year-old woman with short voluminous auburn hair, full figure three-quarter framing from head down past her calves, wearing a fitted pink ribbed knit sweater tucked into a high-waisted straight denim skirt that falls to below the knee, a long pencil denim skirt not shorts and not trousers, the skirt hem clearly visible below the knee, denim skirt hugging the flare of her hips and thighs, thick knit stretched snug over a full rounded bust that clearly fills the sweater, high crew neckline covering the chest with no cleavage showing, narrow waist band cinched high, hourglass silhouette, several coloured bangles on her right wrist, laughing with her head thrown back, caught mid-gesture, 1980 sleeper train compartment, warm lamplight from below, real skin texture, no posed smile"
+  }
+ ]
+}

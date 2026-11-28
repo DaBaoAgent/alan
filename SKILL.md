@@ -1,173 +1,157 @@
 ---
-name: alan
-description: 选片/写解说稿/查重/配音(PeiYin)/剪辑成片/封面发布时用：艾伦全网首发恐怖片全流程+82部已解说库+文风规范+句级画面匹配剪辑+fengmian封面与发布信息。
-version: 1.0.0
+name: alan-chupian
+description: Alan 出片唯一管线——口播稿→配音→新标准分镜表→定妆→锚点图→关键帧→审查→渲染运镜→成片→交付。全 AI 原创画面，不读原片、不做原片剪辑匹配。当用户说"出片/做这个片/按管线跑一遍/分镜表/定妆/锚点/关键帧"时使用。
+version: 2.0.0
 author: 大宝
-tags: [movie, commentary, giallo, horror, bilibili, douyin, voiceover]
-platforms: [windows, linux, macos]
+platforms: [windows]
 ---
 
-# Alan 电影解说技能
+# Alan 出片管线（唯一流程）
 
-B站/抖音电影解说 UP主「艾伦」的全流程技能：选片 → 已解说库查重 → 写口播稿 → 配音（外部 PeiYin） → 剪辑成片（自建匹配层 + ffmpeg-skill） → 封面与发布信息（外部 fengmian）。
-频道定位：**全网首发**冷门经典恐怖/铅黄(Giallo)/剥削(B级)片，目标 200 部全网首发。
-文风与选片标准全部从艾伦亲笔的 63 篇解说稿（D:\自动剪辑\alan解说\艾伦和艾薇解说稿\）逐条提炼。
+一条片只走这十三步，没有第二条路径：
 
-## When to Use
+```
+口播稿 → 配音 → 分镜表 → 定妆 → 锚点图 → 关键帧 → 审查 → 音效 → 渲染运镜 → 成片 → 交付 → 封面 → 发布信息
+```
 
-- "帮我选片 / 推荐一部没解说过的恐怖片"（选片流）
-- "写解说稿 / 按艾伦风格写一篇"（写稿流）
-- "这部片艾伦解说过吗"（查重）
-- "剪辑 / 配画面 / 把这篇稿做成成片"（剪辑流）
-- 任何"全网首发/铅黄/冷门老片解说"相关任务
+第 12–13 步不重渲画面：封面走**独立 AI 海报出图**（Codex 公司 1 自带生图能力；**禁止接火山/ARK**；红色毛笔主标直接画在图里，2048×1536 / 1536×2048 两张，无副标无署名），**禁止抽成片帧 + `drawtext` 拼字**；发布信息按平台写标题/简介/标签；产物与成片一起进 `out\<片名>\`。封面细则见 `docs\封面规范-2026-11-25.md`。
 
-## 一、选片标准（艾伦亲述 + 63篇归纳）
+**唯一入口是根目录 `pipeline.py`**；`tupian\` 只是引擎（出图/运镜/合成/音效的实现），里面**没有**第二个入口。旧的 `tupian\pipeline.py`、`tupian\segments.json`（09 片七段）、`sfx_build.py`/`sfx_remux.py` 已于 2026-11-24 归档、2026-11-25 随旧管线一并清除，不再使用（git 历史可查）。
 
-1. **题材范围**：意大利/西班牙铅黄 Giallo、70-80年代 B级恐怖、剥削片、Hammer 吸血鬼、slasher、冷门科幻恐怖；延伸经典恐怖/惊悚/夺宝探险/西部。导演偏好：达里奥·阿基多（母亲三部曲）、马里奥·巴瓦、赛尔乔·马蒂诺、皮特·沃克、弗朗切斯科·博里尼、丁度·巴拉斯。
-2. **硬性调性**："纯美的女孩 古老的铅黄滤镜 不要钱的番茄酱"——**女主颜值/身材必须在线**（"几个女主的颜值都是绝对的够""女孩们丰润的胴体"），裸露戏份是加分项（"你们都懂的原因"）。
-3. **全网首发**：中文区没人完整解说过（"豆瓣没有评分才是我的选择"）。选片必须：① `scripts/check_done.py` 查已解说库 ② 豆瓣查是否有评分/是否已有UP主解说。
-4. **质量底线**（艾伦自述选片法）：IMDB 先筛演员（演员个人评分 5+）保证片子下限，再筛导演（导演评分 8+）保证上限，然后挑没人解说的冷门。
-5. **片源可得性**：能找到蓝光/修复版生肉（他自己翻译，黑话"生肉自翻/无肉自翻"）。
-6. **系列补拍机会**：已做续集的可以回头做第一部（如睡衣晚会大屠杀已做2/3，可做1）。
+段边界只有一个真源：`films\<片>\build\story_segments.json`（八段 + 起止时码）。它由 `pipeline.py segments` 从 `build\segment_plan.json`（每段起始句号，1-based）＋ `voice_peiyin.json` 的实测时码生成；`compose` / `film` 强制读它。配音一变，先跑 `segments` 重排，禁止把时码写死在脚本里。
 
-## 二、解说稿文风规范
+画面**全部由定妆图 + 场景锚点图派生**出来的静帧，再用亚像素运镜做成 24fps 成片。
+**不读原片、不做原片剪辑、不做逐镜复刻**——分镜只按口播稿设计电影语言。
 
-### 结构模板（6件套）
-1. **开场钩子**：2-4句名场面/高能情节白描，短句堆叠悬念（如"女孩惊魂未定…一刀刺来 噗呲噗呲 太狠了"），**不能第一句就报片名**。**钩子段角色一律匿名**（2026-08 用户改版）：用"女孩/小伙"指代，不交代名字（如"车里，女孩和小伙正亲热得起劲"），正片正式开场后再报角色名字。
-2. **影片信息段**："今天艾伦的全网首发/细读经典，带来 [年份]年上映的[国家][类型]《片名》（又名《X》），本片生肉自翻/无肉自翻！"——附导演/主演/影史地位引荐（"作为有史以来第一位邦女郎""铅黄名导马里奥·巴瓦的名作"）。**信息段瘦身铁律（2026-09 用户定版）：①卡司只报【女主】+【男主】两位演员，配角/反派/客串一律不报名字，多女星卖点片用群像一句带过（"三大尖叫女王同框"）；②不介绍导演/配乐/制片/幕后花絮/票房（这些一律不写）；③可保留的补充=一句影史/翻拍底子 + 剧情引子，点到即止。**
-3. **正片解说**：第三人称逐场景叙事，**短句为主、一句一行**，转场"镜头一转/画面一转"，人物用外号，剧情讲清楚不跳戏。
-4. **结尾句**："好了 电影结束"（2026-09 定版：原"好则"一律改"好了"；变体沿用 好耶/好个 时同样落"电影结束"）。
-5. **点评段**（≤100字 2026-09 用户定版）：「好了 电影结束」后点评+评分**合计不超过 100 字**，一段带过（槽点半句 + 亮点/风格半句 + 烂片指数或IMDB/豆瓣分数收尾），不再展开复盘，不聊导演/配乐/幕后。
-6. **互动+签名**：互动（"评论区喊一嗓子""公屏打出XX""想看她片子的评论区来一嗓子"）+ 固定签名 **"我是艾伦 一个[当期梗]的阿婆 好了 我要去遛狗了 下期更精彩哦"**（当期梗=贴合本片的身份梗，如"一个艾德薇姬的老蛆粉阿婆""一个曾经想做个印第安纳琼斯的阿婆"）。2026-08 用户改版：原"好则 偶要去遛狗则 明朝会"已废弃，新格式=好了 我要去遛狗了 下期更精彩哦。
+## 入口
 
-### 开场美女钩子规律（63 篇语料实测 2026-09）
+在 `D:\@kaifa\Alan` 下：
 
-频道钩子 = **美色开路**。63 篇解说稿实测：首句即"女孩动作场景"15 篇；开头两句内含美色招牌（女星/颜值/身材/泳装）约 32 篇（每 2 篇就有 1 篇）。规律拆成两套机制，写稿选一种或双管齐下：
+```powershell
+python pipeline.py doctor     --film <片名> [--disk]
+python pipeline.py script     --film <片名>
+python pipeline.py voice      --film <片名> [--rebuild]
+python pipeline.py segments   --film <片名> [--init | --names ... --starts ...]
+python pipeline.py storyboard --film <片名> --segment <段id>
+python pipeline.py cast       --film <片名> --project <段>
+python pipeline.py anchors    --film <片名> --project <段>
+python pipeline.py keys       --film <片名> --project <段> [--ids S01 S02] [--force] [--batch 6]
+python pipeline.py review     --project <段>
+python pipeline.py beauty     --film <片名> [--warn]
+python pipeline.py share-refs --film <片名>
+python pipeline.py sfx        --film <片名>
+python pipeline.py motion     --project <段>
+python pipeline.py compose    --film <片名> --project <段>
+python pipeline.py film       --film <片名> [--dry-run] [--legacy] [--skip-qc]
+python pipeline.py deliver    --film <片名> [--dry-run]
+python pipeline.py loudness   --file <成片.mp4>
+python pipeline.py clean      --film <片名> [--dry-run] [--projects] | --all
+python pipeline.py cover      --film <片名> [--title ...] [--check | --resize <4x3源图> <3x4源图>]
+python pipeline.py publish    --film <片名> --title "..." --tags "#..." [--check]
+python pipeline.py cloud      --film <片名> --stages motion [--note ...] | --list
+```
 
-**机制 A：场景美色钩**（匿名"女孩"做美态动作 2-4 句 → 第 3-5 句必转折）
-- ① 梳妆/更衣/泳装型（美→险）：摧花手"撕下假睫毛/换上睡衣/点上一根小烟/瘫倒床上 → 杀人魔猛然现身"；猛鬼舔人"边听电话边换裙 → 鬼影跳出"；黑暗"换睡衣打电话 → 电话线被掐断/剃刀顶脖"；一岛九命"精心打扮喷香水 → 走向另一个房间"
-- ② 身体/肌肤慢镜 + 偷窥型：睡衣晚会大屠杀2"镜头缓缓划过身体 皮肤Q弹可破"；梦魇之瞳"衣服也不脱就冲凉/一双眼睛扫过她的身体"；死亡营啦啦队"比基尼晒日光浴/望远镜偷偷欣赏"；躯干"丝巾缓缓划过女孩肌肤"；辣手娇娃"吞云吐雾 纤纤手指滑过肌肤"
-- ③ 情色张力 + 险型：妻子的罪恶"倒葡萄酒/砸瓶/碎片溅落/刺啦划破衣服"；滴血碧玉肌"撕掉衣服/女孩瘫软"；德古拉3D"女尸复活 边走边解扣子款款走来"；恐怖夜车"唱诗班漂亮女孩 → 镜头一转被绑床上拷住"
-- **铁律**：美色镜头最多 2-4 句，第 3-5 句必须"变"（危险逼近/悬念眼/意外死亡）。钩子靠"美→变"对撞拉动，**绝不静止秀美**；女孩一律匿名（金发女孩/漂亮妹子/这个女孩），正片开场后才报外号。
+配音引擎在管线外（GPT-SoVITS，`D:\@kaifa\PeiYin`）；出图走本机 ComfyUI（`COMFY_URL`，默认 8288）；其余模块全在本仓库内。
 
-**机制 B：信息段女色招牌**（不做场景钩时，第一句直接砸女色标签）
-- 女星头衔句式 = `[年代/国籍]大美女/女王/邦女郎/选美冠军/世界第X奇迹 + 名字 + 一炮而红/我的菜/哇撒`：偷龙转凤(007第一位邦女郎 乌苏拉.安德丝)、嗜血杀手(意大利B级片女王 艾德薇姬)、金童海豚/宝城艳姬(国宝级大美女 索菲娅.罗兰)、大老千(世界第八大奇迹 波姬小丝)、极度恐慌(西班牙小姐 帕特.翁迪维拉)、死亡的甜蜜(真人芭比般精致的伊娃)、威尼斯血案(莉奥诺拉 我的菜)、塔兰图拉毒蛛(金发宝贝芭芭拉 + 买一送二附赠2个邦女郎)
-- 阵容密度句式：再生魔(有史以来美女最多的铅黄电影)、丽人行(5个当家花旦个个养眼)、地狱杀手(四国美女都有)、恐怖夜车(80年代无美颜的妹子卡司)、德古拉3D(女配角个个抢眼)、躯干(悬疑 惊悚 暴力 美女 裸露 一样都不少)
-- 擦边预告句式（配合"你们都懂的原因"）：宇宙天魔(女主穿着衣服的时间还不到一分钟)、威尼斯血案/帕特里克还活着(原因嘛 你懂的)
-- 落点固定：评论区一嗓子/公屏打词 → "让我们开始吧"
+## 目录
 
-**反例（新稿禁用）**：约 1/4 旧稿以问候/上集联动开场、无场景钩（"嗨 我是艾伦"/"上一部反响不错"），2026-08 改版已淘汰；新稿开场一律走 场景美色钩 或 女色招牌，**第一句绝不报片名**。
+```
+D:\@kaifa\Alan\
+├─ pipeline.py            唯一入口
+├─ films\<片名>\          口播稿_定稿.txt / 配音.wav / build（配音稿、segments、voice_peiyin、voice_groups、segment_plan、story_segments）
+├─ tupian\                引擎：scripts + refs + projects + assets + remotion
+│  ├─ refs\<片名>\        cast_spec.json（定妆） scene_spec.json（锚点）
+│  └─ projects\<段>\      content.json（人工分镜）/ shots.json / cast / scenes / keys / qa / clips / out
+└─ out\                   成片与交付
+```
 
-### 语言特征
-- 短句一行一句，口语感叹词：好家伙/哎呀/我的天/乖乖/噗呲/咔咔
-- 拟声词：扑棱棱/滴答/轰隆隆/噗呲噗呲
-- **叙述一律第三人称**（2026-08 用户改版）：角色台词不得以直接引语形式出现（如"我一辈子都忘不了"她说），全部转述为间接引语（她说……、他问……、她趴在他耳边说这一夜会记一辈子）；原片片段标注里的英文原声除外；片尾歌曲等非角色台词的引用可保留
-- **血腥黑话（2026-08 用户改版：叙述禁"杀/死"字）**：番茄酱/番茄汁=血；**死亡动词一律隐晦**——嗝屁（语料67次）/归西（20）/没了（35）/挂了（12）/送走（10）/领盒饭/领便当/干掉（30）/下手（5）/见血/当场归西/咽了气/倒在了怀里；"到死"→"到嗝屁"、"死死"→"直勾勾"、"死寂"→"寂静"、"死人了"→"出事了"、"杀人模式"→"见血模式"、"砍杀片"→"恐怖片"。**"杀手"名词可用**（语料124次，指代反派角色）；原片片段标注里的英文原声保留原词（Kill! 等）。
-- **角色命名法**（避免脸盲，自起外号；2026-08 用户改版）：**男主一律=玛德，男二=法克，男三=谢特；女主=侯丽，女二=幂幂（选女配里胸最大/身材最火辣的那个）**；其余女角=小X（小茜/小莉/小幂/小曼/小琳/小薇/小夏/小思/小强）或特征名（塔姐/盲婆/胖妹子/女仆），男配=特征名（小胖/怪阿伯/校长老头）；人多用发型区分（小卷/小金/小灰/小黑）。实测《夺命舞会》：Nick→玛德、Alex(杀手哥哥)→法克、Slick→谢特、Kim→侯丽、Kelly(最辣)→幂幂。
-- 观众互动："想啥呢 有钱的都给我留着 有人的捧个人场就行"
-- 审核规避（固定句式）：裸露戏"你们都懂的原因 影片其实删减了很大一部分"；血腥戏"为了能审核过 很多恐怖场面都精简了"
-- **裸露尺度词（2026-09 用户定版）**：禁直白词 **全裸/情欲/裸体/露骨/上床/做爱** 等，一律用频道黑话点到即止——"你们都懂的原因"（可接"当年上映还删了不少"）、"能给的都给了"、"多豁得出去"、"香艳"；片种类型也写"恐怖片/惊悚片"，不写"情欲恐怖片"。
-- 女演员黑话：艾德薇姬.芬妮齐=意大利B级片女王（粉丝自称"老蛆粉"）；阿尼娅.皮艾洛丽；蒂娜.奥蒙特=70年代最美10大面孔；丁肥=丁度.巴拉斯
+## 分镜表标准（每镜七项，缺一项就重写）
 
-### 数字/信息纪律
-- **成稿字数（2026-09 实测基准）**：目标带 **3800–5200 字**（63篇实测：中位≈4300，P25 3696–P75 4977）。**细节详尽的新稿可放量至 6000–7000**（样板《夺命舞会》6900字仍属合格）。硬界 2500–8000，越界校验 FAIL。
-- **开场钩子篇幅**：**60–110 字**（约2-4句），超出即"钩子太长、转折太慢"，须压缩到美态2-4句内出变。
-- 年份、导演、演员、评分必须真实可查（观众会核）；讲错结局/人名掉粉
-- 生肉自翻 = 自己翻译，剧情按原片讲，不编造细节
+| 栏 | 写什么 |
+|---|---|
+| 景别 | 大特写 / 特写 / 近景 / 中近景 / 中景 / 全景 / 大远景 / 文字卡 |
+| 角度机位 | 机身高低、与轴线的夹角、从谁身后过肩、消失点落哪 |
+| 焦段 | 28 / 32 / 35 / 40 anamorphic / 50 / 85，浅景深还是中景深 |
+| 视线 | 落在画面外哪个具体目标；**全片禁止直视镜头**，只有 POV 镜例外 |
+| 光源 | 有动机的单一光源 + 补光，写清方向和硬软 |
+| 前景遮挡 | 门框、肩背、酒瓶、树、门帘，虚焦压边 |
+| 运镜 | push_in / pull_out / pan_x / pan_y / rot / handheld / flat（文字卡固定） |
 
-## 三、自动工作流
+`content.json` 每镜写 `prompt` 时把这七项翻译成英文并写死相机位置，例如
+`medium 3/4 side shot from behind, 50mm shallow, hard wall lamp from the left, blurred cardigan at the left foreground, eyes on the glass past the frame, nobody looking into the lens`。
 
-### 配音流（用户说"配音/合成语音/克隆音色读稿"）
-**默认直接调 PeiYin 的 dianying 管线**（dabao 克隆音色，参数与阅读规则全在那边）：
+## 年代与质感（1980 老片）
 
-`python scripts/edit/alan_edit.py voice --work "<片目录>" --backend peiyin`
+- 提示词统一挂 `Eastman 5247` 胶片调：暖黄高光、青绿阴影、低对比、柔和光晕、可见颗粒、光学软而不是数码锐。
+- 妆发必须是 1980 的：羽化层次发型、哑光皮肤、细眉、砖红哑光唇；负面词压 `modern hairstyle / glossy lips / contouring / digital sharpness / teal and orange grade`。
+- 成片质感链（`compose.py`）：片门抖动 4px → 边缘磨损 60px/0.72 → 色散 1px → 暗角 → 颗粒 24 → 浮尘 → 光晕 → 闪烁 → 字幕最后；**禁长划痕**。
+- 画幅 1536×864 出图，交付 1920×1080 / 24fps；字幕微软雅黑 68px 单行贴底，文本内不带标点。
 
-产物固定为 `<片目录>/配音.wav`，可直接进剪辑流。生效参数（v5turbo / speed 1.0 / temp 0.9 / top_p 0.9 / top_k 20 / rep 1.3 / fragment 0.2 / 段 150 字 / 句间 100ms / 门 -33dB）写在 `build/voice.json`，别在 Alan 侧另设。
+## 人名与角色
 
-**读法三条（改稿时就遵守）**：数字写中文；外国人名照写「·」，合成前自动去点连读（`马里奥·巴瓦`→`马里奥巴瓦`），不要把去点后的名字写进稿；段首/段尾独立短句（「先交代一下背景。」「重头戏在这儿。」）要改逗号并句，否则被吞。
+- 角色一律"造型照参考、脸重设计"：服装/发型/体型按年代与剧本定，脸写 `newly designed fictional face`，不复刻任何真实演员。
+- 同一角色跨镜靠定妆图 `cast/<id>_a.png` 作参考图，必要时加一句识别点（痣/疤/耳环）。
 
-**交付前核对**：读 `build/voice_peiyin.json` 的 `chunks[].spoken`，确认无「·」残留、人名连续；段落字数与时长比对，明显偏短即被吞。需要长片分节停顿加 `--paragraph-gap-ms 200`（段落模式）。完整契约见 `references/peiyin-voice-contract.md`。
+## 定妆固化（2026-11-26 v2，全局默认）
 
-本地 GPT-SoVITS（`--backend alan`）只作离线退路：`scripts/synthesize_alan_cpu.py` 走 CPU 克隆，语速固定 1.0，契约见 `references/voiceover-workflow.md`。
+- 身材：前凸后翘、腰细胯圆、S-curve、**身材傲人**、紧身显形；cast 至少一张侧后 45° 或侧身，腰胯要看得见。
+- 胸围：女主/女配**必须雄伟**（`proud full bust`），可按角色再加大；不为平胸默认值。
+- 领口：默认**允许露出一点浅乳沟**——一字领下移到锁骨下方，只露一小段沟，胸仍被衣服完全包住；**禁露胸、露乳头、露内衣、深 V**。真要严领口的角色在 cast_spec 写 `"neckline": "strict"`。
+- 全局 negative 去掉 `cleavage / low-cut neckline / low-cut top / revealing outfit`，保留 `exposed breasts, nudity, topless, exposed nipples, deep v neckline, lingerie, bare midriff`。
+- **美女（女主/女配出镜）关键帧占比 ≥ 60%**：`pipeline.py beauty` 统计，`keys` 与 `film` 强制门禁，不达标不许出关键帧、不许拼片。
+- 细则、模板与检查表见 `docs\定妆规范-2026-11-26.md`；`gen_cast.py` 启动即审 cast_spec（硬项不过退出），支持角色级 `negative_override` / `style_suffix` / `neckline`。
+- **19《蝎尾案》**：`cast_spec.json` 写 `"appearance_policy": "legacy"`，外观审计豁免（定妆沿用已批准 v5）；**美女 60% 比例不豁免**——2026-11-26 大宝要求重排关键帧，`beauty` 门禁对 19 也强制比例。
 
-### 剪辑流（用户说"剪辑/配画面/把解说做成片/出成片"）
+## 门禁
 
-### 剪辑流（用户说"剪辑/配画面/把解说做成片/出成片"）
-输入三件：定稿口播稿 + 配音.wav + 原片.mp4，统一放 `films/<片名>/`（`init` 会建好并硬链接素材）。
-1. `python scripts/edit/alan_edit.py init --name <片名> --script <稿.txt> --video <原片.mp4>` 建片目录
-2. 一键：`python scripts/edit/alan_edit.py all --work "<片目录>" --backend peiyin --run`
-   分步：`script → voice → align → shots → match → render`，每步可单独重跑
-3. 配音默认调**外部 PeiYin 项目**（dabao 克隆音色）；`--backend alan` 退回本地 GPT-SoVITS；
-   `none` 表示配音已存在只做校验
-4. 对齐自动降级 `whisperx > faster-whisper > rough`；**rough 只用于跑通结构**，
-   ±0.5s 以上会漂移，正式出片必须装 ASR（`pip install faster-whisper`）
-5. 画面匹配分三档 `embed / keyword / temporal`，`build/edl.json` 的 `stats.scorer` 写明实际档位；
-   要"精准配画面"必须先给镜头补描述：`shots --caption-backend openai`
-6. 成片由 `vendor/ffmpeg-skill` 执行；`build/project.json` 可手改返工；
-   加 `--export-timeline` 导出 fcpxml 进 Premiere/Resolve
-完整契约与精度说明见 `references/edit-pipeline.md`。
+1. **稿件**：`script` 阶段跑重复词/同义赘述/错词校对 + 多音字读法门禁，硬项不过不许合成。
+2. **配音（两字级验收）**：≤45 字短组，逐组 FunASR 自检，`--min-span 2`（3 字口径会放过"玛德""下个""是谁"这类两字漏读），漏读=0 才准出片；组间 100ms，配音.wav 总长＝时间轴总长。合成后按 `配音.wav` + `voice_peiyin.json` 时码切片再逐句复核一次（`scripts\voice\check_by_time.py`），要求 0 组有问题；整片重合成走 `voice --rebuild`（trim 阈值 300 / pad 60 ms）。
+3. **审查（分批强制）**：`keys` 默认按 `--batch 6` 小批出图，**每批出完立刻自动跑 `review_sheet`** 出接触表 + 审查.md + review.json，逐镜勾"不直视镜头 / 不居中 / 年代对 / 脸一致 / 无多余手人字 / 画面与台词对"；发现不对当场改 prompt 用 `keys --ids ... --force` 重出，不许等整段跑完。整段跑完再走一次 `review` 复核。任何镜锚点/定妆一张都没挂上（`refs=0`）时 `gen_keys` 直接报 `[REF_MISS]` 拒绝出图并退出，不再静默出无参考的图。
+4. **美女比例/外观（2026-11-26 新增）**：`beauty --film` 统计全片关键帧，美女（女主/女配出镜）占比必须 ≥ 60%，关键帧 negative 不得再禁 `cleavage` 且必须保留 `exposed breasts / nudity`；`keys` 出图前、`film` 拼片前各跑一次，不过直接退出（19《蝎尾案》只豁免外观审计，美女比例仍检查）。
+5. **音效/响度**：`sfx --film` 铺 `projects\<段>\sfx.wav`（环境床 + 实录 foley），`compose` 自动混入；`film` 拼完自动跑 `loudnorm`，真峰 > −1.0 dBTP 直接失败；单文件复测用 `loudness --file`。
+6. **成片**：一次只显示一行字幕；清凉镜一律全景（人物 ≤1/3 画面、不挂定妆图）。
+7. **交付**：`deliver` 检查成片 + 4:3/3:4 封面 + `发布信息.txt`，缺一失败。
 
-### 封面/发布信息流（用户说"生成封面/发布信息"）
-最后一环交给外部 `fengmian` 项目（`vendor/fengmian`，由 `scripts/edit/publish.py` 封装）。
-1. 先看抽取结果：`python scripts/edit/publish.py --work "<片目录>" --analyze`
-   —— 输出建议主标 / 副标 / 话题 / 钩子 / 数字。
-2. 定稿出提示词与发布信息（**主标恰好 6 字、副标恰好 8 字**，不符只会出发布信息）：
-   `python scripts/edit/publish.py --work "<片目录>" --main "<6字>" --sub "<8字>" --title "<前段：后段>" --tags "#a #b #c #d"`
-   产物：`发布信息.txt` 与（出图后）`封面-4比3.png` / `封面-3比4.png` 在片目录根，
-   提示词与元信息在 `build/`。
-3. 出图：配 `ARK_API_KEY` 时 `--covers ark` 直出 2048×1536 / 1536×2048；否则拿 `build/` 里的提示词走即梦。
-4. 发布信息硬校验：标题两段式 ≤25 字含阿拉伯数字 + **恰好 4 个话题**（旧 `validate_publication_info.py` 的 5 话题规则已不用了）。
-5. 交付门禁：片根只允许成片 + 两张正式封面 + `发布信息.txt` + 子目录；残留的提示词/cover 图会被拦。
-   规格细节见 `vendor/fengmian/README.md`。
+> 十三步的逐步命令、产物、门禁与踩坑已固化成 runbook：`docs\出片流程固化-2026-11-28.md`（以 02《你的恶习是密室》为样例）。新片按它执行。
 
-### 选片流（用户说"帮我选片/推荐"）
-1. 跑 `python scripts/check_done.py "候选片名"` 查已解说库（支持中/英/别名模糊匹配）
-2. 候选池批量过滤：`python scripts/select_next.py <candidate.json>`（读候选池，剔除已解说，输出可做清单）
-3. 网络复核：豆瓣有无评分（无评分=冷门加分）、搜站确认没人解说过、IMDB查演员/导演评分
-4. 输出推荐（片名/年份/导演/女主+身材颜值卖点/冷门度/片源提示）
+## 清理
 
-### 写稿流
-1. 通读原片/字幕，记关键场景、人名、反转点
-2. 按6件套模板起草，角色起外号，钩子用最高能场面
-3. 跑 `python scripts/validate_script.py <稿.txt>` 校验：6件套齐全 + 签名格式 + 黑话密度
-4. 出声读一遍检查节奏（短句口语，无播音腔）
+- `pipeline.py clean --film <片名> --dry-run` 先看会删什么；去掉 `--dry-run` 清 QA、`*_silent*`、旧 `*_douyin*` 段与 Remotion 缓存。
+- `clean --film <片名> --projects` 删该片全部段工程（cast/scenes/keys/out），只在成片已交付后跑。
+- **`out\<片名>\` 交付目录永久保留，任何 clean / 巡检都不得删除**（成片、两张封面、发布信息、源文件都不删，发布后也不删）；`pipeline.py clean` 内置 `[KEEP]` 保护，任何 `out\<片名>\` 路径直接跳过，只清 `out` 根目录的 `*_concat.txt`。细则见 `docs\交付保留-2026-11-27.md`。
+- **交付区目录排序（2026-11-28 大宝定）**：`out\` 下按制作先后加序号，目录顺序即制作顺序——现有 `1-恐怖列车`、`2-蝎尾案`、`3-你的恶习是密室`；以后每交付一条续 `4-`、`5-`。`deliver` 仍以 `out\<片名>\` 写入，交付完成后由大宝的统一编号重命名。
 
-## Pitfalls
+## 封面/发布
 
-- **中文老片txt混合编码**：D:\自动剪辑\alan解说 下的解说稿大部分 GBK、少数 UTF-8+BOM，读取必须自动探测（`try utf-8-sig/utf-8/gb18030`），直接按 UTF-8 读会乱码。
-- 选片优先查**女主**（颜值身材是频道卖点），其次导演，其次冷门度。
-- 生肉片源翻译量大，写稿前确认原片已到手，别对着IMDB简介编剧情。
-- **暴力描写一律隐晦（2026-08 用户改版）**：不写解剖细节（"喉咙被割开/割喉/砍下脑袋/无头尸体/破布娃娃"全部禁用）。套路=拟声词（噗呲噗呲 77次语料）+ 结果（当场归西/没了声息）+ 番茄汁/番茄酱收尾 + 黑话化名场面（砍头→"脑袋搬家"/"被搬了家的老兄"）。动作写"寒光一闪/一刀/一斧"止步，伤口只写到番茄汁为止。
-- 评分制："烂片指数10分满分"时**分数越低越神**（阴风阵阵2.5分），别写反。
+- 封面：`cover --film` 生成两张提示词——**注意默认 scene/background 是旧片模板，必须用 `--title/--scene/--background` 按本片重写**（02 片试过默认会写成《恐怖列车》的夜车包厢）；交 **Codex 公司 1**（本机 bot）用**它自带的生图能力**出图，**禁止接火山/ARK**；自带生图约 1.5MP（4:3 约 1448×1086 / 3:4 约 1086×1448），用 `cover --adopt` 的 lanczos 放大约 1.41 倍落到 2048×1536 / 1536×2048（规范允许缩放，略软）；要原生 2K 先问大宝，不许回退火山。按 `docs\封面交接-Codex公司1.md` 执行。
+- 出图后把两张源图放到一个目录（文件名 `封面-4比3.*` / `封面-3比4.*`），跑 `cover --film <片名> --adopt <目录>`：自动 lanczos 落到交付目录 `out\<片名>\封面-4比3.png`（2048×1536）/ `封面-3比4.png`（1536×2048），并 `ffprobe` 断言；也可用 `cover --resize <4x3源图> <3x4源图>`。
+- 发布信息：`publish --film --title ... --tags ...` 写 `out\<片名>\发布信息.txt`；`--check` 校验话题 ≤4。
+- `deliver` 把 `out\<片名>.mp4` 复制进 `out\<片名>\` 后，会删除 `out` 根目录的 staging 成片；交付目录只留一份 `out\<片名>\<片名>.mp4`。
+- 邮件交付：附件必须是 **MP4**，MIME 用 `video/mp4`，文件名用 ASCII（如 `19_xieweian_720p.mp4`），不要把中文文件名直接塞进 `Content-Disposition`（QQ 邮箱会显示成 .bin）；成片 >50MB 时邮件带不动，只发 720p 压缩版并另给大文件通道。
 
-## Verification Checklist
+## 云主机
 
-- [ ] `check_done.py` 查重通过（不在 63 部已解说库）
-- [ ] 女主颜值/身材卖点明确（选片流）
-- [ ] 6件套齐全：钩子→信息段→正片→"好了 电影结束"→点评→签名
-- [ ] 签名格式："我是艾伦 一个[梗]的阿婆 好了 我要去遛狗了 下期更精彩哦"
-- [ ] 年份/导演/演员真实可查
+- 先按 `scripts\cloud\README.md` 配置 `config.json` 与 `autodl.token`；`pipeline.py cloud --film <片名> --stages motion` 入队，`cloud --list` 看队列。
+- 云端执行器按 `scripts\cloud\run_stage.example.sh` 适配；本机调度器负责开关机与时长上限。
 
-## 参考文件
+## 常用参数
 
-- `scripts/done_movies.json` — 已解说 82 部电影索引（中/英名、年份、导演、女主）
-- `scripts/check_done.py` — 查重脚本
-- `scripts/select_next.py` — 候选池过滤脚本
-- `scripts/validate_script.py` — 稿子结构校验脚本
-- `references/peiyin-voice-contract.md` — **配音主契约**：dianying 管线命令、锁定参数、人名连读等读法约定、交付前核对
-- `scripts/synthesize_alan_cpu.py` — 本地 GPT-SoVITS 克隆音色配音（CPU，语速 1.0，离线退路）
-- `references/voiceover-workflow.md` — 本地 GPT-SoVITS 配音契约
-- `scripts/edit/alan_edit.py` — 剪辑流水线统一入口（init/script/voice/align/shots/match/render/cover/all/status）
-- `scripts/edit/{read_script,align_voice,shot_table,match_edl,render_edl,voiceover}.py` — 剪辑六步
-- `references/edit-pipeline.md` — 剪辑流完整契约（算法血统/长句拆槽/三档精度/已知限制）
-- `scripts/edit/publish.py` — 封面 + 发布信息（调 `vendor/fengmian`）
-- `vendor/fengmian/README.md` — 封面与发布信息的规格、风格预设、交付门禁
-- `scripts/select_cover_frame.py` — 早期封面选帧（抽帧 + 图像统计打分，仅作参考图用）
-- `scripts/gen_jimeng_cover_prompts.py` — 早期即梦封面提示词模板（已被 publish.py 取代）
-- `scripts/validate_publication_info.py` — 早期发布信息校验（5 话题，新链路用 fengmian 的 4 话题）
-- `references/cover-publish.md` — 早期封面/发布契约
-- `vendor/ffmpeg-skill` — 剪辑执行层（MIT，commit 见 `vendor/README.md`）
-- `vendor/movie-narrator` — 匹配算法参考（AGPL-3.0，只借鉴实现未复制代码）
-- `vendor/fengmian` — 发布层（MIT，commit 见 `vendor/README.md`）
-- `vendor/ffmpeg-skill` — 剪辑执行层（MIT，commit 见 `vendor/README.md`）
-- `vendor/movie-narrator` — 匹配算法参考（AGPL-3.0，只借鉴实现未复制代码）
+| 项 | 值 |
+|---|---|
+| 出图 | Qwen-Image 2.1 Q4 GGUF，1536×864，26 步，cfg 1.5，shift 3.1 |
+| 单张耗时基线 | 120–190 s（带 2 张参考图）；>300 s 只重启 ComfyUI 进程 |
+| 运镜 | 慢推 1.00→1.06 / 慢拉 / 横移 4% / 竖移 3% / 微旋 ±0.3° / 手持 ±0.5px；文字卡 flat |
+| 帧分配 | 按绝对时码 `round((next-start)*24)-round((this-start)*24)`，禁逐镜 round(dur*24) |
+| 质感 | grain 24 / 光晕 / 闪烁 / 抖动 4px / 边缘磨损 60px·0.72 / 无长划痕 |
+| BGM | 默认 `D:\@kaifa\@\BGM` 无版权库按故事递进选 2–5 支；铅黄片固定 `tupian/assets/bgm/铅黄 悲伤 Spirit_of_the_Dead.mp3`，音量 0.22 |
+| 女主/女配造型 | 身材按“前凸后翘、腰细胯圆、S-curve、身材傲人、紧身显形”出；**胸围必须雄伟**；领口默认**允许一点浅乳沟**（一字领下移到锁骨下方，胸仍完全包住；不露胸、不露乳头、不露内衣、不深 V）；**美女关键帧 ≥60%**（`beauty` 门禁）；清凉/性感镜头仍一律全景、人物缩小；19《蝎尾案》外观按 legacy 豁免，美女 60% 比例仍检查 |
+| 封面 | 独立 AI 海报（Codex 公司 1 自带生图，**禁止火山/ARK**），2048×1536 与 1536×2048 各一张，全幅满画面，红色毛笔主标横贯顶部约占版面九成，**无副标、无署名、无黑边**；女主一字领或高领、不露沟；见 `docs\封面规范-2026-11-25.md` |
+
+## 踩过的坑
+
+- `gen_keys` 挂了定妆图会把人物拉成半身像：全景/群像镜只挂场景锚点，不挂 cast。
+- 场景锚点要按机位分别出（门口位 / 过肩位 / 低机位），一个场景只出一张中性全景，必然"千篇一律"。
+- ComfyUI 端口 8288，静默启动 `start_hidden.vbs`；出图前确认显存没被 llama-server 占住。
+- 长任务一律后台分离（`Start-Process -WindowStyle Hidden` + 轮询日志），前台管道会被超时杀掉。
+- `cast_spec.json` / `scene_spec.json` 按片写在 `tupian\refs\<片名>\`，不再全片共用一份。
+- 旧剪辑管线（原片匹配、EDL、锚点补偿、render_edl、ffmpeg-skill）已清除，不参与出片。

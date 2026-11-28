@@ -8,8 +8,8 @@ description: 用「配音真实时码 + 口播稿」驱动静帧电影化出片�
 一条「配音 + 口播稿」→「全 AI 原创画面成片」的工程化管线。
 画面是**静帧 + 亚像素运镜 + 胶片质感**，不是逐镜图生视频——12 GB 卡上这是唯一能在半天内出 10 分钟片的形态。
 
-> 全流程命令与阶段细则见 `docs/PIPELINE.md`，统一入口 `pipeline.py`（`doctor / keys / render / compose / sfx / remux / film / all / deliver`）。
-> 分段边界与片名在 `segments.json`；封面与发布信息模块已内置 `vendor/fengmian/`。除配音（外部 GPT-SoVITS）外，本管线自包含。
+> 全流程命令与阶段细则见根目录 `D:\@kaifa\Alan\SKILL.md`；统一入口是根 `pipeline.py`（`doctor / script / voice / segments / storyboard / cast / anchors / share-refs / keys / review / sfx / motion / compose / film / deliver / loudness / clean / cover / publish / cloud`）。
+> 分段边界见 `films\<片>\build\story_segments.json`；封面按 `docs\封面规范-2026-11-25.md` 用 `image_gen` 独立出图（发布层参考根目录 `vendor\fengmian\`）。除配音（外部 GPT-SoVITS）外，本管线自包含。
 
 ## 输入契约
 
@@ -21,7 +21,7 @@ description: 用「配音真实时码 + 口播稿」驱动静帧电影化出片�
 | `projects/<段>/content.json` | 是 | 人写分镜内容（景别/运镜/角色/场景/中文画面/英文 prompt/音效） |
 | 定妆图 `cast/*.png`、锚点图 `scenes/*.png` | 是 | 关键帧一律以锚点为 `image_1` 做编辑派生，不纯文生图 |
 
-> 禁止用 `segments.json` 的 `est_sec`（估算偏大约 24%），一律用 `voice_piyin.json` 的实测时码。
+> 禁止用 `segments.json` 的 `est_sec`（估算偏大约 24%），一律用 `voice_peiyin.json` 的实测时码。
 
 ## 目录
 
@@ -47,7 +47,9 @@ tupian/
 |---|---|---|
 | **1 分镜** | `分镜表.md` + `shots.json` | 段落边界、每镜 2–4 s、运镜与内容是否对得上 |
 | **2 定妆/锚点** | `cast/*.png` `scenes/*.png` | 脸是否够真、是否符合 1988 年代、是否像某个真实演员（红线） |
-| **3 关键帧** | `keys/*.png` | 构图/景别/光线/人物一致性 |
+| **3 关键帧** | `keys/*.png` | 构图/景别/光线/人物一致性；**每 6 张一批，出完立即 `review_sheet` 审一遍**，不合格当场改写重出 |
+
+关键帧阶段铁律：不许整段跑完再审查。`gen_keys.py` 默认 `--batch 6 --review`，每批结束自动出接触表；锚点/定妆一张都没挂上（`refs=0`）时报 `[REF_MISS]` 直接拒出，避免整批白跑。
 | **4 成片** | `clips/*.mp4` `out/<段名>_1080p24.mp4` | 运镜是否顺、静帧是否"活"、音画是否同步 |
 
 每阶段交付后**等用户点头再进下一阶段**，不自动连跑。
@@ -105,6 +107,15 @@ ffmpeg -y -i "pick/<id>_<t>.png" -vf "scale=768:-2" "pick/ref768_<id>_<t>.png"
 
 本片已验证的角色↔帧位映射：玛德 1500s（藏蓝 polo+徽章）、法克 1530s（大卷发+薄荷绿条纹衫）、谢特 1524s（胖+图案衬衫+啤酒罐）、老伯 3680s（61:20 络腮胡+挂脖耳机）。
 
+## 定妆固化：身材/雄伟胸围/浅乳沟/美女 60%（2026-11-26 v2，全局默认）
+
+- 身材：前凸后翘、腰细胯圆、S-curve、**身材傲人**、紧身显形；cast 至少一张侧后 45° 或侧身，腰胯要看得见。
+- 胸围：女主/女配**必须雄伟**——全局措辞 `voluptuous hourglass figure with a proud full bust ...`，按角色可再加大（19 小拉“大 2 号”仍是加大样板）。
+- 领口：默认**允许一点浅乳沟**——`a straight one-line boat neckline lowered to sit below the collarbones, the neckline showing a small modest amount of cleavage while the breasts stay fully covered`；禁露胸、露乳头、露内衣、深 V。要严领口的角色在 cast_spec 写 `"neckline": "strict"`，只有这种角色才保留 `cleavage` 负词。
+- 全局 negative 模板：去掉 `cleavage, low-cut neckline, low-cut top, revealing outfit`，保留 `exposed breasts, nudity, topless, exposed nipples, deep v neckline, lingerie, bare midriff`。
+- 技术：规则集中在 `scripts/appearance_policy.py`；`gen_cast.py` 启动即审（硬项不过退出，`--ignore-policy` 仅限豁免片）；`scripts/beauty_ratio.py` 统计全片关键帧；`pipeline.py keys / film` 出图前、拼片前强制跑，<60% 或负词不合规直接退出。`pipeline.py beauty --film <片>` 可单独查看。
+- **19《蝎尾案》**：`cast_spec.json` 写 `"appearance_policy": "legacy"`，外观审计跳过；其定稿样板（houli 白色吊带大胸、mimi 侧身解两扣、lara 一字领低一点 + 大 2 号 + 一点乳沟）保留不改，复审图在 `out\19-蝎尾案\`。**美女 60% 比例不跳过**：2026-11-26 大宝要求重排关键帧，`beauty_ratio.py` 对 legacy 片也强制比例（只豁免外观硬项与 cleavage 负词检查）。
+
 ## GPU 退化与恢复（固化 2026-11-20）
 
 单张 1536×864 / 26 步的健康基线是 **120–145 s**（带 2 张参考图）。
@@ -115,7 +126,7 @@ ffmpeg -y -i "pick/<id>_<t>.png" -vf "scale=768:-2" "pick/ref768_<id>_<t>.png"
 ```powershell
 Stop-Process -Id <ComfyUI pid> -Force
 Start-Process -FilePath "D:\@kaifa\ComfyUI\python_embeded\python.exe" `
-  -ArgumentList "-s","ComfyUI\main.py","--windows-standalone-build","--listen","127.0.0.1","--port","8188" `
+  -ArgumentList "-s","ComfyUI\main.py","--windows-standalone-build","--listen","127.0.0.1","--port","8288" `
   -WorkingDirectory "D:\@kaifa\ComfyUI" -WindowStyle Hidden
 ```
 
@@ -135,7 +146,7 @@ Start-Process -FilePath "D:\@kaifa\ComfyUI\python_embeded\python.exe" `
 
 ## BGM（固化 2026-11-20）
 
-铅黄 / 欧洲老电影解说固定用 `D:\@kaifa\@\@风格动画BGM\铅黄 悲伤 Spirit_of_the_Dead.mp3`，音量 0.22，入 1.5 s / 出 2 s 淡变，`amix normalize=0` 不压人声。`compose.py --bgm ... --bgm-vol 0.22`。
+铅黄 / 欧洲老电影解说固定用 `tupian\assets\bgm\铅黄 悲伤 Spirit_of_the_Dead.mp3`，音量 0.22，入 1.5 s / 出 2 s 淡变，`amix normalize=0` 不压人声。`compose.py --bgm ... --bgm-vol 0.22`。
 
 ## 内容红线：清凉镜头一律全景（固化 2026-11-20）
 
@@ -152,8 +163,8 @@ Start-Process -FilePath "D:\@kaifa\ComfyUI\python_embeded\python.exe" `
 
 - 信源 `build/censor_rects.json`：`{"段id/帧名": [[x,y,w,h], …]}`，坐标按 1536×864 关键帧量；只写**人眼确认过真露沟**的帧。
 - 框位口径：压住乳沟且留 10–15% 余量，不碰脸、不碰字幕带（底部 200px）、不碰旁人；同帧多个女主各给一块。
-- 命令：`python pipeline.py censor`（只重渲命中段，其余段沿用原成片，画质不二次损失；`--dry-run` 先看会重出哪几段）。
-- 工序：`censor_cleavage.py` 写 `keys_safe/` → `render --keys-dir keys_safe --out-suffix _douyin` → `compose --suffix _douyin` → `sfx_remux --suffix _douyin` → 无损 concat。
+- 命令：根 `pipeline.py` 目前没有 `censor` 子命令（09 片由旧 `tupian\pipeline.py` 完成，该入口已清除）；重做时按下面工序手工调用。
+- 工序：`censor_cleavage.py` 写 `keys_safe/` → `render_motion.py --keys-dir keys_safe` 重渲命中段 → `compose.py` 混音（含 sfx）→ 无损 concat。
 - **禁全自动**：NudeNet 的 `FEMALE_BREAST_COVERED` 会把米色/薄荷色衬衫的男角色、绿皮小恶魔误判成女性胸部，自动框位会糊掉男人胸口；本片实测 219 帧只有 7 帧真露沟，所以说"自动打码"省不了事，只会多一轮返工。
 - 验收：抽帧看框位（`projects/<段>/qa_censor/*_cmp.jpg`）；打码版与原版时长、响度、字幕必须完全一致。
 - **同一帧有多人时逐个过，别只看最显眼那个**：09/S11 三女主、10/S10 两位浴巾女就是两次退回的案例（S10 先只框了左面红发女，右面金发女漏了）。定框时按「人」列表核对，一人一块，缺一块重跑整段。
@@ -240,11 +251,21 @@ python -c "import importlib.util;spec=importlib.util.spec_from_file_location('sf
 - 换读音只改同音字/换词，合成后 `atempo` 拉回原组时长再原位替换 `voice_groups\trim\*.wav`，concat 重建后总长必须与原 `配音.wav` 完全一致（时间轴不动）。
 - 改词会牵动字幕：同时改 `voice_peiyin.json` 与对应 `voice_groups\g0xx.json` 的 text，并重合成对应段落，否则字幕与配音不一致。
 
+## 配音验收：两字级漏读必须抓（2026-11-24 固化）
+- 旧验收 `voice_asr_check.py` 默认 `--min-span 3`，**两字漏读会放过**（"玛德""下个""是谁"）。一律跑 `--min-span 2`。
+- 组尾被截是系统性问题，不是个别句子：合成后按 `配音.wav` + `voice_peiyin.json` 的时码切片逐句转写，漏字就整片重合成。
+- 修复路径：`python pipeline.py voice --film <片> --rebuild` → `scripts\voice\rebuild_voice.py`。它按原 104 条分句原文逐条重合成，每组合成完立刻单组转写验收（两字级），不合格当组重来；trim 阈值 300、pad 60 ms（旧版 600/10 ms 会切掉软起音）；最后重拼 `配音.wav` 并重写 `voice_peiyin.json`。
+- 配音时长一变，时间轴必须整条重排：`pipeline.py segments` 先重算段边界 → `storyboard --segment` 八段重跑 → `motion` → `compose` → `film`。段边界只认 `films\<片>\build\story_segments.json`，不许再把时码写死在脚本里。
+- 验收口径：重跑 `scripts\voice\check_by_time.py --min-span 2`，必须是 `0 组有问题`。
+
 ## 音效轨（2026-11-21 二次修订：只留关键处、只用实录）
 - 原则：普通场合不加音效。只铺用户点名的几类——浴室/花洒水流、笑声、脚步声、尖叫/惨叫、倒地/放倒/摔。
 - 库：**项目内** `assets\sfx`（已拷入人声/水声/脚步/CC0 实录；不再读 `D:\@kaifa\@\音效素材`）。实录拟音含 Kenney CC0：footstep-concrete/wood、punch-soft/hit、water-drop、door-creak、cloth。不要用程序合成的拟音（用户已否决，效果差），`人造_电影拟音` 已删。
-- 铺轨：`scripts\sfx_build.py`（`pipeline.py sfx`）—— 只匹配上述关键词，单镜最多 2 个元素，每条约 2 秒、去头静音、淡入淡出；浴室戏用真实水声（`划水声.mp3`）交叉淡接成 2–3.6 秒水底噪。
-- 混流：`scripts\sfx_remux.py`（`pipeline.py remux`；`-c:v copy` 只换音轨；sfx volume 0.90 + `amix normalize=0` + `alimiter 0.94`）。10 分钟片的关键音效总数控制在 50–60 个。
+- 铺轨（2026-11-24 改版）：`scripts\sfx_build_film.py`（`pipeline.py sfx --film …`）分两层——
+  1) 环境床：低频车体轰鸣 + 轨缝咔哒 + 车外风雪（本机没有实录火车素材，所以这一段用程序化噪声合成，只做背景床，音量压在 −22 dB 左右）；
+  2) 点位 foley 全部用**实录**：笑声/尖叫/惨叫/脚步/门轴/关门/砸击/落水/水滴（`assets\sfx`），按镜头画面关键词落点，单镜最多 2 个元素。
+- 混流（2026-11-24 改版）：不再单独 remux，改由 `compose.py` 直接三段混音——人声 + BGM(0.22) + sfx(`--sfx-vol 0.55`) → `loudnorm=I=-14:TP=-2.0` → `volume=0.6dB` → `alimiter=limit=0.80`；导出后必须复测，真峰 ≤ −1.0 dBTP。
+- 音效轨文件落在 `projects\<段>\sfx.wav`（段内相对时码，48k 单声道），compose 发现即自动混入。
 - **笑声必须听得出**：浴室戏的水底噪会盖住笑声，`laugh()` 先按峰值归一到 0.75，笑声元素在含水镜里延后到镜内 +1.85 s 落点（约全片 4.5–5.6 s），增益 0.40；验收看 stem 该窗口 peak ≥0.35。
 - 多音字（2026-11-21 定稿）：
   - 同行 = **háng**（道上同行，同航改读）；
@@ -260,3 +281,20 @@ python -c "import importlib.util;spec=importlib.util.spec_from_file_location('sf
 - 片尾"评论/收尾"段不要只排剧情收束镜头：**多排美女素材**（女主/配角的高光、慢镜、回眸、笑闹），持续拉停留与完播。
 - 做法：评论段落的分镜表按"每 2–3 句插一个美女镜头"排；素材优先从本片已出的高颜值键帧里选，不够再补按 `cast_spec.json` 定妆重出，人物不与前面撞脸。
 - 与"清凉镜头一律全景"并行：性感镜头仍用全景/缩小人物，避免平台风控。
+
+## 提示词控制（2026-11-28 复验，02《你的恶习是密室》）
+
+- **领口收放**：Qwen 对 `scoop neckline + cleavage` 会系统性画深（同一个 seed 改措辞也压不住）。
+  要"露一点、不太多"时用方领横切：
+  `a straight square neckline cut horizontally high across the chest, the fabric covering the top of the bust completely, only a narrow sliver of skin below the collarbones`；
+  要"浅乳沟"就用 `a rounded scoop neckline cut across the top of the bust, showing a moderate but clearly visible line of cleavage`。
+  照着大宝的参考图（绿裙+米开衫）那张的措辞最稳：`cream knitted twinset cardigan over a dark forest-green dress`。
+- **睡裙/床戏防露腰**：写 `long sleeves, covering her to the waist` / `a high round neck`，
+  否则模型会给短上衣+露腰（02 片 S02a 因此重出过一次）。
+- **镜中窥视类镜头**：只写 "a pair of eyes in the dark gap" 画不出来；要写
+  `two small bright eye-reflections in the black gap, unmistakably a watcher in the dark, the eyes the only highlight`。
+- **衣色去白**：女主和女配同时在场时，女主的白色系会被女配撞掉；主裙改 `deep wine-red`、
+  泳池改 `pale dusty-blue`、睡裙改 `pale dusty-rose`，围裙改 `muted olive`，开衫改 `camel`。
+- **`gen_keys` 读 `shots.json`**：改 `content.json` 的 prompt / cast 后必须重跑该段
+  `pipeline.py storyboard --segment S0x`，`keys --ids ... --force` 才会用上新 prompt。
+- **定稿槽位**：`gen_keys` 只认 `cast\<id>_a.png` / `scenes\<scene>_a.png`；定稿就是覆盖 `_a`。

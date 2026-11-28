@@ -1,0 +1,305 @@
+{
+  "schema": "alan/tupian/scenes@1",
+  "film": "19-蝎尾案",
+  "era": "1971 Italian-Spanish giallo / London-Athens",
+  "style_suffix": "1971 giallo film still, empty location with no people, 35mm Eastmancolor negative, visible organic grain, slight halation on practicals, period-accurate 1971 production design, camera at chest height unless stated, off-centre composition, foreground obstruction in frame, practical motivated lighting only, no text, no lettering, no signage",
+  "negative": "people, faces, hands, text, watermark, lettering, neon letters, modern cars, LED lighting, smartphone, CGI look, cartoon, oversaturated HDR, symmetrical composition, centered subject, clean studio lighting, empty white background, flat lighting",
+  "scenes": [
+    {
+      "id": "scene_hotel_ext",
+      "name": "雅典酒店门口 · 夜色与出租车",
+      "used_by": [
+        "S48"
+      ],
+      "prompt": "1971 grand hotel entrance in Athens at night, empty: a cream taxi idling at the curb with its meter lamp lit, a canopy over the marble steps, potted palms, brass doors without lettering, a porter's stand, warm lobby light spilling through the glass, blue night sky and a single street lamp, camera from the curb at car-window height looking up the steps, foreground of the taxi's hood and a wing mirror blurred at the lower left, wide framing, no lettering on the canopy, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_plane_ext",
+      "name": "夜空 · 客机爆炸远景",
+      "used_by": [
+        "S14",
+        "S15"
+      ],
+      "prompt": "night sky far above the Pacific, empty of people: a 1971 four-engine airliner silhouette hanging in darkness, a sudden orange fireball blooming from the fuselage, burning debris trailing sparks down through cloud tops, the sea far below catching a dull red reflection, thin moonlight, camera at a distant high angle with the aircraft small in the upper right third, foreground of cloud wisps blurred across the bottom, wide framing, no lettering on the fuselage, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_nightclub",
+      "name": "海边夜总会 · 酒会全景（暖红金）",
+      "used_by": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "prompt": "1971 seaside nightclub interior in Athens, empty just before the crowd arrives: mirrored ball throwing small patches of light across a parquet dance floor, curved red velvet banquettes with low marble tables, a row of champagne coupes and an overturned glass, a three-piece bandstand with a drum kit and microphone stand with NO lettering, heavy velvet curtains at the back, warm amber bulbs and one cold blue spill from the open terrace doors, cigarette haze in the beams, camera high in the corner looking down at a two-degree tilt, foreground of a blurred bottle neck and a chair back at the bottom edge, nothing centred, 1971 production design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_bathroom",
+      "name": "酒店浴室 · 镜前（蒸汽）",
+      "used_by": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "prompt": "1971 hotel bathroom thick with steam, empty: a wide mirror half-fogged above a green marble vanity, a chrome hair dryer on a hook, an open towel rail with one white towel, pale mint tiles, a bath curtain half drawn on brass rings, condensation running in beads down the glass, a single warm bulb above the mirror haloed by mist, the rest of the room falling to dim green shadow, camera just behind the bath curtain edge which blurs the left third of the frame, medium wide framing, no products with lettering, 1971 bathroom fittings, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_plane_cabin",
+      "name": "夜航客机 · 舷窗与过道",
+      "used_by": [
+        "S14",
+        "S15"
+      ],
+      "prompt": "interior of a 1971 long-haul airliner at night, empty cabin: rows of tan leather seats with folded headrest covers, oval windows showing dark cloud tops and a thin moon, overhead bins in cream plastic without lettering, a service cart half in shadow at the far end of the aisle, warm reading lamps over empty seats, cold blue night pressing at the windows, camera low in a seat row looking down the aisle toward the rear galley, foreground of a seat back and a seat-belt buckle blurred at the lower right, asymmetric composition, 1971 cabin design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_sea_wreck",
+      "name": "夜海 · 残骸与探照灯（远景）",
+      "used_by": [
+        "S16",
+        "S17"
+      ],
+      "prompt": "night exterior over open ocean, empty of people: scattered wreckage of an airliner floating on black water, a torn tail section tilted up, orange life jackets and silver suitcases bobbing, a coast guard searchlight sweeping across the swell from far off-frame, burning fuel reflecting on the water in a long amber smear, rain and spray in the air, camera high on a rescue vessel looking down at a 30-degree angle, foreground of a wet steel rail blurred at the bottom edge, wide framing, no lettering on the wreckage, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_office_london",
+      "name": "伦敦保险公司 · 办公室（冷窗暖灯）",
+      "used_by": [
+        "S19",
+        "S20"
+      ],
+      "prompt": "1971 London insurance office interior, empty: a heavy mahogany desk with a green blotter, an adding machine, a rotary telephone and a stack of policy folders, tall windows with half-drawn venetian blinds throwing cold grey daylight in stripes, a wall of filing cabinets, a coat stand in the corner, one warm desk lamp left on, dust in the slatted light, camera at desk height from the client's chair, foreground of a leather chair back and an ashtray blurred at the left edge, medium framing, no lettering on folders or signage, 1971 office design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_houli_flat",
+      "name": "伦敦公寓 · 客厅与里屋电话",
+      "used_by": [
+        "S18",
+        "S21"
+      ],
+      "prompt": "1971 London flat interior, empty: a cream rotary telephone on a small side table beside a velvet armchair, a half-empty glass, a folding screen partly open onto a darker inner room, floral wallpaper, a gas fire glowing low, heavy curtains drawn against grey afternoon, a suitcase open on the rug with a fur coat half out, camera from the doorway at a slight angle, foreground of the door jamb soft and dark at the right edge, medium wide framing, no lettering on any object, 1971 interior design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_xiaofei_room",
+      "name": "苏豪破屋 · 被翻乱（脏暖）",
+      "used_by": [
+        "S24",
+        "S25",
+        "S32"
+      ],
+      "prompt": "1971 Soho rented room, empty and ransacked: a narrow unmade bed with stained sheets, a chest of drawers pulled open with clothes on the floor, an upturned chair, scattered pills and a bent spoon on a low table, peeling wallpaper, a single bare bulb hanging low and swinging slightly, a window with a torn blind letting in dirty amber street light, dust and glass on the boards, camera low near the floor at a two-degree tilt, foreground of an overturned bottle blurred at the bottom right, no lettering on labels, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_hotel_dining",
+      "name": "雅典酒店餐厅 · 门口与桌位",
+      "used_by": [
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37"
+      ],
+      "prompt": "1971 grand hotel dining room in Athens, empty: white tablecloths with silverware and small lamps under pleated shades, high-backed chairs, a marble column, French doors open to a terrace with blue dusk and cypress beyond, a maître d' stand with a blank reservation book, warm chandelier light pooling on the tables, cold blue evening air at the doors, camera at table height from an empty chair looking toward the entrance, foreground of a folded menu and wine glass blurred at the left edge, medium wide framing, no lettering on menu, 1971 hotel design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_theatre_corridor",
+      "name": "旧剧院走廊 · 黑长纵深",
+      "used_by": [
+        "S42",
+        "S43",
+        "S44",
+        "S45"
+      ],
+      "prompt": "1971 abandoned theatre corridor, empty at night: a long narrow passage receding off-centre, faded red carpet worn to the backing, peeling gold moulding, dark doors without numbers, a fallen playbill face-down on the boards, one caged bulb at the far end haloing in the dust, deep black at the sides, camera low near hip height looking down the corridor, foreground of a velvet rope and stanchion blurred at the right edge, strong depth layering, no lettering on posters, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_theatre_alley",
+      "name": "剧院后巷 · 砖墙与铁梯",
+      "used_by": [
+        "S44"
+      ],
+      "prompt": "1971 theatre back alley at night, empty: wet cobblestones, a high brick wall with a rusted fire escape, overflowing bins, steam venting from a basement grate, a single sodium lamp at the corner casting a hard amber pool, blue-black sky above, laundry lines crossing the gap, camera tilted up at the fire escape from a low corner, foreground of a broken crate blurred at the bottom left, no lettering on bins, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_bank_counter",
+      "name": "雅典银行 · 铁栅柜台",
+      "used_by": [
+        "S46",
+        "S47"
+      ],
+      "prompt": "1971 Athens bank interior, empty: a long counter under iron grilles, brass teller windows with blank plaques, a mechanical adding machine, neat stacks of banknotes in a counting tray, marble floor, high ceiling with a slow fan, cold daylight from the tall doors mixed with warm counter lamps, camera on the customer side at counter height, foreground of the grille bars in soft focus across the left third, medium framing, no lettering on plaques or notes, 1971 bank design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_hotel_room",
+      "name": "酒店客房 · 地毯与皮包（事后）",
+      "used_by": [
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "prompt": "1971 hotel room after a struggle, empty of people: a beige carpet with a dark spreading stain near the bed, an overturned nightstand lamp still lit on the floor, a woman's handbag spilled open with a lipstick and compact scattered, a suitcase open on the luggage rack, curtains half drawn over a balcony with night beyond, warm lamp light from the floor throwing long shadows up the wall, camera low near the carpet at a slight angle, foreground of a chair leg and a fallen shoe blurred at the right edge, no lettering on any object, 1971 hotel design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_police_office",
+      "name": "雅典警局 · 探长办公室",
+      "used_by": [
+        "S52",
+        "S53",
+        "S54",
+        "S55",
+        "S81"
+      ],
+      "prompt": "1971 Athens police office, empty: a cluttered wooden desk with case folders, an overflowing ashtray, a green glass lamp, a felt hat on the corner, a wall map of the Aegean with no lettering, tall shuttered windows with slats of hot afternoon light, a ceiling fan still, chairs worn smooth, camera from the visitor's chair at desk height, foreground of a chair back and a hat brim blurred at the bottom left, medium framing, no lettering anywhere, 1971 office design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_lara_flat",
+      "name": "小拉公寓 · 浴室门口（冷白）",
+      "used_by": [
+        "S56",
+        "S57",
+        "S59",
+        "S60",
+        "S61"
+      ],
+      "prompt": "1971 fashionable Athens apartment, empty: an open bathroom door spilling cold white tile light into a warm hallway, a discarded silk robe on the floor, a marble console with a hand mirror and a perfume bottle without lettering, a closed bedroom door beyond, morning light from a tall window cutting across the wall, camera from the hallway at waist height looking into the bathroom doorway, foreground of the door frame soft and dark at the left edge, medium framing, 1971 interior design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_bar_alley",
+      "name": "酒吧后巷 · 巷口与尽头（夜）",
+      "used_by": [
+        "S62",
+        "S63"
+      ],
+      "prompt": "1971 back alley behind a bar at night, empty: a neon tube frame with NO letters glowing dull red above a steel door, wet asphalt reflecting it, stacked crates and a overflowing bin, a bare bulb over the door, the alley narrowing to black at the far end, thin mist, camera low at the alley mouth looking down its length, foreground of a crate corner and a puddle blurred at the bottom edge, no lettering, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_newsroom",
+      "name": "报社资料室 · 旧案卷与剪报",
+      "used_by": [
+        "S64",
+        "S66",
+        "S68",
+        "S69"
+      ],
+      "prompt": "1971 newspaper archive room, empty: long shelves of bound volumes with blank spines, a reading table with a stack of old case files and a magnifying glass, a typewriter with a half-typed sheet, green shaded lamps, dust motes in the still air, tall window with grey city light, camera from the end of the table at a low angle, foreground of a shelf edge and a hanging lamp blurred at the right, medium framing, no readable lettering, 1971 newsroom design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_darkroom",
+      "name": "暗房 · 红灯与照片绳",
+      "used_by": [
+        "S68",
+        "S70",
+        "S71",
+        "S72",
+        "S73",
+        "S74"
+      ],
+      "prompt": "1971 photographer's darkroom, empty: a red safelight glowing over a tray of developer, prints hanging from a wire with pegs, an enlarger on a bench, a bowl of stop bath, tongs, the room steeped in deep red dark, one edge of light under the door, camera at bench height from the corner, foreground of the door frame and a hanging print blurred at the left edge, medium framing, no lettering on prints, 1971 darkroom equipment, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_mimi_flat",
+      "name": "幂幂公寓 · 地板与窗（晨光）",
+      "used_by": [
+        "S75",
+        "S76"
+      ],
+      "prompt": "1971 reporter's apartment living room, empty: a low couch with a knitted throw, a coffee table with an ashtray, a typewriter and scattered contact sheets, a window with white curtains moving in the morning breeze, a small bookcase, parquet floor with a rug, an open French window onto a balcony with Athens rooftops beyond, soft morning light flooding in low, camera near floor level looking across the rug toward the window, foreground of a table leg soft at the bottom right, no readable lettering, 1971 interior design, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_harbor",
+      "name": "比雷埃夫斯港 · 游艇码头",
+      "used_by": [
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "prompt": "1971 Piraeus harbour, empty at golden hour: a white motor yacht moored stern-to at a concrete quay, ropes and fenders, blue water with oil sheen, cranes and masts in the distance without lettering, a hot hazy sun low over the hills, gulls in the air, camera on the quay at mooring height looking along the hull, foreground of a bollard and coiled rope blurred at the left edge, wide framing, 1971 harbour, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_yacht_deck",
+      "name": "游艇甲板 · 船头与栏杆（烈日）",
+      "used_by": [
+        "S84",
+        "S85",
+        "S86",
+        "S87",
+        "S93"
+      ],
+      "prompt": "1971 white motor yacht deck at sea, empty: polished teak planks, a bow rail and a coiled line, a canvas awning over a small seating area with cushions, a glass with melting ice on a table, the Aegean horizon hard and blue behind, sun glitter on the water, camera at rail height from the bow looking back along the deck, foreground of the rail and a rope end blurred at the bottom right, wide framing, no lettering on the hull, 1971 yacht, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_yacht_cabin",
+      "name": "游艇舱内 · 床铺与电台",
+      "used_by": [
+        "S88",
+        "S95",
+        "S96",
+        "S101",
+        "S102"
+      ],
+      "prompt": "1971 yacht cabin interior, empty: a narrow bunk with rumpled sheets, a small chart table with a marine radio and a headset, an open porthole showing blue sea light rippling on the ceiling, a fruit knife on a plate, a locker door ajar, warm cabin lamp and cool porthole reflections crossing, camera from the doorway at bunk height, foreground of the door frame and a hanging towel blurred at the left edge, medium framing, no lettering on radio, 1971 yacht interior, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_sea_cave",
+      "name": "水下岩洞 · 麻袋与光柱",
+      "used_by": [
+        "S89",
+        "S90",
+        "S91"
+      ],
+      "prompt": "underwater sea cave off a rocky coast, empty: a low chamber with green-blue water, a bulging canvas sack wedged on a rock shelf, kelp and anemones, a shaft of sunlight piercing from a surface opening and scattering through the water, particles suspended, camera just below the surface looking down into the cave at an angle, foreground of a rock edge blurred at the top corner, no lettering on the sack, 1971 underwater photography, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_reef",
+      "name": "礁石滩 · 浅水与浪（午后）",
+      "used_by": [
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108"
+      ],
+      "prompt": "rocky reef shore in the Aegean at late afternoon, empty: jagged wet limestone ledges, shallow turquoise water surging between them, white foam and spray, a distant white yacht anchored offshore, harsh sun low and a hard shadow under the rocks, camera low at water level looking along the ledge toward the open sea, foreground of a wet rock and a swirl of foam blurred at the bottom left, wide framing, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_hospital",
+      "name": "雅典医院 · 门口台阶（晨）",
+      "used_by": [
+        "S110",
+        "S111",
+        "S112"
+      ],
+      "prompt": "1971 Athens hospital entrance in the morning, empty: wide white marble steps, a tall doorway with a canopy, potted palms, a bench, sunlight raking across the stone, a few parked cars at the curb, camera from the bottom of the steps looking up at the doors, foreground of a stone bollard blurred at the right edge, wide framing, no lettering on the building, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_cufflink",
+      "name": "蝎尾金袖扣 · 证据特写（深色桌面）",
+      "used_by": [
+        "S69",
+        "S75",
+        "S97"
+      ],
+      "prompt": "macro still life of a gold cufflink shaped like a scorpion with a curved tail, lying on a dark polished desk beside a black-and-white photograph and a magnifying glass, hard single warm lamp from the upper left, deep shadow and a thin specular highlight along the scorpion tail, dust specks, camera straight down at a slight angle, extreme close framing with the cufflink off-centre to the right, no lettering, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_office_night",
+      "name": "警局走廊 · 夜（吊灯与门）",
+      "used_by": [
+        "S53",
+        "S55"
+      ],
+      "prompt": "1971 police station corridor at night, empty: green-painted walls, a row of doors with frosted glass panels without lettering, one bulb in a wire cage mid-corridor, a bench and a standing ashtray, waxed floor reflecting the light, camera down the corridor at hip height, foreground of a door edge soft at the right, medium wide framing, no lettering, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    },
+    {
+      "id": "scene_terrace_dusk",
+      "name": "酒店露台 · 爱琴海黄昏（蓝金）",
+      "used_by": [
+        "S13",
+        "S22",
+        "S23"
+      ],
+      "prompt": "1971 hotel terrace above the Aegean at dusk, empty: whitewashed parapet, a small wrought-iron table with two chairs, a glass of ouzo turning cloudy, cypress and white cubic houses dropping toward a deep blue sea, the sun a low amber smear on the horizon, bougainvillea at the corner, camera at parapet height looking out over the water, foreground of a chair back and the table edge blurred at the bottom left, wide framing, no lettering, 1971 film still, Eastmancolor 35mm, warm amber key against muted teal shadows, low contrast, visible organic grain, soft halation, no text"
+    }
+  ]
+}

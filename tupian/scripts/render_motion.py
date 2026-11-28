@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REM = ROOT / "remotion"
 PUB = REM / "public"
-KEYS = PUB / "keys"
+KEYS_BASE = PUB / "keys"
 
 
 def main():
@@ -22,11 +22,13 @@ def main():
     ap.add_argument("--keys-dir", default=None,
                     help="关键帧目录（相对项目目录，默认 keys；抖音安全版用 keys_safe）")
     ap.add_argument("--out-suffix", default="", help="输出文件名后缀，如 _douyin")
+    ap.add_argument("--dry-run", action="store_true", help="只生成 segment.json 并打印，不渲染")
     a = ap.parse_args()
 
     proj = ROOT / "projects" / a.project
     data = json.loads((proj / "shots.json").read_text(encoding="utf-8"))
-    KEYS.mkdir(parents=True, exist_ok=True)
+    keys_dir = KEYS_BASE / a.project
+    keys_dir.mkdir(parents=True, exist_ok=True)
 
     src_dir = Path(a.keys_dir) if a.keys_dir else (proj / "keys")
     if not src_dir.is_absolute():
@@ -41,10 +43,10 @@ def main():
                 src = fallback[i % len(fallback)]
             else:
                 continue
-        dst = KEYS / f"{s['id']}.png"
+        dst = keys_dir / f"{s['id']}.png"
         if src.resolve() != dst.resolve():
             shutil.copyfile(src, dst)
-        specs.append({"id": s["id"], "src": f"keys/{s['id']}.png",
+        specs.append({"id": s["id"], "src": f"keys/{a.project}/{s['id']}.png",
                       "frames": 0,
                       "move": s["move"], "seed": i * 37 + 11})
 
@@ -68,6 +70,11 @@ def main():
     out = proj / "out"
     out.mkdir(parents=True, exist_ok=True)
     target = out / (f"{a.project}_silent{a.out_suffix}.mp4")
+    if a.dry_run:
+        print(f"[dry-run] {len(specs)} 镜 / {sum(s['frames'] for s in specs)/24:.2f}s -> {target}")
+        print("segment.json ->", PUB / "segment.json")
+        shutil.rmtree(keys_dir, ignore_errors=True)
+        return
     cmd = [str(REM / "node_modules" / ".bin" / "remotion.cmd"), "render",
            "src/index.ts", "Segment", str(target),
            f"--concurrency={a.concurrency}", "--log=verbose"]
@@ -77,6 +84,7 @@ def main():
     if rc != 0:
         sys.exit(f"Remotion 渲染失败 rc={rc}")
     print(f"OK -> {target}  ({len(specs)} 镜 / {sum(s['frames'] for s in specs)/24:.2f}s)")
+    shutil.rmtree(keys_dir, ignore_errors=True)  # 本段渲染完即删本段 keys，避免 public\keys 累积
 
 
 if __name__ == "__main__":

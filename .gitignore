@@ -20,3 +20,15 @@ build/
 
 # 交付目录（成片 + 封面 + 分卷包，GB 级，只留在本机/云盘）
 out/
+
+# 云主机调度：token / 运行状态 / 日志绝不入库
+scripts/cloud/autodl.token
+scripts/cloud/state/
+scripts/cloud/logs/
+
+# 原片素材（GB 级，只留本机/云盘，用完即删）
+原片/
+
+# 配置备份残件
+*.bak*
+

@@ -1,0 +1,202 @@
+{
+  "schema": "alan/tupian/cast@1",
+  "film": "21-血腥情人节",
+  "pipeline": "donghua",
+  "era": "1970s European cel animation",
+  "canvas": "canvas_864x1536.png",
+  "appearance_policy": "beauty-2026-11-26",
+  "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, voluptuous hourglass figure with a proud full bust, a pronounced S-curve, cinched waist and rounded hips, fitted wardrobe following the body, newly designed fictional face, no text",
+  "negative": "text, watermark, lettering, signature, looking at camera, eye contact with lens, direct gaze, staring at viewer, posed fashion portrait, studio backdrop, grey backdrop, photorealistic, photograph, live action, 3D render, CGI, digital painting, airbrushed, glossy modern digital art, modern anime style, 2010s anime, chibi, moe, oversaturated colours, HDR, neon, modern clothing, modern hairstyle, smartphone, extra fingers, deformed hands, duplicate person, bad anatomy, recognizable celebrity, real person likeness, movie poster, underage, child, minor, nudity, exposed breasts, topless, exposed nipples, lingerie, deep v neckline, bare midriff",
+  "chars": [
+    {
+      "id": "houli",
+      "name": "侯丽",
+      "role": "女主 / 玛德的旧爱，现在跟法克在一起；日常装",
+      "gender": "female",
+      "look": "22 岁，红棕栗色卷发松松盘起、碎发贴脸，大而亮的榛褐色眼睛，软鹅蛋脸、直鼻、饱满唇；白紧身长袖圆领上衣（袖口推到肘上），黑色高腰百褶短裤配细黑腰带，黑色平底芭蕾鞋；旧公寓走廊，一手叉腰",
+      "refs": [
+        "@canvas",
+        "D:\\@kaifa\\Alan\\tupian\\refs\\21-血腥情人节\\refs\\houli_ref_01.png"
+      ],
+      "prompt": "a 22-year-old woman with a soft oval face, large expressive hazel-brown eyes with long dark lashes, a small straight nose, full rosy lips and fair warm skin, her chestnut-auburn curly hair pinned up in a loose voluminous 1970s updo with soft tendrils framing her cheeks, wearing a fitted white long-sleeve crew-neck jersey top with the sleeves pushed up to the elbows, the knit following a proud full bust, tucked into high-waisted black pleated shorts with a thin black belt and a small metal buckle, bare legs, black flat ballet shoes, standing full length with one hand resting on her hip and her weight on one leg, body angled three-quarters toward the camera while her face turns back toward the light, eyes looking off past the frame at a doorway, in a dim 1970s boarding-house corridor with dark wooden paneled doors, brass handles and faded damask wallpaper, a warm tungsten wall lamp pooling amber light on the wallpaper, flat cel-painted shadow shapes, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "houli_dress",
+      "name": "侯丽·舞会礼服",
+      "role": "女主 / 情人节舞会礼服（工会大厅、地下舞会）",
+      "gender": "female",
+      "look": "22 岁，同侯丽的脸；卷发披肩；淡绿色碎花中长连衣裙，方领横切、胸口全包住，短泡泡袖，收腰大摆，细金项链，深色低跟皮鞋；1970s 卧室镜前",
+      "refs": [
+        "@canvas",
+        "D:\\@kaifa\\Alan\\tupian\\projects\\21_定妆\\cast\\houli_a.png"
+      ],
+      "prompt": "a 22-year-old woman with a soft oval face, large expressive hazel-brown eyes with long dark lashes, a small straight nose, full rosy lips and fair warm skin, her chestnut-auburn curls brushed out and falling softly to her shoulders, wearing a pale light-green floral-print midi dress with a straight square neckline cut horizontally high across the chest, the fabric covering the top of the bust completely with only a narrow sliver of skin below the collarbones, short puff sleeves, a fitted bodice cinched at the waist and a flared skirt falling just below the knee, the fabric following a proud full bust and rounded hips, a thin gold pendant, dark low-heeled pumps, standing full length in a warm 1970s bedroom with floral wallpaper, a dressing mirror at the edge of the frame and two other dresses laid across the bed, warm tungsten lamp light, body angled three-quarters, eyes on the mirror at the edge of the frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "houli_mine",
+      "name": "侯丽·下井外套",
+      "role": "女主 / 地下舞会与矿道探险（礼服外罩矿工外套）",
+      "gender": "female",
+      "look": "22 岁，同侯丽的脸；卷发松松扎起；白色排扣衬衫（最上两颗不扣、领口微敞，袖推肘上）+ 淡粉色高腰百褶短裙 + 细黑腰带、黑短靴，手提黄铜矿灯；木支撑矿道",
+      "refs": [
+        "@canvas",
+        "D:\\@kaifa\\Alan\\tupian\\projects\\21_定妆\\cast\\houli_a.png"
+      ],
+      "prompt": "a 22-year-old woman with a soft oval face, large expressive hazel-brown eyes with long dark lashes, a small straight nose, full rosy lips and fair warm skin, her chestnut-auburn curls tied back loosely with strands escaping around her cheeks, wearing a crisp white button-up shirt with a visible row of buttons down the front, the top two buttons left open at the collar, the collar spread slightly, the fabric following a proud full bust, the long sleeves pushed up to the elbows, tucked into a pale pink high-waisted pleated mini skirt falling to mid-thigh with a thin black belt, black ankle boots, a brass miner's lantern hanging from one hand, standing full length in a timber-framed mine tunnel with rough rock walls and a single hanging lantern, dust in the air, warm lantern light on one side and cold darkness on the other, body angled three-quarters, eyes on the tunnel ahead off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "houli_torn",
+      "name": "侯丽·逃亡破损",
+      "role": "女主 / 矿道逃亡（礼服撕破、脏污）",
+      "gender": "female",
+      "look": "22 岁，同侯丽的脸；卷发披散；白色排扣衬衫（最上两颗不扣），衬衫沾煤灰、一只袖子撕破；淡粉短裙裙摆撕破带污渍；黑短靴；窄矿道",
+      "refs": [
+        "@canvas",
+        "D:\\@kaifa\\Alan\\tupian\\projects\\21_定妆\\cast\\houli_a.png"
+      ],
+      "prompt": "a 22-year-old woman with a soft oval face, large expressive hazel-brown eyes with long dark lashes, a small straight nose, full rosy lips and fair warm skin, her chestnut-auburn curls fallen loose and tangled, wearing a crisp white button-up shirt with a visible row of buttons down the front, the top two buttons left open at the collar, the collar spread slightly, the fabric following a proud full bust, the long sleeves pushed up to the elbows, tucked into a pale pink high-waisted pleated mini skirt falling to mid-thigh with a thin black belt, the white shirt smudged with coal dust and torn at one sleeve, the pale pink skirt torn at the hem and dirt-streaked, dirt smudges across one cheek, a long faint scratch on her forearm, black ankle boots, standing full length in a narrow mine tunnel with broken timber props and rock rubble, dust hanging in the beam of a headlamp from the side, frightened exhausted posture, body angled three-quarters, eyes on something in the dark off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "houli_dawn",
+      "name": "侯丽·结局黎明",
+      "role": "女主 / 塌方获救后的黎明",
+      "gender": "female",
+      "look": "22 岁，同侯丽的脸；卷发凌乱；破损白色排扣衬衫（最上两颗不扣）+ 淡粉短裙，外裹灰羊毛毯，额头小伤、嘴唇发白，黑短靴；矿井口冷蓝晨雾",
+      "refs": [
+        "@canvas",
+        "D:\\@kaifa\\Alan\\tupian\\projects\\21_定妆\\cast\\houli_a.png"
+      ],
+      "prompt": "a 22-year-old woman with a soft oval face, large expressive hazel-brown eyes with long dark lashes, a small straight nose, full rosy lips and fair warm skin, her chestnut-auburn curls loose and matted, wearing a crisp white button-up shirt with a visible row of buttons down the front, the top two buttons left open at the collar, the collar spread slightly, the fabric following a proud full bust, the long sleeves pushed up to the elbows, tucked into a pale pink high-waisted pleated mini skirt falling to mid-thigh with a thin black belt, the white shirt and pale pink skirt torn at the hem and sleeve, a grey wool blanket wrapped around her shoulders, dirt on her face and a small cut on her forehead, lips pale, black ankle boots, standing full length at the mouth of a mine at cold dawn, blue mist drifting over the ground, a warm rescue lamp glowing behind her, exhausted blank gaze toward the horizon off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "xiaopa",
+      "name": "小帕",
+      "role": "舞会姑娘 / 试新裙子，胆大爱笑",
+      "gender": "female",
+      "look": "21 岁，心形脸、棕色大眼、长金色波浪发；酒红缎面吊带裙，宽 U 领露一点清晰乳沟、胸全包住，侧开衩到大腿中部，金耳环、黑高跟；卧室镜前，一手捏着肩带笑场",
+      "prompt": "a 21-year-old woman with a heart-shaped face, big warm brown eyes, a small nose and a wide laughing mouth, long wavy honey-blonde hair falling over one shoulder, wearing a deep wine-red satin slip dress with a wide scoop neckline showing a moderate but clearly visible line of cleavage while the bust stays fully covered, thin straps, a high side slit to mid-thigh, gold hoop earrings, black high heels, standing full length in a warm 1970s bedroom with floral wallpaper and a dressing mirror, one hand holding the dress strap at her shoulder, laughing at someone off-frame, body angled three-quarters, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "xiaoge",
+      "name": "小格",
+      "role": "舞会姑娘 / 束腰礼服，小戴的对象",
+      "gender": "female",
+      "look": "20 岁，圆脸、深棕眼、小下巴；深棕发盘成 1970s 蓬松盘发；淡粉蓝礼服，高直领，腰收得极紧，裙摆从胯部散开，细腰带、珍珠耳钉、裸色低跟；卧室镜前，反手够拉链、回头",
+      "prompt": "a 20-year-old woman with a round soft face, dark brown eyes, full cheeks and a small chin, her dark-brown hair swept up in a loose 1970s updo, wearing a pale powder-blue dress with a fitted bodice, a high straight neckline, a tightly cinched waist and a flared skirt over rounded hips, a thin matching belt, small pearl earrings, nude low-heeled shoes, standing full length in a warm 1970s bedroom with a mirror, one hand reaching back to the half-closed zipper at her waist, looking over her shoulder toward the mirror at the edge of the frame, body angled three-quarters, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "mimi",
+      "name": "幂幂",
+      "role": "矿上的姑娘 / 淋浴间遇害",
+      "gender": "female",
+      "look": "22 岁，软鹅蛋脸、黑杏眼、黑长发盘起；褪色蓝工装衬衫（袖卷肘上）+ 高腰旧牛仔裤，红方巾系颈，旧工靴，肩上搭毛巾；矿上更衣室，铁皮柜",
+      "prompt": "a 22-year-old woman with a soft oval face, dark almond eyes, long black hair pinned up with loose strands, wearing a faded blue chambray work shirt with the sleeves rolled to the elbows, the shirt following a proud full bust, tucked into high-waisted worn jeans, a red bandana tied around her neck, scuffed work boots, a towel over one shoulder, standing full length in a 1970s mine change room with metal lockers and a wooden bench, body angled three-quarters, eyes on the doorway off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "majie",
+      "name": "马姐",
+      "role": "工会大厅布置的管事大姐 / 地下室遇害",
+      "gender": "female",
+      "look": "44 岁，圆脸和气、笑纹、软双下巴；深棕发吹成 1970s 高髻；锈橙碎花连衣裙 + 米色针织开衫，珍珠项链、棕色平底鞋；工会大厅，满墙红心装饰，抱一箱纸心",
+      "prompt": "a 44-year-old woman with a round friendly face, warm brown eyes, laugh lines and a soft double chin, her dark-brown hair set in a 1970s bouffant, wearing a rust-orange floral-print dress with a cream knitted cardigan, a single string of pearls, tan support stockings and sensible brown shoes, holding a cardboard box of red paper hearts, standing full length in the 1970s union hall she is decorating, paper heart garlands and streamers on the walls behind her, body angled three-quarters, eyes on the decorations off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "xiaoha",
+      "name": "小哈",
+      "role": "片头旧机房里的一对 / 与胖迈克",
+      "gender": "female",
+      "look": "20 岁，娇小圆脸、雀斑、绿眼；草莓金卷发半扎；淡粉派对裙，圆领露一点乳沟、胸全包住，米色开衫滑下一肩，黑平底；旧机房，巨大锈钻机、木梁、工作灯",
+      "prompt": "a 20-year-old petite woman with a round freckled face, big green eyes and a small upturned nose, strawberry-blonde curls pinned half-up with a ribbon, wearing a pale pink 1970s party dress with a rounded scoop neckline showing a small modest amount of cleavage while the bust stays fully covered, a cream cardigan slipping off one shoulder, black flat shoes, standing full length in a dark mine machine room with a huge rusted drill press and timber walls, a single work lamp, body angled three-quarters, eyes on the doorway off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "made",
+      "name": "玛德",
+      "role": "男主 / 市长之子，回镇的前男友",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, average male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "23 岁，瘦高结实、方下颌、深色胡茬、深棕略长发；棕色灯芯绒夹克 + 炭灰高领毛衣、深色牛仔裤、旧工靴；矿场黄昏，双手插兜",
+      "prompt": "a 23-year-old man with a lean strong build, a square jaw, dark stubble, deep-set dark eyes and thick dark-brown hair a little too long at the collar, wearing a brown corduroy jacket over a charcoal turtleneck, dark jeans and worn work boots, hands shoved in his pockets, standing full length in a 1970s mine yard with rusted machinery and a wooden headframe at dusk, body angled three-quarters, eyes on the mine entrance off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "fake",
+      "name": "法克",
+      "role": "男主 / 侯丽现在的对象，玛德旧友",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, average male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "24 岁，宽厚脸、深棕长卷发、浅胡茬、下颌倔；薄荷绿细条纹衬衫（领口敞开）外罩深棕牛仔夹克、旧牛仔裤、重靴；矿场铁网旁",
+      "prompt": "a 24-year-old man with a broad friendly face, thick dark-brown wavy hair reaching his collar, a light stubble and a stubborn jaw, wearing a mint-green pinstriped shirt open at the collar under a dark brown denim jacket, faded jeans and heavy boots, one hand gripping the other arm, standing full length in a 1970s mine yard with a chain-link fence and rusted equipment, body angled three-quarters, eyes on someone off-frame, jealous guarded posture, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "xiete",
+      "name": "谢特",
+      "role": "先跑掉的年轻人 / 被吊在井筒",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, average male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "19 岁，偏瘦、长脸、软塌浅棕发、长睫毛；白衬衫 + 深色针织背心、棕裤、旧皮鞋；矿道里缩着肩，攥纸杯",
+      "prompt": "a 19-year-old boyish young man, slightly underweight, soft light-brown hair falling flat over his forehead, a long face, long eyelashes, wearing a white shirt under a dark knit vest, brown trousers and scuffed shoes, shoulders drawn in, one hand clutching a paper cup, standing full length in a dim 1970s mine tunnel with timber props and a single bulb, body angled three-quarters, eyes on something off-frame, nervous posture, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "huoge",
+      "name": "霍哥",
+      "role": "带年轻人下井的矿工 / 被钢钉杀死",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, average male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "34 岁，风霜脸、浓黑八字胡、胡茬；深色帆布工装外套 + 灰亨利衫、旧牛仔裤、重靴、黄色安全帽带头灯，手提黄铜矿灯；木支撑矿道",
+      "prompt": "a 34-year-old miner with a weathered face, a thick dark moustache and stubble, wearing a dark canvas work jacket over a grey henley, dusty jeans, heavy boots and a yellow hard hat with a headlamp, a brass lantern in one hand, standing full length in a timber-framed mine tunnel with rough rock walls, warm lantern light, body angled three-quarters, eyes on the tunnel ahead off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "xiaodai",
+      "name": "小戴",
+      "role": "小格的对象 / 小厨房里被按进热狗锅",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, average male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "22 岁，娃娃圆脸、沙棕发、浅雀斑；白背心 + 敞开的蓝格衬衫、系围裙、牛仔裤、球鞋，拿夹子；矿上小厨房，灶上热狗锅",
+      "prompt": "a 22-year-old man with a boyish round face, sandy-brown hair falling over his forehead, light freckles, wearing a white undershirt with a blue plaid shirt open over it, a stained apron tied at the waist, jeans and sneakers, holding a pair of tongs, standing full length in a small 1970s mine kitchen with a steaming pot on the stove and a hot-dog package on the counter, body angled three-quarters, eyes on the pot off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "laokuanggong",
+      "name": "老矿工",
+      "role": "酒馆里讲哈利传说的老人 / 下井扮鬼被杀",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, lean weathered male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "65 岁，枯瘦风霜脸、深纹、灰白胡茬、眼神锐；旧棕色羊毛大衣 + 厚法兰绒衬衫、鸭舌帽、旧裤旧靴，手按镐柄；昏暗矿道",
+      "prompt": "a 65-year-old miner with a gaunt weathered face, deep wrinkles, a grey-white stubble beard and pale sharp eyes, wearing a worn brown wool overcoat over a heavy flannel shirt, a flat cap, dusty trousers and old boots, one gnarled hand resting on the handle of a pickaxe, standing full length in a dark 1970s mine tunnel with timber props and a lantern, body angled three-quarters, eyes on the dark off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "laoniu",
+      "name": "老纽",
+      "role": "警长 / 查哈利档案",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, solid middle-aged male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "55 岁，厚重风霜脸、灰八字胡、铁灰短发；1970s 棕黄警服外套、银徽、深色领带、棕裤、警帽，手拿记事本；小镇警局，木桌转盘电话",
+      "prompt": "a 55-year-old police chief with a heavy lined face, a grey moustache and short iron-grey hair, wearing a tan 1970s police jacket with a silver badge, a dark tie, brown trousers and a peaked cap, a notebook in one hand, standing full length in a small 1970s police station with a wooden desk and a rotary phone, body angled three-quarters, eyes on the door off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "shizhang",
+      "name": "市长",
+      "role": "玛德他爹 / 汉尼格矿主，拍板重办舞会",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, solid middle-aged male build, flat-chested male torso, no S-curve, straight shoulders, 1970s men's styling, newly designed fictional face, no text",
+      "look": "56 岁，宽胖脸、后梳灰发、厚下颌、冷白眼；炭灰三件套粗花呢西装、酒红领带、金图章戒指、黑皮鞋；市长办公室，深木墙板、矿图",
+      "prompt": "a 56-year-old man with a broad fleshy face, slicked-back grey hair, heavy jowls and cold pale eyes, wearing a charcoal three-piece tweed suit with a burgundy tie, a gold signet ring and polished black shoes, standing full length in a 1970s mayor's office with dark wood paneling and a framed mine map, body angled three-quarters, eyes on the window off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "pangmaike",
+      "name": "胖迈克",
+      "role": "旧机房里的一对 / 与小哈",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, heavy-set male build, broad waist and thick neck, flat-chested male torso, no S-curve, 1970s men's styling, newly designed fictional face, no text",
+      "look": "25 岁，胖圆脸、粗脖子、短黑发、稀胡茬；汗湿蓝工装衬衫敞开、白背心、旧牛仔裤、重靴；旧机房，巨大锈钻机",
+      "prompt": "a 25-year-old heavyset man with a round face, a thick neck, short dark hair and a patchy beard, wearing a sweat-stained blue work shirt open over a white undershirt, dusty jeans and heavy boots, standing full length in a dark mine machine room with a huge rusted drill press and timber walls, a single work lamp, body angled three-quarters, eyes on the doorway off-frame, not looking into the lens, the whole figure from head to shoes inside the frame"
+    },
+    {
+      "id": "killer",
+      "name": "矿工杀手",
+      "role": "提镐的杀手 / 哈利·瓦登装束",
+      "gender": "male",
+      "style_suffix": "1970s European hand-drawn cel animation style illustration, visible ink linework with crisp clean outlines of varying weight, flat cel-painted colour fields with hard-edged two-tone shadows, gouache-painted background with visible brush strokes and paper grain, muted vintage palette of warm ochre, burnt sienna, olive green, dusty rose and faded teal, slight colour fading and registration softness of an old animated film print, full-body vertical 9:16 composition with the entire figure from head to shoes inside the frame, body angled three-quarters to the camera, gaze fixed on something outside the frame, nobody looking into the lens, adult, period-accurate 1970s small-town Canadian wardrobe, heavy-set male build, broad waist and thick neck, flat-chested male torso, no S-curve, 1970s men's styling, newly designed fictional face, no text",
+      "look": "高壮矿工，脸完全藏在黑色矿工头盔（亮头灯）和重型呼吸面罩后，厚皮手套、深色连体工装、重靴，手提长镐；窄矿道，头灯柱穿过浮尘",
+      "prompt": "a tall broad-shouldered man in a dark miner's outfit, his face completely hidden by a black mining helmet with a glowing headlamp and a heavy dark respirator mask, thick leather gloves, dark coveralls, heavy boots, a long pickaxe held in one hand, standing full length in a narrow mine tunnel with broken timber props and rock rubble, the headlamp casting a hard beam through dust, body angled three-quarters, the lamp beam pointed off-frame, no visible face, not looking into the lens, the whole figure from head to shoes inside the frame"
+    }
+  ]
+}
