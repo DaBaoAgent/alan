@@ -14,19 +14,22 @@ from __future__ import annotations
 
 import re
 
-POLICY_ID = "beauty-2026-11-26"
+POLICY_ID = "beauty-2026-12-01"
 LEGACY = "legacy"
 MIN_BEAUTY_RATIO = 0.60
 
 # 新片全局 style_suffix 的女性身材/领口基准措辞（可直接拼进角色 prompt 或 style_suffix）
+# 2026-12-01 定稿：实拍胶片剧照画风 + 上围再推两档 + 只露肩不露乳沟
 FEMALE_BODY = (
-    "voluptuous hourglass figure with a proud full bust, a pronounced S-curve, "
-    "cinched waist and rounded hips, fitted period wardrobe following the body"
+    "shot as a real 35mm film still, photorealistic, visible skin texture, "
+    "voluptuous hourglass figure with a very full, high-set bust visibly filling the fabric, "
+    "an extreme S-curve, cinched waist and rounded hips, fitted period wardrobe following the body"
 )
 CLEAVAGE_LINE = (
-    "the neckline showing a small modest amount of cleavage while the breasts stay fully covered"
+    "a straight one-line neckline sitting over the collarbones, the chest fully covered with no "
+    "cleavage, only the shoulders and the upper edge of the collarbones bare"
 )
-# 新片 negative 里必须去掉的词（与"允许浅乳沟"直接冲突）
+# 新片 negative 里仍然不要出现的词（beauty_ratio 会把含 cleavage 的 negative 记为 neg_bad）
 NEG_DROP = ("cleavage", "low-cut neckline", "low-cut top", "revealing outfit")
 # 防露胸底线，negative 必须保留
 NEG_KEEP = ("exposed breasts", "nudity")
@@ -118,8 +121,8 @@ def audit_cast(cast: dict) -> tuple[str, list[str], list[str]]:
         neg = effective_negative(cast, c).lower()
         if not strict and "cleavage" in neg:
             hard.append(
-                f'{cid}: negative 仍含 cleavage（新规则允许一点浅乳沟；'
-                f'真要严领口就写 "neckline": "strict"）'
+                f'{cid}: negative 仍含 cleavage（beauty_ratio 会记为 neg_bad；'
+                f'不露沟靠正向领口措辞实现，不要往 negative 里写 cleavage）'
             )
         for w in NEG_KEEP:
             if w not in neg:
@@ -130,11 +133,11 @@ def audit_cast(cast: dict) -> tuple[str, list[str], list[str]]:
             + str(cast.get("style_suffix") or "")
         ).lower()
         if not any(k in text for k in ("bust", "full-figured", "ample chest")):
-            warn.append(f"{cid}: 没写胸围雄伟措辞（bust / full-figured）")
+            warn.append(f"{cid}: 没写胸围饱满措辞（bust / full-figured）")
     suffix = str(cast.get("style_suffix") or "").lower()
-    if "without exposing the chest" in suffix or "no cleavage" in suffix:
+    if "small modest amount of cleavage" in suffix or "showing a small modest" in suffix:
         hard.append(
-            "film style_suffix 仍是严领口模板（without exposing the chest / no cleavage）；"
-            "新片请换 docs/定妆规范-2026-11-26.md 的 v2 模板，单角色严领口写 neckline: strict"
+            "film style_suffix 仍是旧『浅V微露乳沟』模板；2026-12-01 定稿改为只露肩不露沟，"
+            "请换 docs/出图标准定稿-2026-12-01.md 的模板"
         )
     return pol, hard, warn
