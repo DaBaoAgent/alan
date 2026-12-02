@@ -8,74 +8,86 @@
 
 # ALAN 艾伦 — 电影解说全流程工作台
 
-现行管线：**十三步，唯一入口 `pipeline.py`**。画面全部由定妆图 + 场景锚点派生的静帧，用亚像素运镜做成 24fps 成片；**不读原片、不剪原片、不逐镜复刻**。
+**唯一管线：`chutu`（2026-12-02 定稿）。** 全 AI 原创画面，不剪原片、不逐镜复刻。做片的唯一方法就是 `D:\@kaifa\Alan\tools\chutu\chutu.py`；其他管线（锚点图路线、donghua、一次性 build 脚本、seedream 会话出图）已全部废止，备份在 `docs\_归档_旧管线_2026-12-02.zip`。
 
-> 旧的原片剪辑链路（EDL / ffmpeg-skill / fengmian）已于 2026-11-25 停用并清理；历史见 git 与 `docs\管线清理与优化-2026-11-25.md`。
+> **关于本仓库（公开版）**：这里只放 chutu 管线本身 —— 切镜、分镜表、关键帧、双版本、校验与体检。
+> 配音、运镜渲染、合成、交付、封面、发布的执行器（`pipeline.py` 与 `tupian/` 引擎）属于私有实现，**不随本仓库发布**，所以 `chutu.py stage ...` 在本仓库里只会提示"执行器缺失"。
+> 原片、配音、定妆图、成片体积大且涉及版权，一律不进仓库。
 
-## 一条片的十三步
+## 两台电脑，一条流水线
+
+| 机器 | 角色 | 干什么 |
+| --- | --- | --- |
+| **人** | 定妆 | 给 TY 人物定妆图（每人 4–6 张：正/侧/半身/全身/脸特写），这是全片身份基准 |
+| **TY** | 大脑 | 稿件、配音、时码、切镜、分镜表、派单、审图、运镜渲染、字幕、合成、两个版本、交付、封面文案、发布信息 |
+| **公司4** | 手 | ComfyUI（qwen-image-2.1-turbo）出关键帧与封面；参考图裁切。**任何时刻只允许一个 ComfyUI 进程** |
+| **公司2** | 仓库 | 定妆原图暂存 |
+| **云主机 vm** | 加速 | 运镜渲染，成品回传 TY |
+
+数据单向流动：定妆 → TY（切片备画布）→ 公司4（出图）→ TY（审图、渲染、成片、发布）。
+
+## 十二步
 
 ```
-口播稿 → 配音 → 分镜表 → 定妆 → 锚点图 → 关键帧 → 审查 → 音效 → 渲染运镜 → 成片 → 交付 → 封面 → 发布信息
+定妆(人) → 解说稿 → 配音 → 时码 → 切镜 → 关键帧 → 审查 → 音效 → 运镜渲染
+        → 成片·油管版 → 抖音版(换帧重渲) → 交付 / 封面 / 发布信息
 ```
 
-段边界唯一真源：`films\<片名>\build\story_segments.json`。它由 `pipeline.py segments` 从 `build\segment_plan.json`（每段起始句号）＋ `voice_peiyin.json` 的实测时码生成；`compose` / `film` 强制读它。
+| 步 | 命令 | 在哪台机 |
+| --- | --- | --- |
+| 切镜 | `chutu.py split --codec …时码.json --out …shots_src.json` | TY |
+| 分镜表 | `chutu.py build --src … --plan plan.json --gen shots_v2.json --md 分镜表.md` | TY |
+| 关键帧 | `chutu.py refs` / `chutu.py run --gen shots_v2.json --out … --batch 10` | 公司4 |
+| 审查 | `chutu.py check --gen … --md … --out …` | TY / 公司4 |
+| 下游 | `chutu.py stage sfx/motion/film/douyin/deliver/cover/publish --film <片>` | TY |
 
-## 入口
+`chutu.py stage <x>` 把请求转给 `pipeline.py <x>`，所以**入口只有一个**，下游能力不重复实现。
 
-在 `D:\@kaifa\Alan` 下：
+## 四条分镜宪法
 
-```powershell
-python pipeline.py doctor     --film <片名> [--disk]
-python pipeline.py script     --film <片名>
-python pipeline.py voice      --film <片名> [--rebuild]
-python pipeline.py segments   --film <片名> [--init | --names ... --starts ...]
-python pipeline.py storyboard --film <片名> --segment <段id>
-python pipeline.py cast       --film <片名> --project <段>
-python pipeline.py anchors    --film <片名> --project <段>
-python pipeline.py keys       --film <片名> --project <段> [--ids S01 S02] [--force]
-python pipeline.py review     --project <段>
-python pipeline.py beauty     --film <片名> [--warn]
-python pipeline.py share-refs --film <片名>
-python pipeline.py sfx        --film <片名>
-python pipeline.py motion     --project <段>
-python pipeline.py compose    --film <片名> --project <段>
-python pipeline.py film       --film <片名> [--dry-run] [--legacy] [--skip-qc]
-python pipeline.py deliver    --film <片名> [--dry-run]
-python pipeline.py loudness   --file <成片.mp4>
-python pipeline.py clean      --film <片名> [--dry-run] [--projects] | --all
-python pipeline.py cover      --film <片名> [--title ...] [--check | --resize <4x3源图> <3x4源图>]
-python pipeline.py publish    --film <片名> --title "..." --tags "#..." [--check]
-python pipeline.py cloud      --film <片名> --stages motion [--note ...] | --list
-```
+1. **电影级分镜**：母本 Cat People (1982)（施拉德/贝利）。偷窥视角、框中框、长焦压缩浅景深、冷蓝月光配单一暖光；**人物绝不看镜头**。
+2. **全片不能有空镜**：每帧必须有真人入画，纯景镜头也要带背影、手、脚、肩。
+3. **亲热桥段一律全景带环境**，女方动作写"抓住男人的手"。
+4. **2–4 秒一镜按时码切**；镜号由脚本生成，md 与 json 同源导出，禁止手编。
 
-配音引擎在管线外（GPT-SoVITS，`D:\@kaifa\PeiYin`）；出图走本机 ComfyUI（`COMFY_URL`，默认 8288）；运镜、字幕、质感、合成、音效都在本仓库。
+## 两个版本（固定动作）
+
+1. **油管 / B 站版先做**：深 V、裸背、裸肩都可以，**只守一条：不露点**。
+2. 第一版定稿后再做**抖音安全版**：只把带"露"的关键帧换掉（`chutu.py variant` 扫镜 → 换不露景别重出 → `stage douyin`），分镜、配音、字幕、运镜一律不动。
+
+## 出图参数（固定）
+
+- `qwen-image-2.1-turbo`，1024×576，8 步，CFG 1.0。
+- 参考图 **≤2 张**：`c_<定妆码>_<景别>.png` 裁切画布 + `<定妆码>_face.png`。
+- 耗时：t2i ≈42s，1 参考 ≈60s，2 参考 ≈63s，3 参考 ≈216s（禁用）。
+- 一批 6–10 张，出完立刻审；返工必带 `force` + 换 seed。
 
 ## 目录
 
 ```
 D:\@kaifa\Alan\
-├─ pipeline.py            唯一入口
-├─ films\<片名>\          口播稿_定稿.txt / 配音.wav / build（voice_peiyin、segment_plan、story_segments、voice_groups）
-├─ tupian\                引擎：scripts + projects + assets + remotion + refs
-│  ├─ refs\<片名>\        cast_spec.json（定妆） scene_spec.json（锚点）
-│  └─ projects\<段>\      content.json / shots.json / cast / scenes / keys / out
-├─ out\<片名>\            成片 + 4:3/3:4 封面 + 发布信息.txt
-└─ docs\                  封面规范、清理与优化记录、发布记录
+├─ README.md                 本文件（对外总说明）
+├─ SKILL.md                  chutu 契约（执行规范，最权威）
+├─ pipeline.py               下游执行器（配音/音效/运镜/合成/抖音版/交付/封面/发布）
+├─ tools\chutu\              唯一管线：chutu.py + chutu.md
+├─ 原片\<片>\                解说稿 / 配音 / 时码 / 定妆 / 分镜表 / shots json
+├─ films\<片>\               成片工程（build、projects、keys、safe_overrides.json）
+├─ out\<片>\                 成片 + 4:3/3:4 封面 + 发布信息.txt
+└─ docs\                     标题风格、发布记录、旧管线归档
 ```
 
-## 关键门禁
+## 门禁
 
-- **稿件**：`script` 跑重复词/同义赘述/错词/多音字门禁，硬项不过不许合成。
-- **配音**：≤45 字短组，逐组 FunASR 两字级验收，漏读=0 才出片；合成后按时码逐句复核。
-- **关键帧**：`keys --batch 6`，每 6 张出完立刻 review；`refs=0` 直接 `[REF_MISS]` 拒出。
-- **音效/响度**：`sfx --film` 铺环境床 + 实录 foley；`film` 拼完自动 `loudnorm`，真峰 > −1.0 dBTP 失败。
-- **字幕**：一次一行，微软雅黑 68px 单行贴底，文本内不带标点。
-- **交付**：`deliver` 检查成片 + 4:3/3:4 封面 + `发布信息.txt`，缺一失败。
+- **稿件**：重复词/同义赘述/错词/多音字门禁，硬项不过不许配音。
+- **配音**：≤45 字短组，逐组 FunASR 验收，漏读=0。
+- **分镜**：2–4s/镜，无空镜，无人看镜头；`check` 四查不过不许开跑下一批。
+- **关键帧**：参考图 ≤2；一批 6–10 张立刻审。
+- **版本**：抖音版必须在油管版定稿之后，只换帧不重剪。
+- **交付**：成片 + 4:3/3:4 封面 + 发布信息.txt，缺一不算交付。
 
 ## 文档
 
-- `SKILL.md`：十三步契约、门禁、固定参数（最权威）。
-- `tupian\SKILL.md`：引擎细节与历年踩坑。
-- `docs\封面规范-2026-11-25.md`：封面海报规范与提示词模板。
-- `docs\管线清理与优化-2026-11-25.md`：本次清理、审查与执行状态。
-- `scripts\cloud\README.md`：云主机按量计费调度。
+- `SKILL.md` — chutu 契约（硬规则、命令、门禁）。
+- `tools\chutu\chutu.md` — 管线全流程、参数、15 条踩坑、交审清单。
+- `docs\标题风格-2026-12-01.md` — 标题写法。`docs\发布记录\` — 已发布记录。
+- `docs\_归档_旧管线_2026-12-02.zip` — 废止管线的备份（只读，不再引用）。

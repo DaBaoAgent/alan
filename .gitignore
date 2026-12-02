@@ -32,3 +32,10 @@ scripts/cloud/logs/
 # 配置备份残件
 *.bak*
 
+
+# 公开仓库只保留 chutu 管线：私有执行器与本机资料不入库
+/pipeline.py
+/tupian/
+/scripts/
+/references/
+/docs/
