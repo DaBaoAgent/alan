@@ -1,0 +1,816 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:100",
+  "duration": 471.057,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 100,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "海边那家空荡荡的大酒店，新娘一个人泡在浴缸里，水汽糊满了镜子，她哼着歌一勺一勺往肩上撩水。",
+      "spoken": "海边那家空荡荡的大酒店，新娘一个人泡在浴缸里，水汽糊满了镜子，她哼着歌一勺一勺往肩上撩水。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 7.0104
+    },
+    {
+      "index": 2,
+      "text": "门没响，镜子里却多了一道瘦长的影子。",
+      "spoken": "门没响，镜子里却多了一道瘦长的影子。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g002.wav",
+      "start": 7.1104,
+      "duration": 2.5022
+    },
+    {
+      "index": 3,
+      "text": "那只手搭上肩头的时候，她还当是自己男人回来了，笑着往那只手上贴。",
+      "spoken": "那只手搭上肩头的时候，她还当是自己男人回来了，笑着往那只手上贴。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g003.wav",
+      "start": 9.7126,
+      "duration": 4.6047
+    },
+    {
+      "index": 4,
+      "text": "等她觉出那手凉得不像活人，脖子上已经开了两个口子，一缸热水泡成了红的，新娘就这么嗝屁了。",
+      "spoken": "等她觉出那手凉得不像活人，脖子上已经开了两个口子，一缸热水泡成了红的，新娘就这么嗝屁了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g004.wav",
+      "start": 14.4173,
+      "duration": 6.353
+    },
+    {
+      "index": 5,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g005.wav",
+      "start": 20.8703,
+      "duration": 2.8824
+    },
+    {
+      "index": 6,
+      "text": "带来一九七一年上映的欧洲吸血鬼恐怖片《暗夜之女》。",
+      "spoken": "带来一九七一年上映的欧洲吸血鬼恐怖片《暗夜之女》。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g006.wav",
+      "start": 23.8527,
+      "duration": 3.706
+    },
+    {
+      "index": 7,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g007.wav",
+      "start": 27.6587,
+      "duration": 1.146
+    },
+    {
+      "index": 8,
+      "text": "卡司嘛，塞里格一张冷脸，够勾一整部片。",
+      "spoken": "卡司嘛，塞里格一张冷脸，够勾一整部片。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g008.wav",
+      "start": 28.9047,
+      "duration": 2.846
+    },
+    {
+      "index": 9,
+      "text": "火车上，玛德和侯丽刚领证三天，正往英国赶。",
+      "spoken": "火车上，玛德和侯丽刚领证三天，正往英国赶。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g009.wav",
+      "start": 31.8507,
+      "duration": 3.3331
+    },
+    {
+      "index": 10,
+      "text": "玛德是英国老牌贵族的少爷，从小被送到美国长大，侯丽是瑞士姑娘，家境普通，人却水灵得不像话。",
+      "spoken": "玛德是英国老牌贵族的少爷，从小被送到美国长大，侯丽是瑞士姑娘，家境普通，人却水灵得不像话。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g010.wav",
+      "start": 35.2837,
+      "duration": 6.6776
+    },
+    {
+      "index": 11,
+      "text": "两人在瑞士偷偷结了婚，这趟是回去见婆婆的。",
+      "spoken": "两人在瑞士偷偷结了婚，这趟是回去见婆婆的。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g011.wav",
+      "start": 42.0613,
+      "duration": 3.3729
+    },
+    {
+      "index": 12,
+      "text": "玛德他娘是英国奇尔顿庄园的老夫人，心脏不好，最见不得儿子胡来。",
+      "spoken": "玛德他娘是英国奇尔顿庄园的老夫人，心脏不好，最见不得儿子胡来。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g012.wav",
+      "start": 45.5343,
+      "duration": 4.7025
+    },
+    {
+      "index": 13,
+      "text": "侯丽催了一路，让玛德好歹给家里打个电话报个喜，玛德嘴上说好，电话却一直拖着不打。",
+      "spoken": "侯丽催了一路，让玛德好歹给家里打个电话报个喜，玛德嘴上说好，电话却一直拖着不打。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g013.wav",
+      "start": 50.3368,
+      "duration": 5.7484
+    },
+    {
+      "index": 14,
+      "text": "谁料火车开到半路，前方铁轨出了事故，一车人被堵在比利时边境，去英国的渡轮也赶不上了。",
+      "spoken": "谁料火车开到半路，前方铁轨出了事故，一车人被堵在比利时边境，去英国的渡轮也赶不上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g014.wav",
+      "start": 56.1852,
+      "duration": 6.0557
+    },
+    {
+      "index": 15,
+      "text": "玛德倒是乐了，说正好，明天下午还有一班船，今晚先在奥斯坦德歇一晚。",
+      "spoken": "玛德倒是乐了，说正好，明天下午还有一班船，今晚先在奥斯坦德歇一晚。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g015.wav",
+      "start": 62.3409,
+      "duration": 4.7523
+    },
+    {
+      "index": 16,
+      "text": "两人拖着行李，住进了海边的这家豪华大酒店。",
+      "spoken": "两人拖着行李，住进了海边的这家豪华大酒店。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g016.wav",
+      "start": 67.1932,
+      "duration": 3.2374
+    },
+    {
+      "index": 17,
+      "text": "酒店里空得吓人，服务员比客人还多，走廊的灯都懒得全开。",
+      "spoken": "酒店里空得吓人，服务员比客人还多，走廊的灯都懒得全开。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g017.wav",
+      "start": 70.5306,
+      "duration": 3.9325
+    },
+    {
+      "index": 18,
+      "text": "前台的老皮一见来了客人，乐得嘴都合不拢，麻利地给两人安排了一间皇家套房。",
+      "spoken": "前台的老皮一见来了客人，乐得嘴都合不拢，麻利地给两人安排了一间皇家套房。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g018.wav",
+      "start": 74.5631,
+      "duration": 5.4479
+    },
+    {
+      "index": 19,
+      "text": "玛德进房间第一件事就是往英国打电话，电话那头奇尔顿庄园愣是没人接。",
+      "spoken": "玛德进房间第一件事就是往英国打电话，电话那头奇尔顿庄园愣是没人接。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g019.wav",
+      "start": 80.111,
+      "duration": 5.3
+    },
+    {
+      "index": 20,
+      "text": "侯丽心里咯噔一下，玛德倒满不在乎，说庄园里佣人一堆，准是没听见铃。",
+      "spoken": "侯丽心里咯噔一下，玛德倒满不在乎，说庄园里佣人一堆，准是没听见铃。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g020.wav",
+      "start": 85.511,
+      "duration": 5.0343
+    },
+    {
+      "index": 21,
+      "text": "入夜，海风呜呜地灌，整座酒店静得能听见自己的心跳。",
+      "spoken": "入夜，海风呜呜地灌，整座酒店静得能听见自己的心跳。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g021.wav",
+      "start": 90.6453,
+      "duration": 4.3969
+    },
+    {
+      "index": 22,
+      "text": "笃，笃，笃，走廊尽头传来高跟鞋敲地板的声音，一下，一下，不紧不慢。",
+      "spoken": "笃，笃，笃，走廊尽头传来高跟鞋敲地板的声音，一下，一下，不紧不慢。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g022.wav",
+      "start": 95.1422,
+      "duration": 5.7615
+    },
+    {
+      "index": 23,
+      "text": "一辆老式豪车停在酒店门口，下来两个女人。",
+      "spoken": "一辆老式豪车停在酒店门口，下来两个女人。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g023.wav",
+      "start": 101.0037,
+      "duration": 3.1779
+    },
+    {
+      "index": 24,
+      "text": "走在前头的是位贵妇人，金发挽得一丝不苟，红唇，皮草，举手投足都透着旧时光的味道。",
+      "spoken": "走在前头的是位贵妇人，金发挽得一丝不苟，红唇，皮草，举手投足都透着旧时光的味道。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g024.wav",
+      "start": 104.2816,
+      "duration": 6.6931
+    },
+    {
+      "index": 25,
+      "text": "后面跟着个高挑的金发姑娘，眉眼冷艳，拎着行李，像个贴身秘书。",
+      "spoken": "后面跟着个高挑的金发姑娘，眉眼冷艳，拎着行李，像个贴身秘书。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g025.wav",
+      "start": 111.0747,
+      "duration": 4.4913
+    },
+    {
+      "index": 26,
+      "text": "贵妇人一开口就要皇家套房，老皮陪着笑说，不巧，套房刚被一对度蜜月的小夫妻占下了。",
+      "spoken": "贵妇人一开口就要皇家套房，老皮陪着笑说，不巧，套房刚被一对度蜜月的小夫妻占下了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g026.wav",
+      "start": 115.666,
+      "duration": 5.8025
+    },
+    {
+      "index": 27,
+      "text": "贵妇人的眼睛唰地一下亮了，她也不恼，改口要了隔壁的套房，上楼前还特意往楼上瞟了一眼。",
+      "spoken": "贵妇人的眼睛唰地一下亮了，她也不恼，改口要了隔壁的套房，上楼前还特意往楼上瞟了一眼。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g027.wav",
+      "start": 121.5685,
+      "duration": 6.1253
+    },
+    {
+      "index": 28,
+      "text": "老皮望着她的背影越看越眼熟，想了半天猛地一拍脑门，这不是几十年前来过的那位伯爵夫人吗。",
+      "spoken": "老皮望着她的背影越看越眼熟，想了半天猛地一拍脑门，这不是几十年前来过的那位伯爵夫人吗。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g028.wav",
+      "start": 127.7938,
+      "duration": 6.3325
+    },
+    {
+      "index": 29,
+      "text": "夜里，侯丽在房里翻到一份旧报纸，上头连篇累牍全是布鲁日的连环案。",
+      "spoken": "夜里，侯丽在房里翻到一份旧报纸，上头连篇累牍全是布鲁日的连环案。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g029.wav",
+      "start": 134.2263,
+      "duration": 5.228
+    },
+    {
+      "index": 30,
+      "text": "一星期不到，好几个年轻姑娘没了，个个脖子上都有一道口子，浑身的番茄汁被放得干干净净。",
+      "spoken": "一星期不到，好几个年轻姑娘没了，个个脖子上都有一道口子，浑身的番茄汁被放得干干净净。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g030.wav",
+      "start": 139.5543,
+      "duration": 6.1729
+    },
+    {
+      "index": 31,
+      "text": "玛德凑过来，盯着报纸上的照片，眼睛一眨不眨。",
+      "spoken": "玛德凑过来，盯着报纸上的照片，眼睛一眨不眨。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g031.wav",
+      "start": 145.8272,
+      "duration": 3.3189
+    },
+    {
+      "index": 32,
+      "text": "第二天，两人去布鲁日逛了一圈，正撞上警察围着新发现的一处现场。",
+      "spoken": "第二天，两人去布鲁日逛了一圈，正撞上警察围着新发现的一处现场。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g032.wav",
+      "start": 149.2461,
+      "duration": 4.7731
+    },
+    {
+      "index": 33,
+      "text": "人群里有人小声说，这是第四个了，一周四个，全是年轻姑娘。",
+      "spoken": "人群里有人小声说，这是第四个了，一周四个，全是年轻姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g033.wav",
+      "start": 154.1191,
+      "duration": 4.073
+    },
+    {
+      "index": 34,
+      "text": "玛德非但不躲，还使劲往人群里挤，看得津津有味。",
+      "spoken": "玛德非但不躲，还使劲往人群里挤，看得津津有味。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g034.wav",
+      "start": 158.2922,
+      "duration": 3.5277
+    },
+    {
+      "index": 35,
+      "text": "回酒店的路上，侯丽一句话不说，她总觉得，自己这位新婚丈夫看那些惨状的眼神不太对劲。",
+      "spoken": "回酒店的路上，侯丽一句话不说，她总觉得，自己这位新婚丈夫看那些惨状的眼神不太对劲。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g035.wav",
+      "start": 161.9199,
+      "duration": 6.0226
+    },
+    {
+      "index": 36,
+      "text": "晚上，贵妇人已经在休息室里等着了，一看见两人就热情得过了头，拉着侯丽的手夸个没完。",
+      "spoken": "晚上，贵妇人已经在休息室里等着了，一看见两人就热情得过了头，拉着侯丽的手夸个没完。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g036.wav",
+      "start": 168.0425,
+      "duration": 5.7328
+    },
+    {
+      "index": 37,
+      "text": "说这姑娘的皮肤白得就像刚挤出来的牛奶，说他们俩真是天造地设的一对璧人。",
+      "spoken": "说这姑娘的皮肤白得就像刚挤出来的牛奶，说他们俩真是天造地设的一对璧人。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g037.wav",
+      "start": 173.8753,
+      "duration": 5.476
+    },
+    {
+      "index": 38,
+      "text": "那个金发姑娘，贵妇人介绍说是她的秘书，叫幂幂，幂幂全程冷着一张脸，爱答不理。",
+      "spoken": "那个金发姑娘，贵妇人介绍说是她的秘书，叫幂幂，幂幂全程冷着一张脸，爱答不理。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g038.wav",
+      "start": 179.4513,
+      "duration": 5.7563
+    },
+    {
+      "index": 39,
+      "text": "正说着，角落里一个戴礼帽的老头慢悠悠开了腔，自称法克，是个退休的老警察，来海边养病的。",
+      "spoken": "正说着，角落里一个戴礼帽的老头慢悠悠开了腔，自称法克，是个退休的老警察，来海边养病的。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g039.wav",
+      "start": 185.3076,
+      "duration": 6.3631
+    },
+    {
+      "index": 40,
+      "text": "他翻着报纸念叨，布鲁日这案子邪门，没有牙印，没有脚印，姑娘们身上一滴番茄汁都不剩。",
+      "spoken": "他翻着报纸念叨，布鲁日这案子邪门，没有牙印，没有脚印，姑娘们身上一滴番茄汁都不剩。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g040.wav",
+      "start": 191.7707,
+      "duration": 5.6011
+    },
+    {
+      "index": 41,
+      "text": "倒像是中世纪手抄本里写的那些老故事，什么怕大蒜的怪物，什么见了十字架就躲的吸血鬼。",
+      "spoken": "倒像是中世纪手抄本里写的那些老故事，什么怕大蒜的怪物，什么见了十字架就躲的吸血鬼。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g041.wav",
+      "start": 197.4718,
+      "duration": 5.903
+    },
+    {
+      "index": 42,
+      "text": "贵妇人端着酒杯，脸上笑盈盈的，说法克先生，您这是把查案当消遣了。",
+      "spoken": "贵妇人端着酒杯，脸上笑盈盈的，说法克先生，您这是把查案当消遣了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g042.wav",
+      "start": 203.4748,
+      "duration": 4.7849
+    },
+    {
+      "index": 43,
+      "text": "贵妇人压根不接这个茬，转头就张罗着请大家去她套房吃晚饭。",
+      "spoken": "贵妇人压根不接这个茬，转头就张罗着请大家去她套房吃晚饭。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g043.wav",
+      "start": 208.3597,
+      "duration": 3.9132
+    },
+    {
+      "index": 44,
+      "text": "她让人开了好几瓶好酒，自己也喝得两颊绯红，话匣子一打开就收不住。",
+      "spoken": "她让人开了好几瓶好酒，自己也喝得两颊绯红，话匣子一打开就收不住。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g044.wav",
+      "start": 212.3729,
+      "duration": 4.7925
+    },
+    {
+      "index": 45,
+      "text": "她说自己出身匈牙利巴托里家族，名字随了祖上那位大名鼎鼎的女伯爵。",
+      "spoken": "她说自己出身匈牙利巴托里家族，名字随了祖上那位大名鼎鼎的女伯爵。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g045.wav",
+      "start": 217.2654,
+      "duration": 4.8773
+    },
+    {
+      "index": 46,
+      "text": "酒过三巡，她云淡风轻地讲起祖上的故事，说那位猩红伯爵夫人信了用少女的番茄汁泡澡能永葆青春。",
+      "spoken": "酒过三巡，她云淡风轻地讲起祖上的故事，说那位猩红伯爵夫人信了用少女的番茄汁泡澡能永葆青春。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g046.wav",
+      "start": 222.2427,
+      "duration": 6.73
+    },
+    {
+      "index": 47,
+      "text": "说那位夫人最后被人砌进自家密室，生生关到咽了气，连块骨头都没剩。",
+      "spoken": "说那位夫人最后被人砌进自家密室，生生关到咽了气，连块骨头都没剩。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g047.wav",
+      "start": 229.0727,
+      "duration": 5.11
+    },
+    {
+      "index": 48,
+      "text": "侯丽越听越不对劲，胃里直翻腾，扯着玛德就要走。",
+      "spoken": "侯丽越听越不对劲，胃里直翻腾，扯着玛德就要走。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g048.wav",
+      "start": 234.2827,
+      "duration": 3.203
+    },
+    {
+      "index": 49,
+      "text": "玛德却坐得稳稳当当，眼睛直勾勾盯着贵妇人，听得入了迷。",
+      "spoken": "玛德却坐得稳稳当当，眼睛直勾勾盯着贵妇人，听得入了迷。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g049.wav",
+      "start": 237.5858,
+      "duration": 4.126
+    },
+    {
+      "index": 50,
+      "text": "回了房间，侯丽做了个噩梦，半夜惊叫着醒过来，说阳台上站着个人影。",
+      "spoken": "回了房间，侯丽做了个噩梦，半夜惊叫着醒过来，说阳台上站着个人影。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g050.wav",
+      "start": 241.8117,
+      "duration": 4.67
+    },
+    {
+      "index": 51,
+      "text": "玛德冲过去一看，空空荡荡，他哄了两句倒头就睡，侯丽却睁着眼睛熬到了天亮。",
+      "spoken": "玛德冲过去一看，空空荡荡，他哄了两句倒头就睡，侯丽却睁着眼睛熬到了天亮。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g051.wav",
+      "start": 246.5817,
+      "duration": 5.843
+    },
+    {
+      "index": 52,
+      "text": "第二天一早，玛德总算拨通了庄园的电话，接电话的是他那位宝贝娘亲。",
+      "spoken": "第二天一早，玛德总算拨通了庄园的电话，接电话的是他那位宝贝娘亲。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g052.wav",
+      "start": 252.5247,
+      "duration": 4.952
+    },
+    {
+      "index": 53,
+      "text": "老夫人一张嘴就是熟悉的贵族腔，问儿子在瑞士有没有闯祸。",
+      "spoken": "老夫人一张嘴就是熟悉的贵族腔，问儿子在瑞士有没有闯祸。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g053.wav",
+      "start": 257.5767,
+      "duration": 4.2571
+    },
+    {
+      "index": 54,
+      "text": "玛德支支吾吾半天，才憋出一句，自己三天前结婚了。",
+      "spoken": "玛德支支吾吾半天，才憋出一句，自己三天前结婚了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g054.wav",
+      "start": 261.9339,
+      "duration": 3.6822
+    },
+    {
+      "index": 55,
+      "text": "电话那头沉默了一阵，老夫人的声音冷下来，说既然生米煮成熟饭，那就带回来。",
+      "spoken": "电话那头沉默了一阵，老夫人的声音冷下来，说既然生米煮成熟饭，那就带回来。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g055.wav",
+      "start": 265.716,
+      "duration": 5.3439
+    },
+    {
+      "index": 56,
+      "text": "这话听着客气，侯丽在旁边，脊背却一阵阵发凉。",
+      "spoken": "这话听着客气，侯丽在旁边，脊背却一阵阵发凉。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g056.wav",
+      "start": 271.1599,
+      "duration": 3.37
+    },
+    {
+      "index": 57,
+      "text": "这天晚上，玛德原形毕露。",
+      "spoken": "这天晚上，玛德原形毕露。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g057.wav",
+      "start": 274.6299,
+      "duration": 2.0032
+    },
+    {
+      "index": 58,
+      "text": "侯丽不过顶了两句嘴，他抄起皮带就往人身上招呼，抽得侯丽满屋躲，末了又拽着人不撒手。",
+      "spoken": "侯丽不过顶了两句嘴，他抄起皮带就往人身上招呼，抽得侯丽满屋躲，末了又拽着人不撒手。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g058.wav",
+      "start": 276.7332,
+      "duration": 5.88
+    },
+    {
+      "index": 59,
+      "text": "侯丽缩在墙角，看着眼前这个陌生的男人，哭都哭不出来。",
+      "spoken": "侯丽缩在墙角，看着眼前这个陌生的男人，哭都哭不出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g059.wav",
+      "start": 282.7132,
+      "duration": 3.8989
+    },
+    {
+      "index": 60,
+      "text": "她总算看明白了，这位贵族少爷骨子里就是个拿人当玩物的主儿。",
+      "spoken": "她总算看明白了，这位贵族少爷骨子里就是个拿人当玩物的主儿。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g060.wav",
+      "start": 286.712,
+      "duration": 3.9266
+    },
+    {
+      "index": 61,
+      "text": "天一亮，侯丽收拾好行李就要走人，贵妇人哪肯放人。",
+      "spoken": "天一亮，侯丽收拾好行李就要走人，贵妇人哪肯放人。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g061.wav",
+      "start": 290.7386,
+      "duration": 3.5304
+    },
+    {
+      "index": 62,
+      "text": "她在大堂拦下侯丽，说你这一走正合了玛德的意。",
+      "spoken": "她在大堂拦下侯丽，说你这一走正合了玛德的意。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g062.wav",
+      "start": 294.369,
+      "duration": 3.5687
+    },
+    {
+      "index": 63,
+      "text": "她拉着侯丽坐下，一句一句给她拆解，说玛德那种男人心里只有他自己，你在他眼里连个物件都不如。",
+      "spoken": "她拉着侯丽坐下，一句一句给她拆解，说玛德那种男人心里只有他自己，你在他眼里连个物件都不如。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g063.wav",
+      "start": 298.0377,
+      "duration": 6.856
+    },
+    {
+      "index": 64,
+      "text": "贵妇人一个眼神，幂幂就扭着腰进了玛德的房间，至于后半夜的事，你们都懂的原因。",
+      "spoken": "贵妇人一个眼神，幂幂就扭着腰进了玛德的房间，至于后半夜的事，你们都懂的原因。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g064.wav",
+      "start": 304.9937,
+      "duration": 5.346
+    },
+    {
+      "index": 65,
+      "text": "玛德这个没出息的，立刻被金发美人迷得五迷三道，把侯丽忘到了脑后。",
+      "spoken": "玛德这个没出息的，立刻被金发美人迷得五迷三道，把侯丽忘到了脑后。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g065.wav",
+      "start": 310.4396,
+      "duration": 4.6821
+    },
+    {
+      "index": 66,
+      "text": "侯丽路过玛德房门，虚掩的门缝里正瞥见俩人滚成一团，那一瞬间，她的心彻底凉透了。",
+      "spoken": "侯丽路过玛德房门，虚掩的门缝里正瞥见俩人滚成一团，那一瞬间，她的心彻底凉透了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g066.wav",
+      "start": 315.2217,
+      "duration": 6.0055
+    },
+    {
+      "index": 67,
+      "text": "第二天一早，贵妇人的套房里出了大事。",
+      "spoken": "第二天一早，贵妇人的套房里出了大事。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g067.wav",
+      "start": 321.3273,
+      "duration": 2.5849
+    },
+    {
+      "index": 68,
+      "text": "玛德在浴室里跟幂幂打打闹闹，俩人都喝了酒，脚下拌蒜，一起摔摔在地。",
+      "spoken": "玛德在浴室里跟幂幂打打闹闹，俩人都喝了酒，脚下拌蒜，一起摔摔在地。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g068.wav",
+      "start": 324.0121,
+      "duration": 5.0116
+    },
+    {
+      "index": 69,
+      "text": "幂幂摔倒的时候，手腕正正磕在剃须刀的刀片上，人跟着往前一扑，整个压了上去。",
+      "spoken": "幂幂摔倒的时候，手腕正正磕在剃须刀的刀片上，人跟着往前一扑，整个压了上去。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g069.wav",
+      "start": 329.1237,
+      "duration": 5.4973
+    },
+    {
+      "index": 70,
+      "text": "等贵妇人和侯丽冲进屋，幂幂已经躺在水面上，没了声息。",
+      "spoken": "等贵妇人和侯丽冲进屋，幂幂已经躺在水面上，没了声息。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g070.wav",
+      "start": 334.721,
+      "duration": 4.0356
+    },
+    {
+      "index": 71,
+      "text": "侯丽吓得腿都软了，贵妇人却冷静得可怕。",
+      "spoken": "侯丽吓得腿都软了，贵妇人却冷静得可怕。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g071.wav",
+      "start": 338.8566,
+      "duration": 3.0382
+    },
+    {
+      "index": 72,
+      "text": "她指挥侯丽把地上的番茄汁擦干净，把沾了东西的床单全收起来塞进洗衣机。",
+      "spoken": "她指挥侯丽把地上的番茄汁擦干净，把沾了东西的床单全收起来塞进洗衣机。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g072.wav",
+      "start": 341.9947,
+      "duration": 5.188
+    },
+    {
+      "index": 73,
+      "text": "她说天亮之前必须收拾利索，三个活人愣是装得跟没事人一样，把幂幂用布一裹。",
+      "spoken": "她说天亮之前必须收拾利索，三个活人愣是装得跟没事人一样，把幂幂用布一裹。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g073.wav",
+      "start": 347.2828,
+      "duration": 5.6161
+    },
+    {
+      "index": 74,
+      "text": "趁着夜色开车出了城，他们找了处没人的海滩，挖了个坑，把幂幂埋了进去。",
+      "spoken": "趁着夜色开车出了城，他们找了处没人的海滩，挖了个坑，把幂幂埋了进去。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g074.wav",
+      "start": 352.9988,
+      "duration": 4.81
+    },
+    {
+      "index": 75,
+      "text": "埋完人回到酒店，天边已经泛白。",
+      "spoken": "埋完人回到酒店，天边已经泛白。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g075.wav",
+      "start": 357.9088,
+      "duration": 2.3834
+    },
+    {
+      "index": 76,
+      "text": "玛德这时候回过神来了，拉着侯丽就要跑，说这地方邪门，那个贵妇人不是人。",
+      "spoken": "玛德这时候回过神来了，拉着侯丽就要跑，说这地方邪门，那个贵妇人不是人。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g076.wav",
+      "start": 360.3922,
+      "duration": 5.1003
+    },
+    {
+      "index": 77,
+      "text": "侯丽却站在原地一动不动，甩开他的手，说要走你自己走。",
+      "spoken": "侯丽却站在原地一动不动，甩开他的手，说要走你自己走。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g077.wav",
+      "start": 365.5925,
+      "duration": 3.7818
+    },
+    {
+      "index": 78,
+      "text": "玛德急了，说贵妇人看上的就是你，早晚把你生吞了。",
+      "spoken": "玛德急了，说贵妇人看上的就是你，早晚把你生吞了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g078.wav",
+      "start": 369.4743,
+      "duration": 4.2031
+    },
+    {
+      "index": 79,
+      "text": "侯丽冷冷地看着他，说那你呢，你把我当过什么。",
+      "spoken": "侯丽冷冷地看着他，说那你呢，你把我当过什么。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g079.wav",
+      "start": 373.7774,
+      "duration": 2.943
+    },
+    {
+      "index": 80,
+      "text": "一句话把玛德问得恼羞成怒，他抄起东西就往侯丽身上砸，两人扭打在一起。",
+      "spoken": "一句话把玛德问得恼羞成怒，他抄起东西就往侯丽身上砸，两人扭打在一起。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g080.wav",
+      "start": 376.8204,
+      "duration": 5.1355
+    },
+    {
+      "index": 81,
+      "text": "慌乱中，一只碎了的碗正正划在玛德自己的手腕上，番茄汁哗地涌出来，怎么按都按不住。",
+      "spoken": "慌乱中，一只碎了的碗正正划在玛德自己的手腕上，番茄汁哗地涌出来，怎么按都按不住。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g081.wav",
+      "start": 382.0559,
+      "duration": 5.5603
+    },
+    {
+      "index": 82,
+      "text": "贵妇人推门进来，看到这一幕，眼睛亮得像见了宝贝，她走过去抓起玛德的手腕，低头就喝。",
+      "spoken": "贵妇人推门进来，看到这一幕，眼睛亮得像见了宝贝，她走过去抓起玛德的手腕，低头就喝。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g082.wav",
+      "start": 387.7161,
+      "duration": 6.3731
+    },
+    {
+      "index": 83,
+      "text": "玛德眼里的光一点一点暗下去，到嗝屁都没想明白，自己是怎么走到这一步的。",
+      "spoken": "玛德眼里的光一点一点暗下去，到嗝屁都没想明白，自己是怎么走到这一步的。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g083.wav",
+      "start": 394.1892,
+      "duration": 5.0599
+    },
+    {
+      "index": 84,
+      "text": "天蒙蒙亮，两个女人把玛德用塑料布一裹，抬到桥边，从护栏上扔了下去。",
+      "spoken": "天蒙蒙亮，两个女人把玛德用塑料布一裹，抬到桥边，从护栏上扔了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g084.wav",
+      "start": 399.3491,
+      "duration": 5.0884
+    },
+    {
+      "index": 85,
+      "text": "贵妇人弯腰在塑料布上轻轻落下一个吻，像跟老情人道别。",
+      "spoken": "贵妇人弯腰在塑料布上轻轻落下一个吻，像跟老情人道别。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g085.wav",
+      "start": 404.5375,
+      "duration": 4.19
+    },
+    {
+      "index": 86,
+      "text": "随后两人上了车，一路往法国边境狂奔。",
+      "spoken": "随后两人上了车，一路往法国边境狂奔。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g086.wav",
+      "start": 408.8275,
+      "duration": 2.7125
+    },
+    {
+      "index": 87,
+      "text": "贵妇人坐在副驾驶，脸色越来越白，一遍遍催侯丽，快点，再快点，说太阳一出来她就没命了。",
+      "spoken": "贵妇人坐在副驾驶，脸色越来越白，一遍遍催侯丽，快点，再快点，说太阳一出来她就没命了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g087.wav",
+      "start": 411.64,
+      "duration": 6.6861
+    },
+    {
+      "index": 88,
+      "text": "车子钻进一片密林，晨光从树缝里漏下来，正正打在贵妇人脸上，她惨叫一声，捂着脸缩成一团。",
+      "spoken": "车子钻进一片密林，晨光从树缝里漏下来，正正打在贵妇人脸上，她惨叫一声，捂着脸缩成一团。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g088.wav",
+      "start": 418.426,
+      "duration": 6.9551
+    },
+    {
+      "index": 89,
+      "text": "侯丽一分神，车子失去控制，直直撞上一棵大树。",
+      "spoken": "侯丽一分神，车子失去控制，直直撞上一棵大树。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g089.wav",
+      "start": 425.4811,
+      "duration": 3.39
+    },
+    {
+      "index": 90,
+      "text": "贵妇人整个人被甩出车外，一根断掉的树杈从她胸口穿了过去。",
+      "spoken": "贵妇人整个人被甩出车外，一根断掉的树杈从她胸口穿了过去。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g090.wav",
+      "start": 428.9711,
+      "duration": 4.276
+    },
+    {
+      "index": 91,
+      "text": "紧跟着油箱爆了，轰的一声，火苗蹿起老高，把她连人带树烧了个干净。",
+      "spoken": "紧跟着油箱爆了，轰的一声，火苗蹿起老高，把她连人带树烧了个干净。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g091.wav",
+      "start": 433.3471,
+      "duration": 5.1367
+    },
+    {
+      "index": 92,
+      "text": "几秒钟前还优雅得不可一世的伯爵夫人，就这么没了。",
+      "spoken": "几秒钟前还优雅得不可一世的伯爵夫人，就这么没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g092.wav",
+      "start": 438.5838,
+      "duration": 3.46
+    },
+    {
+      "index": 93,
+      "text": "侯丽挣扎着爬出车子，站在原地，看着那团火烧了很久，很久。",
+      "spoken": "侯丽挣扎着爬出车子，站在原地，看着那团火烧了很久，很久。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g093.wav",
+      "start": 442.1438,
+      "duration": 4.3522
+    },
+    {
+      "index": 94,
+      "text": "几个月后，法国南方，一家度假村的网球场边，一个年轻女人裹着件旧式的披风，慢悠悠地走过来。",
+      "spoken": "几个月后，法国南方，一家度假村的网球场边，一个年轻女人裹着件旧式的披风，慢悠悠地走过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g094.wav",
+      "start": 446.596,
+      "duration": 6.1343
+    },
+    {
+      "index": 95,
+      "text": "她停在球场边上，冲着一对正打球的小情侣，露出了一个熟悉的微笑。",
+      "spoken": "她停在球场边上，冲着一对正打球的小情侣，露出了一个熟悉的微笑。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g095.wav",
+      "start": 452.8303,
+      "duration": 4.2438
+    },
+    {
+      "index": 96,
+      "text": "她开口，声音却已经不是她自己的了，那是贵妇人的腔调，慢条斯理，透着一股子凉意。",
+      "spoken": "她开口，声音却已经不是她自己的了，那是贵妇人的腔调，慢条斯理，透着一股子凉意。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g096.wav",
+      "start": 457.1741,
+      "duration": 5.903
+    },
+    {
+      "index": 97,
+      "text": "她说，你们俩真是一对璧人，小姑娘，你的皮肤白得就像刚挤出来的牛奶。",
+      "spoken": "她说，你们俩真是一对璧人，小姑娘，你的皮肤白得就像刚挤出来的牛奶。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g097.wav",
+      "start": 463.1771,
+      "duration": 5.1282
+    },
+    {
+      "index": 98,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g098.wav",
+      "start": 468.4053,
+      "duration": 0.7267
+    },
+    {
+      "index": 99,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g099.wav",
+      "start": 469.232,
+      "duration": 1.6753
+    },
+    {
+      "index": 100,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\10-暗夜之女\\build\\voice_groups\\trim\\g100.wav",
+      "start": 471.0073,
+      "duration": 0.05
+    }
+  ]
+}

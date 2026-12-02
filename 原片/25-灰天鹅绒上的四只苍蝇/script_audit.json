@@ -1,0 +1,22 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\25-灰天鹅绒上的四只苍蝇\\25-灰天鹅绒上的四只苍蝇解说稿.txt",
+  "checked_at": "2026-12-01 09:53:43",
+  "chars": 2676,
+  "sentences": 109,
+  "status": "PASS",
+  "blocking": [],
+  "changes": [],
+  "hints": [
+    {
+      "kind": "高频词组",
+      "phrase": "四只苍蝇",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "院子里晒",
+      "count": 3
+    }
+  ]
+}

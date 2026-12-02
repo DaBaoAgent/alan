@@ -1,0 +1,50 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\41-黛博拉的甜蜜身体\\41-黛博拉的甜蜜身体解说稿.txt",
+  "chars": 2645,
+  "checked_at": "2026-12-01 10:20:03",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          79,
+          112
+        ],
+        "samples": [
+          "面冲进来，两个人倒在地板上，桌子翻了",
+          "被一刀捅在肋下，倒在自己家的地毯上。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "檐",
+        "read": "yán",
+        "note": "帽檐",
+        "lines": [
+          48
+        ],
+        "samples": [
+          "树比房子还老，屋檐上挂着旧风铃，风"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

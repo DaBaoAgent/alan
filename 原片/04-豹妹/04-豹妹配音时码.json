@@ -1,0 +1,832 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:102",
+  "duration": 467.576,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 102,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "那天晚上她终于放开了，裙子从肩上滑下去，一头扎进那小子怀里，两个人从沙发滚到床上，",
+      "spoken": "那天晚上她终于放开了，裙子从肩上滑下去，一头扎进那小子怀里，两个人从沙发滚到床上，",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.7127
+    },
+    {
+      "index": 2,
+      "text": "烛火跟着晃了半宿。",
+      "spoken": "烛火跟着晃了半宿。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.8127,
+      "duration": 1.2731
+    },
+    {
+      "index": 3,
+      "text": "他的手掌刚摸上她后颈，她喉咙里就滚出一声不属于人的低吼。",
+      "spoken": "他的手掌刚摸上她后颈，她喉咙里就滚出一声不属于人的低吼。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g003.wav",
+      "start": 8.1857,
+      "duration": 4.236
+    },
+    {
+      "index": 4,
+      "text": "等她回过神，怀里的男人已经被挠开了膛，她手上身上全是红的。",
+      "spoken": "等她回过神，怀里的男人已经被挠开了膛，她手上身上全是红的。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g004.wav",
+      "start": 12.5217,
+      "duration": 4.3905
+    },
+    {
+      "index": 5,
+      "text": "她抱着他哭了一整夜，那小子就这么嗝屁在她怀里。",
+      "spoken": "她抱着他哭了一整夜，那小子就这么嗝屁在她怀里。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g005.wav",
+      "start": 17.0123,
+      "duration": 3.7161
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g006.wav",
+      "start": 20.8284,
+      "duration": 2.6631
+    },
+    {
+      "index": 7,
+      "text": "带来一九八二年上映的美国恐怖片《豹妹》。",
+      "spoken": "带来一九八二年上映的美国恐怖片《豹妹》。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g007.wav",
+      "start": 23.5915,
+      "duration": 2.6122
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g008.wav",
+      "start": 26.3037,
+      "duration": 1.136
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，金斯基一张猫脸，八十年代最勾人的一副皮囊。",
+      "spoken": "卡司嘛，金斯基一张猫脸，八十年代最勾人的一副皮囊。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g009.wav",
+      "start": 27.5397,
+      "duration": 3.8905
+    },
+    {
+      "index": 10,
+      "text": "故事得从很久很久以前讲起，远古荒漠上住着一群最凶猛的豹子。",
+      "spoken": "故事得从很久很久以前讲起，远古荒漠上住着一群最凶猛的豹子。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g010.wav",
+      "start": 31.5301,
+      "duration": 4.3023
+    },
+    {
+      "index": 11,
+      "text": "那时候的人打不过豹子，就把族里最漂亮的姑娘绑在树上献祭。",
+      "spoken": "那时候的人打不过豹子，就把族里最漂亮的姑娘绑在树上献祭。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g011.wav",
+      "start": 35.9324,
+      "duration": 4.266
+    },
+    {
+      "index": 12,
+      "text": "奇怪的是，豹子不咬她们，反而跟她们有了后代，世上从此多了一支血脉，叫猫人族。",
+      "spoken": "奇怪的是，豹子不咬她们，反而跟她们有了后代，世上从此多了一支血脉，叫猫人族。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g012.wav",
+      "start": 40.2984,
+      "duration": 5.4714
+    },
+    {
+      "index": 13,
+      "text": "这一族平时跟普通人一模一样，就是眉眼带野性，一双眼珠子夜里会泛绿光。",
+      "spoken": "这一族平时跟普通人一模一样，就是眉眼带野性，一双眼珠子夜里会泛绿光。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g013.wav",
+      "start": 45.8698,
+      "duration": 5.0031
+    },
+    {
+      "index": 14,
+      "text": "可他们身上背着一个祖传的诅咒，只要跟人类亲近、一动了真情，就会当场变成一头黑豹。",
+      "spoken": "可他们身上背着一个祖传的诅咒，只要跟人类亲近、一动了真情，就会当场变成一头黑豹。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g014.wav",
+      "start": 50.9729,
+      "duration": 5.756
+    },
+    {
+      "index": 15,
+      "text": "想变回人形只有一条路，亲手了结一条人命，所以千百年来猫人只敢跟自己人通婚。",
+      "spoken": "想变回人形只有一条路，亲手了结一条人命，所以千百年来猫人只敢跟自己人通婚。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g015.wav",
+      "start": 56.8288,
+      "duration": 5.6359
+    },
+    {
+      "index": 16,
+      "text": "到了这一代，世上只剩两个猫人，还是一对亲兄妹，就是今天的主角。",
+      "spoken": "到了这一代，世上只剩两个猫人，还是一对亲兄妹，就是今天的主角。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g016.wav",
+      "start": 62.5648,
+      "duration": 4.3129
+    },
+    {
+      "index": 17,
+      "text": "镜头一转，一九八二年的美国新奥尔良，长途车站下来一个姑娘，从加拿大来的，叫侯丽。",
+      "spoken": "镜头一转，一九八二年的美国新奥尔良，长途车站下来一个姑娘，从加拿大来的，叫侯丽。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g017.wav",
+      "start": 66.9777,
+      "duration": 5.4747
+    },
+    {
+      "index": 18,
+      "text": "侯丽从小没爹没妈，在福利院长大，世上唯一的亲人就是多年没见的亲哥法克。",
+      "spoken": "侯丽从小没爹没妈，在福利院长大，世上唯一的亲人就是多年没见的亲哥法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g018.wav",
+      "start": 72.5524,
+      "duration": 5.2864
+    },
+    {
+      "index": 19,
+      "text": "法克小时候精神出了状况，一直在疗养院进进出出，最近才出来，在新奥尔良安了家。",
+      "spoken": "法克小时候精神出了状况，一直在疗养院进进出出，最近才出来，在新奥尔良安了家。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g019.wav",
+      "start": 77.9388,
+      "duration": 5.9227
+    },
+    {
+      "index": 20,
+      "text": "兄妹俩重逢，法克挺高兴，把妹妹接回了自己那栋老宅子。",
+      "spoken": "兄妹俩重逢，法克挺高兴，把妹妹接回了自己那栋老宅子。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g020.wav",
+      "start": 83.9616,
+      "duration": 3.814
+    },
+    {
+      "index": 21,
+      "text": "宅子里还有个老嬷嬷，说话带口音，人很和气，把起居照顾得妥妥帖帖。",
+      "spoken": "宅子里还有个老嬷嬷，说话带口音，人很和气，把起居照顾得妥妥帖帖。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g021.wav",
+      "start": 87.8755,
+      "duration": 4.6198
+    },
+    {
+      "index": 22,
+      "text": "侯丽打小有个毛病，痴迷大猫，福利院旧杂志上但凡印着豹子，她能翻来覆去看出花儿。",
+      "spoken": "侯丽打小有个毛病，痴迷大猫，福利院旧杂志上但凡印着豹子，她能翻来覆去看出花儿。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g022.wav",
+      "start": 92.5953,
+      "duration": 5.5331
+    },
+    {
+      "index": 23,
+      "text": "头天夜里，城里红灯区出了怪事，站街的露姐接了个活儿，大半夜进了家汽车旅馆。",
+      "spoken": "头天夜里，城里红灯区出了怪事，站街的露姐接了个活儿，大半夜进了家汽车旅馆。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g023.wav",
+      "start": 98.2284,
+      "duration": 5.5531
+    },
+    {
+      "index": 24,
+      "text": "一推门，屋里黑漆漆的，床上蹲着的不是客人，是一头黑豹。",
+      "spoken": "一推门，屋里黑漆漆的，床上蹲着的不是客人，是一头黑豹。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g024.wav",
+      "start": 103.8815,
+      "duration": 3.8694
+    },
+    {
+      "index": 25,
+      "text": "黑豹扑上来就是一口，咬住她的脚踝，露姐疼得扯着嗓子尖叫，连滚带爬逃了出去。",
+      "spoken": "黑豹扑上来就是一口，咬住她的脚踝，露姐疼得扯着嗓子尖叫，连滚带爬逃了出去。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g025.wav",
+      "start": 107.8508,
+      "duration": 5.7206
+    },
+    {
+      "index": 26,
+      "text": "警察赶到，豹子还在屋里，谁也不敢上前，只好把动物园的专家请来。",
+      "spoken": "警察赶到，豹子还在屋里，谁也不敢上前，只好把动物园的专家请来。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g026.wav",
+      "start": 113.6715,
+      "duration": 4.4989
+    },
+    {
+      "index": 27,
+      "text": "领头的是园长玛德，身边跟着助手小乔，还有女动物学家幂幂。",
+      "spoken": "领头的是园长玛德，身边跟着助手小乔，还有女动物学家幂幂。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g027.wav",
+      "start": 118.2703,
+      "duration": 4.3717
+    },
+    {
+      "index": 28,
+      "text": "麻醉枪、网兜齐上阵，折腾到后半夜总算把黑豹逮住，关进了动物园的笼子。",
+      "spoken": "麻醉枪、网兜齐上阵，折腾到后半夜总算把黑豹逮住，关进了动物园的笼子。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g028.wav",
+      "start": 122.7421,
+      "duration": 5.2342
+    },
+    {
+      "index": 29,
+      "text": "第二天一早，侯丽起床，发现法克又是一宿没回来。",
+      "spoken": "第二天一早，侯丽起床，发现法克又是一宿没回来。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g029.wav",
+      "start": 128.0763,
+      "duration": 3.276
+    },
+    {
+      "index": 30,
+      "text": "嬷嬷说他准是又去教堂忙活了，让侯丽自己出去转转。",
+      "spoken": "嬷嬷说他准是又去教堂忙活了，让侯丽自己出去转转。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g030.wav",
+      "start": 131.4523,
+      "duration": 3.262
+    },
+    {
+      "index": 31,
+      "text": "侯丽转头就去了动物园，直奔那只新抓来的黑豹，隔着铁笼蹲在那儿，一看就是一上午。",
+      "spoken": "侯丽转头就去了动物园，直奔那只新抓来的黑豹，隔着铁笼蹲在那儿，一看就是一上午。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g031.wav",
+      "start": 134.8144,
+      "duration": 5.2922
+    },
+    {
+      "index": 32,
+      "text": "怪了，那豹子见谁都龇牙，唯独见她安安静静的，跟她对望着，像认识她似的。",
+      "spoken": "怪了，那豹子见谁都龇牙，唯独见她安安静静的，跟她对望着，像认识她似的。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g032.wav",
+      "start": 140.2066,
+      "duration": 5.3097
+    },
+    {
+      "index": 33,
+      "text": "侯丽看得入神，连打烊都忘了，等她回过神天都黑了，身后站着园长玛德。",
+      "spoken": "侯丽看得入神，连打烊都忘了，等她回过神天都黑了，身后站着园长玛德。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g033.wav",
+      "start": 145.6162,
+      "duration": 5.023
+    },
+    {
+      "index": 34,
+      "text": "玛德早就注意到这个姑娘，豹子的笼子前一站就是一天，看豹子的眼神比看男人还深情。",
+      "spoken": "玛德早就注意到这个姑娘，豹子的笼子前一站就是一天，看豹子的眼神比看男人还深情。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g034.wav",
+      "start": 150.7393,
+      "duration": 6.1759
+    },
+    {
+      "index": 35,
+      "text": "他请她吃了顿饭，问她愿不愿意来园里的纪念品店当店员，天天都能看大猫。",
+      "spoken": "他请她吃了顿饭，问她愿不愿意来园里的纪念品店当店员，天天都能看大猫。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g035.wav",
+      "start": 157.0151,
+      "duration": 4.8846
+    },
+    {
+      "index": 36,
+      "text": "跟侯丽走得最近的是幂幂，侯丽头一回跟人交底，就是跟她说的。",
+      "spoken": "跟侯丽走得最近的是幂幂，侯丽头一回跟人交底，就是跟她说的。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g036.wav",
+      "start": 161.9998,
+      "duration": 3.8492
+    },
+    {
+      "index": 37,
+      "text": "她从来没谈过恋爱，男人的手都没碰过，连酒都不敢沾，总觉得自己心里关着一头野兽。",
+      "spoken": "她从来没谈过恋爱，男人的手都没碰过，连酒都不敢沾，总觉得自己心里关着一头野兽。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g037.wav",
+      "start": 165.949,
+      "duration": 5.6466
+    },
+    {
+      "index": 38,
+      "text": "其实幂幂心里酸溜溜的，她跟玛德好过一阵，散了，心里还惦记着。",
+      "spoken": "其实幂幂心里酸溜溜的，她跟玛德好过一阵，散了，心里还惦记着。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g038.wav",
+      "start": 171.6956,
+      "duration": 4.7188
+    },
+    {
+      "index": 39,
+      "text": "没过几天，动物园出事了，小乔照常去给黑豹清理笼子，刚弯下腰，笼里的黑豹突然暴起。",
+      "spoken": "没过几天，动物园出事了，小乔照常去给黑豹清理笼子，刚弯下腰，笼里的黑豹突然暴起。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g039.wav",
+      "start": 176.5144,
+      "duration": 6.3017
+    },
+    {
+      "index": 40,
+      "text": "一口咬住他的胳膊，咔嚓一声，一条胳膊连骨头带肉生生撕了下来，番茄汁喷了一地。",
+      "spoken": "一口咬住他的胳膊，咔嚓一声，一条胳膊连骨头带肉生生撕了下来，番茄汁喷了一地。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g040.wav",
+      "start": 182.9161,
+      "duration": 5.8715
+    },
+    {
+      "index": 41,
+      "text": "小乔当场疼晕过去，送医也没能抢回来，人就这么没了。",
+      "spoken": "小乔当场疼晕过去，送医也没能抢回来，人就这么没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g041.wav",
+      "start": 188.8877,
+      "duration": 3.92
+    },
+    {
+      "index": 42,
+      "text": "玛德火冒三丈，拎着麻醉枪就要跟它算账，可等他冲到笼前，笼门大敞，豹子不见了影。",
+      "spoken": "玛德火冒三丈，拎着麻醉枪就要跟它算账，可等他冲到笼前，笼门大敞，豹子不见了影。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g042.wav",
+      "start": 192.9077,
+      "duration": 6.12
+    },
+    {
+      "index": 43,
+      "text": "地上只留着一滩黏糊糊的烂肉，像是化了的人皮，看得人直反胃。",
+      "spoken": "地上只留着一滩黏糊糊的烂肉，像是化了的人皮，看得人直反胃。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g043.wav",
+      "start": 199.1277,
+      "duration": 4.2917
+    },
+    {
+      "index": 44,
+      "text": "警察说，旅馆那晚的地上也有过这么一滩，这头豹子怕不是个活物变的。",
+      "spoken": "警察说，旅馆那晚的地上也有过这么一滩，这头豹子怕不是个活物变的。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g044.wav",
+      "start": 203.5194,
+      "duration": 4.6428
+    },
+    {
+      "index": 45,
+      "text": "这边侯丽还蒙在鼓里，那天夜里法克回来了，一身酒气，进了她的屋，眼神不大对劲。",
+      "spoken": "这边侯丽还蒙在鼓里，那天夜里法克回来了，一身酒气，进了她的屋，眼神不大对劲。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g045.wav",
+      "start": 208.2622,
+      "duration": 5.4224
+    },
+    {
+      "index": 46,
+      "text": "他凑上来，说了些不着四六的话，手就往妹妹身上伸。",
+      "spoken": "他凑上来，说了些不着四六的话，手就往妹妹身上伸。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g046.wav",
+      "start": 213.7846,
+      "duration": 4.1278
+    },
+    {
+      "index": 47,
+      "text": "侯丽吓坏了，一把推开他，冲出宅子跑上大街，拦下一辆警车。",
+      "spoken": "侯丽吓坏了，一把推开他，冲出宅子跑上大街，拦下一辆警车。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g047.wav",
+      "start": 218.0124,
+      "duration": 4.2631
+    },
+    {
+      "index": 48,
+      "text": "她本想把哥哥供出去，可话到嘴边又心软了，怕他再被关回疗养院。",
+      "spoken": "她本想把哥哥供出去，可话到嘴边又心软了，怕他再被关回疗养院。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g048.wav",
+      "start": 222.3755,
+      "duration": 4.4643
+    },
+    {
+      "index": 49,
+      "text": "偏偏警犬像是闻着了什么，拽着警察就往老宅里冲。",
+      "spoken": "偏偏警犬像是闻着了什么，拽着警察就往老宅里冲。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g049.wav",
+      "start": 226.9397,
+      "duration": 3.7831
+    },
+    {
+      "index": 50,
+      "text": "警察在法克的地下室翻出了镣铐、骨头，还有一堆一堆的骸骨，少说几十具。",
+      "spoken": "警察在法克的地下室翻出了镣铐、骨头，还有一堆一堆的骸骨，少说几十具。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g050.wav",
+      "start": 230.8228,
+      "duration": 5.5118
+    },
+    {
+      "index": 51,
+      "text": "警察当场断定法克是个连环杀手，专门抓人喂黑豹，地下室里那些全是他的口粮。",
+      "spoken": "警察当场断定法克是个连环杀手，专门抓人喂黑豹，地下室里那些全是他的口粮。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g051.wav",
+      "start": 236.4346,
+      "duration": 5.7131
+    },
+    {
+      "index": 52,
+      "text": "侯丽瘫在地上，说啥也不信自己那个温吞吞的哥哥会是个吃人的恶魔。",
+      "spoken": "侯丽瘫在地上，说啥也不信自己那个温吞吞的哥哥会是个吃人的恶魔。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g052.wav",
+      "start": 242.2477,
+      "duration": 4.2217
+    },
+    {
+      "index": 53,
+      "text": "法克不敢再回老宅，侯丽更不敢待，玛德就把她接回了自己家，白天黑夜地护着。",
+      "spoken": "法克不敢再回老宅，侯丽更不敢待，玛德就把她接回了自己家，白天黑夜地护着。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g053.wav",
+      "start": 246.5694,
+      "duration": 5.0168
+    },
+    {
+      "index": 54,
+      "text": "孤男寡女，日子一长味儿就变了，玛德喜欢侯丽，侯丽对他也动了心，可她就是不敢让他碰。",
+      "spoken": "孤男寡女，日子一长味儿就变了，玛德喜欢侯丽，侯丽对他也动了心，可她就是不敢让他碰。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g054.wav",
+      "start": 251.6862,
+      "duration": 5.8294
+    },
+    {
+      "index": 55,
+      "text": "她说自己心里关着一头野兽，一旦放出来，第一个遭殃的就是离她最近的人。",
+      "spoken": "她说自己心里关着一头野兽，一旦放出来，第一个遭殃的就是离她最近的人。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g055.wav",
+      "start": 257.6156,
+      "duration": 4.8991
+    },
+    {
+      "index": 56,
+      "text": "玛德没跑，反而一把抱住她，说不管她变成什么，他都认了。",
+      "spoken": "玛德没跑，反而一把抱住她，说不管她变成什么，他都认了。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g056.wav",
+      "start": 262.6148,
+      "duration": 3.7626
+    },
+    {
+      "index": 57,
+      "text": "就在满城搜捕的当口，法克自己找上门来，他红着一双眼，把侯丽叫到一边，跟她说了个秘密。",
+      "spoken": "就在满城搜捕的当口，法克自己找上门来，他红着一双眼，把侯丽叫到一边，跟她说了个秘密。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g057.wav",
+      "start": 266.4774,
+      "duration": 6.0626
+    },
+    {
+      "index": 58,
+      "text": "他先认了账，那头在黑夜里咬人的黑豹不是别人，正是他本尊，一到夜里他就管不住自己。",
+      "spoken": "他先认了账，那头在黑夜里咬人的黑豹不是别人，正是他本尊，一到夜里他就管不住自己。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g058.wav",
+      "start": 272.64,
+      "duration": 5.8091
+    },
+    {
+      "index": 59,
+      "text": "他说他们兄妹俩根本不是普通人家，猫人的血在血管里流了几千年。",
+      "spoken": "他说他们兄妹俩根本不是普通人家，猫人的血在血管里流了几千年。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g059.wav",
+      "start": 278.5491,
+      "duration": 4.4356
+    },
+    {
+      "index": 60,
+      "text": "说着说着，他眼里的光越来越不对劲，又朝妹妹凑了过去。",
+      "spoken": "说着说着，他眼里的光越来越不对劲，又朝妹妹凑了过去。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g060.wav",
+      "start": 283.0848,
+      "duration": 3.63
+    },
+    {
+      "index": 61,
+      "text": "侯丽尖叫着躲开，躲到玛德身后，说啥也不肯。",
+      "spoken": "侯丽尖叫着躲开，躲到玛德身后，说啥也不肯。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g061.wav",
+      "start": 286.8148,
+      "duration": 3.106
+    },
+    {
+      "index": 62,
+      "text": "法克脸上的笑没了，骨头咔咔作响，毛发疯长，当场变成一头黑豹，转头就朝玛德扑过来。",
+      "spoken": "法克脸上的笑没了，骨头咔咔作响，毛发疯长，当场变成一头黑豹，转头就朝玛德扑过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g062.wav",
+      "start": 290.0207,
+      "duration": 5.8495
+    },
+    {
+      "index": 63,
+      "text": "千钧一发，幂幂抬手就是一枪，黑豹应声倒地。",
+      "spoken": "千钧一发，幂幂抬手就是一枪，黑豹应声倒地。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g063.wav",
+      "start": 295.9702,
+      "duration": 3.5585
+    },
+    {
+      "index": 64,
+      "text": "等烟散了，地上躺着的是法克，人已经咽了气，可他那具身子透着邪门。",
+      "spoken": "等烟散了，地上躺着的是法克，人已经咽了气，可他那具身子透着邪门。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g064.wav",
+      "start": 299.6288,
+      "duration": 5.0506
+    },
+    {
+      "index": 65,
+      "text": "玛德是研究动物的，非要弄明白这到底是什么玩意儿，当场下了刀。",
+      "spoken": "玛德是研究动物的，非要弄明白这到底是什么玩意儿，当场下了刀。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g065.wav",
+      "start": 304.7794,
+      "duration": 4.2031
+    },
+    {
+      "index": 66,
+      "text": "谁知刀口才开，一股绿烟咕嘟嘟冒出来，紧接着一条人的胳膊从腔子里探出来，还在一抓一抓。",
+      "spoken": "谁知刀口才开，一股绿烟咕嘟嘟冒出来，紧接着一条人的胳膊从腔子里探出来，还在一抓一抓。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g066.wav",
+      "start": 309.0824,
+      "duration": 6.3031
+    },
+    {
+      "index": 67,
+      "text": "没等他回过神，法克那具身子像蜡一样化开了，化成一滩烂泥。",
+      "spoken": "没等他回过神，法克那具身子像蜡一样化开了，化成一滩烂泥。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g067.wav",
+      "start": 315.4855,
+      "duration": 4.3331
+    },
+    {
+      "index": 68,
+      "text": "法克没了，侯丽以为自己总算安全了，可她心里那头野兽已经醒了。",
+      "spoken": "法克没了，侯丽以为自己总算安全了，可她心里那头野兽已经醒了。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g068.wav",
+      "start": 319.9186,
+      "duration": 4.2421
+    },
+    {
+      "index": 69,
+      "text": "她开始管不住自己，一回看见幂幂在公园晨跑，她猫着腰蹑上去，眼珠子泛着绿光。",
+      "spoken": "她开始管不住自己，一回看见幂幂在公园晨跑，她猫着腰蹑上去，眼珠子泛着绿光。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g069.wav",
+      "start": 324.2606,
+      "duration": 5.418
+    },
+    {
+      "index": 70,
+      "text": "到了跟前，又硬生生刹住，转身溜了，幂幂只觉得背后发凉，回头看又什么都没有。",
+      "spoken": "到了跟前，又硬生生刹住，转身溜了，幂幂只觉得背后发凉，回头看又什么都没有。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g070.wav",
+      "start": 329.7786,
+      "duration": 5.8708
+    },
+    {
+      "index": 71,
+      "text": "还有一回，泳池边那影子一晃，她差点没忍住，幂幂不知道自己已经在鬼门关前走了两遭。",
+      "spoken": "还有一回，泳池边那影子一晃，她差点没忍住，幂幂不知道自己已经在鬼门关前走了两遭。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g071.wav",
+      "start": 335.7495,
+      "duration": 5.648
+    },
+    {
+      "index": 72,
+      "text": "侯丽知道自己快撑不住了，索性跟玛德摊了牌。",
+      "spoken": "侯丽知道自己快撑不住了，索性跟玛德摊了牌。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g072.wav",
+      "start": 341.4975,
+      "duration": 2.9802
+    },
+    {
+      "index": 73,
+      "text": "她说这辈子都不敢碰男人，因为一碰就会变成豹子，把怀里的人撕碎。",
+      "spoken": "她说这辈子都不敢碰男人，因为一碰就会变成豹子，把怀里的人撕碎。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g073.wav",
+      "start": 344.5776,
+      "duration": 4.4793
+    },
+    {
+      "index": 74,
+      "text": "玛德把她搂得更紧，说管她是人是豹，他都要她。",
+      "spoken": "玛德把她搂得更紧，说管她是人是豹，他都要她。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g074.wav",
+      "start": 349.1569,
+      "duration": 3.44
+    },
+    {
+      "index": 75,
+      "text": "两个人都动了情，就再也刹不住，那晚侯丽把自己整个交给了玛德。",
+      "spoken": "两个人都动了情，就再也刹不住，那晚侯丽把自己整个交给了玛德。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g075.wav",
+      "start": 352.697,
+      "duration": 4.7339
+    },
+    {
+      "index": 76,
+      "text": "情到浓时，她浑身发烫，骨头咔咔作响，油亮的黑毛一寸一寸往外钻。",
+      "spoken": "情到浓时，她浑身发烫，骨头咔咔作响，油亮的黑毛一寸一寸往外钻。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g076.wav",
+      "start": 357.5309,
+      "duration": 5.276
+    },
+    {
+      "index": 77,
+      "text": "她猛地推开玛德，一头撞破窗户蹿了出去。",
+      "spoken": "她猛地推开玛德，一头撞破窗户蹿了出去。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g077.wav",
+      "start": 362.9069,
+      "duration": 3.1871
+    },
+    {
+      "index": 78,
+      "text": "月光下，她成了一头油光水滑的黑豹，在新奥尔良的夜里狂奔。",
+      "spoken": "月光下，她成了一头油光水滑的黑豹，在新奥尔良的夜里狂奔。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g078.wav",
+      "start": 366.194,
+      "duration": 3.9744
+    },
+    {
+      "index": 79,
+      "text": "警察追上来，把她堵在一座大桥上，桥下是滚滚江水，对面是黑洞洞的枪口。",
+      "spoken": "警察追上来，把她堵在一座大桥上，桥下是滚滚江水，对面是黑洞洞的枪口。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g079.wav",
+      "start": 370.2684,
+      "duration": 5.078
+    },
+    {
+      "index": 80,
+      "text": "玛德赶到时，只看见那头黑豹回头望了他一眼，纵身一跃扎进江里。",
+      "spoken": "玛德赶到时，只看见那头黑豹回头望了他一眼，纵身一跃扎进江里。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g080.wav",
+      "start": 375.4464,
+      "duration": 5.1307
+    },
+    {
+      "index": 81,
+      "text": "他疯了一样沿着江往下游找，想起来了，江边有栋没人住的湖边小木屋。",
+      "spoken": "他疯了一样沿着江往下游找，想起来了，江边有栋没人住的湖边小木屋。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g081.wav",
+      "start": 380.6771,
+      "duration": 4.6117
+    },
+    {
+      "index": 82,
+      "text": "等玛德赶到小木屋，屋里躺着个看屋的老头，已经咽了气。",
+      "spoken": "等玛德赶到小木屋，屋里躺着个看屋的老头，已经咽了气。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g082.wav",
+      "start": 385.3887,
+      "duration": 3.716
+    },
+    {
+      "index": 83,
+      "text": "里屋，侯丽赤条条蜷在角落，又变回了人形。",
+      "spoken": "里屋，侯丽赤条条蜷在角落，又变回了人形。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g083.wav",
+      "start": 389.2047,
+      "duration": 3.09
+    },
+    {
+      "index": 84,
+      "text": "她哭得浑身发抖，说那老头是看屋的，她饿得发了狂，等回过神人已经没了。",
+      "spoken": "她哭得浑身发抖，说那老头是看屋的，她饿得发了狂，等回过神人已经没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g084.wav",
+      "start": 392.3947,
+      "duration": 5.3304
+    },
+    {
+      "index": 85,
+      "text": "她说大桥上没伤他，是因为她爱他，可要是再变一回，她怕自己控制不住。",
+      "spoken": "她说大桥上没伤他，是因为她爱他，可要是再变一回，她怕自己控制不住。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g085.wav",
+      "start": 397.8251,
+      "duration": 4.8285
+    },
+    {
+      "index": 86,
+      "text": "她求玛德趁着她还有理智，把她了结了吧，她不想害人。",
+      "spoken": "她求玛德趁着她还有理智，把她了结了吧，她不想害人。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g086.wav",
+      "start": 402.7536,
+      "duration": 3.791
+    },
+    {
+      "index": 87,
+      "text": "玛德下不去手，侯丽又求他，那就再爱她一次。",
+      "spoken": "玛德下不去手，侯丽又求他，那就再爱她一次。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g087.wav",
+      "start": 406.6446,
+      "duration": 3.2028
+    },
+    {
+      "index": 88,
+      "text": "只要她再变一回，就再也变不回人了，往后就能跟同类待在一起，再也不用担心伤着谁。",
+      "spoken": "只要她再变一回，就再也变不回人了，往后就能跟同类待在一起，再也不用担心伤着谁。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g088.wav",
+      "start": 409.9474,
+      "duration": 5.436
+    },
+    {
+      "index": 89,
+      "text": "玛德跪在地上哭得像个孩子，最后他还是点了头。",
+      "spoken": "玛德跪在地上哭得像个孩子，最后他还是点了头。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g089.wav",
+      "start": 415.4834,
+      "duration": 3.3885
+    },
+    {
+      "index": 90,
+      "text": "他把侯丽抱到床上，找了根绳子，把她的手脚轻轻绑在床柱上，这样就算她变了也伤不到他。",
+      "spoken": "他把侯丽抱到床上，找了根绳子，把她的手脚轻轻绑在床柱上，这样就算她变了也伤不到他。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g090.wav",
+      "start": 418.9719,
+      "duration": 6.1123
+    },
+    {
+      "index": 91,
+      "text": "那一夜是他们的最后一次，情到深处，侯丽浑身发烫，油亮的黑毛一寸一寸长出来。",
+      "spoken": "那一夜是他们的最后一次，情到深处，侯丽浑身发烫，油亮的黑毛一寸一寸长出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g091.wav",
+      "start": 425.1842,
+      "duration": 6.0692
+    },
+    {
+      "index": 92,
+      "text": "嗓子里滚出低低的吼声，玛德就那样看着自己心爱的姑娘，变成了一头黑豹。",
+      "spoken": "嗓子里滚出低低的吼声，玛德就那样看着自己心爱的姑娘，变成了一头黑豹。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g092.wav",
+      "start": 431.3533,
+      "duration": 4.7271
+    },
+    {
+      "index": 93,
+      "text": "这一回，她再也没变回人。",
+      "spoken": "这一回，她再也没变回人。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g093.wav",
+      "start": 436.1805,
+      "duration": 1.8284
+    },
+    {
+      "index": 94,
+      "text": "后来的事就简单了，动物园的铁笼里多了一只黑豹，就是那只被重新捕获的大家伙。",
+      "spoken": "后来的事就简单了，动物园的铁笼里多了一只黑豹，就是那只被重新捕获的大家伙。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g094.wav",
+      "start": 438.1089,
+      "duration": 5.1724
+    },
+    {
+      "index": 95,
+      "text": "玛德还是一个人，偶尔跟幂幂吃顿饭，可两个人都清楚，回不去了。",
+      "spoken": "玛德还是一个人，偶尔跟幂幂吃顿饭，可两个人都清楚，回不去了。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g095.wav",
+      "start": 443.3813,
+      "duration": 4.2428
+    },
+    {
+      "index": 96,
+      "text": "他每天下班都要去那只黑豹的笼子前站一会儿。",
+      "spoken": "他每天下班都要去那只黑豹的笼子前站一会儿。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g096.wav",
+      "start": 447.7241,
+      "duration": 3.0988
+    },
+    {
+      "index": 97,
+      "text": "隔着铁栏，他伸手喂她肉，一下一下摸着她的脖子。",
+      "spoken": "隔着铁栏，他伸手喂她肉，一下一下摸着她的脖子。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g097.wav",
+      "start": 450.9229,
+      "duration": 3.348
+    },
+    {
+      "index": 98,
+      "text": "那头黑豹温顺地蹭着他的手，嗓子里发出呼噜噜的声音。",
+      "spoken": "那头黑豹温顺地蹭着他的手，嗓子里发出呼噜噜的声音。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g098.wav",
+      "start": 454.371,
+      "duration": 3.5044
+    },
+    {
+      "index": 99,
+      "text": "然后她抬起头，直勾勾地看着他，发出一声低沉的吼叫，像告别，又像在谢他没让她伤到任何人。",
+      "spoken": "然后她抬起头，直勾勾地看着他，发出一声低沉的吼叫，像告别，又像在谢他没让她伤到任何人。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g099.wav",
+      "start": 457.9754,
+      "duration": 7.0431
+    },
+    {
+      "index": 100,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g100.wav",
+      "start": 465.1184,
+      "duration": 0.658
+    },
+    {
+      "index": 101,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g101.wav",
+      "start": 465.8764,
+      "duration": 1.5491
+    },
+    {
+      "index": 102,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\04-豹妹\\build\\voice_groups\\trim\\g102.wav",
+      "start": 467.5255,
+      "duration": 0.05
+    }
+  ]
+}

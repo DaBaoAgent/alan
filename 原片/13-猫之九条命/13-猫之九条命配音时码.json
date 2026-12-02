@@ -1,0 +1,880 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:108",
+  "duration": 477.935,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 108,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "小助理加完夜班回到出租屋，热水一放，衣裳一脱就泡进澡盆，水声哗哗地把整条楼道都盖住了。",
+      "spoken": "小助理加完夜班回到出租屋，热水一放，衣裳一脱就泡进澡盆，水声哗哗地把整条楼道都盖住了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.8624
+    },
+    {
+      "index": 2,
+      "text": "她不知道有人已经用钥匙摸进了门，就站在浴帘外头一声不响地听着。",
+      "spoken": "她不知道有人已经用钥匙摸进了门，就站在浴帘外头一声不响地听着。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.9624,
+      "duration": 4.574
+    },
+    {
+      "index": 3,
+      "text": "等她泡够了伸手去够毛巾，帘子被一把掀开，那人手里的东西比热水还亮。",
+      "spoken": "等她泡够了伸手去够毛巾，帘子被一把掀开，那人手里的东西比热水还亮。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g003.wav",
+      "start": 11.6364,
+      "duration": 5.226
+    },
+    {
+      "index": 4,
+      "text": "研究所那晚的事终究还是找上了她，姑娘最后是泡在自己那缸水里没的，嗝屁得一声没吭。",
+      "spoken": "研究所那晚的事终究还是找上了她，姑娘最后是泡在自己那缸水里没的，嗝屁得一声没吭。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g004.wav",
+      "start": 16.9624,
+      "duration": 5.9909
+    },
+    {
+      "index": 5,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g005.wav",
+      "start": 23.0533,
+      "duration": 2.908
+    },
+    {
+      "index": 6,
+      "text": "带来一九七一年上映的意大利铅黄悬疑片《猫之九条命》。",
+      "spoken": "带来一九七一年上映的意大利铅黄悬疑片《猫之九条命》。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g006.wav",
+      "start": 26.0613,
+      "duration": 3.406
+    },
+    {
+      "index": 7,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g007.wav",
+      "start": 29.5673,
+      "duration": 1.1362
+    },
+    {
+      "index": 8,
+      "text": "卡司嘛，一个盲人一个记者，一老一少搭档破案。",
+      "spoken": "卡司嘛，一个盲人一个记者，一老一少搭档破案。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g008.wav",
+      "start": 30.8034,
+      "duration": 3.5931
+    },
+    {
+      "index": 9,
+      "text": "这片子另有一功，全片几乎不见红，就靠一个瞎子的耳朵抽丝剥茧。",
+      "spoken": "这片子另有一功，全片几乎不见红，就靠一个瞎子的耳朵抽丝剥茧。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g009.wav",
+      "start": 34.4965,
+      "duration": 4.2184
+    },
+    {
+      "index": 10,
+      "text": "深夜遗传研究所一片寂静，一个戴手套的黑影摸黑撬开档案室的门。",
+      "spoken": "深夜遗传研究所一片寂静，一个戴手套的黑影摸黑撬开档案室的门。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g010.wav",
+      "start": 38.8149,
+      "duration": 4.666
+    },
+    {
+      "index": 11,
+      "text": "值夜班的守卫刚想喊，后脑勺就挨了一下，软软瘫在地上。",
+      "spoken": "值夜班的守卫刚想喊，后脑勺就挨了一下，软软瘫在地上。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g011.wav",
+      "start": 43.5809,
+      "duration": 4.0826
+    },
+    {
+      "index": 12,
+      "text": "奇怪的是黑影翻箱倒柜什么都没拿走，连一根试管一张纸都没带。",
+      "spoken": "奇怪的是黑影翻箱倒柜什么都没拿走，连一根试管一张纸都没带。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g012.wav",
+      "start": 47.7635,
+      "duration": 4.396
+    },
+    {
+      "index": 13,
+      "text": "警察把整栋楼围了，所长特教授急得直跳脚，丢了什么不知道，那贼来干什么也没人说得清。",
+      "spoken": "警察把整栋楼围了，所长特教授急得直跳脚，丢了什么不知道，那贼来干什么也没人说得清。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g013.wav",
+      "start": 52.2595,
+      "duration": 6.4664
+    },
+    {
+      "index": 14,
+      "text": "全城都在猜，只有一个人心里有数，那就是研究所的医生老卡。",
+      "spoken": "全城都在猜，只有一个人心里有数，那就是研究所的医生老卡。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g014.wav",
+      "start": 58.8259,
+      "duration": 3.9635
+    },
+    {
+      "index": 15,
+      "text": "可惜老卡是个聪明人，聪明人的通病就是嘴太碎。",
+      "spoken": "可惜老卡是个聪明人，聪明人的通病就是嘴太碎。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g015.wav",
+      "start": 62.8894,
+      "duration": 3.4811
+    },
+    {
+      "index": 16,
+      "text": "他跑去勒索那个贼，说自己知道他是谁，还说他发现的这事关系到那人的前程。",
+      "spoken": "他跑去勒索那个贼，说自己知道他是谁，还说他发现的这事关系到那人的前程。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g016.wav",
+      "start": 66.4705,
+      "duration": 5.166
+    },
+    {
+      "index": 17,
+      "text": "说完这话的第二天，老卡就躺在了火车站铁轨上。",
+      "spoken": "说完这话的第二天，老卡就躺在了火车站铁轨上。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g017.wav",
+      "start": 71.7365,
+      "duration": 3.1265
+    },
+    {
+      "index": 18,
+      "text": "报纸上说意外，被列车撞没的，还配了一张现场照片。",
+      "spoken": "报纸上说意外，被列车撞没的，还配了一张现场照片。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g018.wav",
+      "start": 74.963,
+      "duration": 3.5894
+    },
+    {
+      "index": 19,
+      "text": "这桩案子本来跟盲人玛德八竿子打不着，他中年大叔，前资深记者，",
+      "spoken": "这桩案子本来跟盲人玛德八竿子打不着，他中年大叔，前资深记者，",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g019.wav",
+      "start": 78.6524,
+      "duration": 4.338
+    },
+    {
+      "index": 20,
+      "text": "眼睛瞎了以后搬到了研究所对面的老楼。",
+      "spoken": "眼睛瞎了以后搬到了研究所对面的老楼。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g020.wav",
+      "start": 83.0904,
+      "duration": 2.543
+    },
+    {
+      "index": 21,
+      "text": "每天最大的乐子就是让小侄女小饼干给他念报纸，陪他玩填字游戏。",
+      "spoken": "每天最大的乐子就是让小侄女小饼干给他念报纸，陪他玩填字游戏。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g021.wav",
+      "start": 85.7334,
+      "duration": 4.3026
+    },
+    {
+      "index": 22,
+      "text": "出事那晚玛德正在屋里听收音机，耳朵忽然竖了起来。",
+      "spoken": "出事那晚玛德正在屋里听收音机，耳朵忽然竖了起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g022.wav",
+      "start": 90.1359,
+      "duration": 3.6532
+    },
+    {
+      "index": 23,
+      "text": "楼下有辆车停在街边，车里有人打电话，声音又急又抖。",
+      "spoken": "楼下有辆车停在街边，车里有人打电话，声音又急又抖。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g023.wav",
+      "start": 93.8891,
+      "duration": 4.2472
+    },
+    {
+      "index": 24,
+      "text": "那人说，我不是勒索你，可我发现了一件天大的事，必须告诉你。",
+      "spoken": "那人说，我不是勒索你，可我发现了一件天大的事，必须告诉你。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g024.wav",
+      "start": 98.2364,
+      "duration": 4.1894
+    },
+    {
+      "index": 25,
+      "text": "第二天新闻就来了，打电话那人，正是老卡。",
+      "spoken": "第二天新闻就来了，打电话那人，正是老卡。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g025.wav",
+      "start": 102.5258,
+      "duration": 3.0729
+    },
+    {
+      "index": 26,
+      "text": "铁轨上躺着的老卡，让玛德想起了报纸上那张照片。",
+      "spoken": "铁轨上躺着的老卡，让玛德想起了报纸上那张照片。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g026.wav",
+      "start": 105.6987,
+      "duration": 3.3806
+    },
+    {
+      "index": 27,
+      "text": "他找到写稿的记者法克，开口就问，照片是不是被人裁过。",
+      "spoken": "他找到写稿的记者法克，开口就问，照片是不是被人裁过。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g027.wav",
+      "start": 109.1793,
+      "duration": 4.026
+    },
+    {
+      "index": 28,
+      "text": "法克一愣，你怎么知道，玛德说，我以前也是吃这碗饭的，左边裁掉了一截。",
+      "spoken": "法克一愣，你怎么知道，玛德说，我以前也是吃这碗饭的，左边裁掉了一截。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g028.wav",
+      "start": 113.3053,
+      "duration": 4.848
+    },
+    {
+      "index": 29,
+      "text": "底片一放大，一只人手清清楚楚，正推在老卡背上。",
+      "spoken": "底片一放大，一只人手清清楚楚，正推在老卡背上。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g029.wav",
+      "start": 118.2533,
+      "duration": 3.6831
+    },
+    {
+      "index": 30,
+      "text": "可当晚摄影记者正加班加印整版照片，屋里就进了人。",
+      "spoken": "可当晚摄影记者正加班加印整版照片，屋里就进了人。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g030.wav",
+      "start": 122.0364,
+      "duration": 3.4029
+    },
+    {
+      "index": 31,
+      "text": "第二天一早，摄影记者嗝屁在自己屋里，脸上身上全是刀划的口子，底片一卷不剩。",
+      "spoken": "第二天一早，摄影记者嗝屁在自己屋里，脸上身上全是刀划的口子，底片一卷不剩。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g031.wav",
+      "start": 125.5393,
+      "duration": 5.3816
+    },
+    {
+      "index": 32,
+      "text": "两个记者一合计，干脆联手查，掰着指头一数，眼前正好九条线索。",
+      "spoken": "两个记者一合计，干脆联手查，掰着指头一数，眼前正好九条线索。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g032.wav",
+      "start": 131.0209,
+      "duration": 4.4734
+    },
+    {
+      "index": 33,
+      "text": "研究所剩下的五个研究员，所长特教授，所长的养女安娜，老卡的未婚妻小碧。",
+      "spoken": "研究所剩下的五个研究员，所长特教授，所长的养女安娜，老卡的未婚妻小碧。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g033.wav",
+      "start": 135.5943,
+      "duration": 5.3444
+    },
+    {
+      "index": 34,
+      "text": "玛德乐了，说这案子像不像海军用的九尾鞭，九根皮条拧成一条鞭。",
+      "spoken": "玛德乐了，说这案子像不像海军用的九尾鞭，九根皮条拧成一条鞭。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g034.wav",
+      "start": 141.0387,
+      "duration": 4.3648
+    },
+    {
+      "index": 35,
+      "text": "可只要揪住其中一条，就能把整条鞭子甩出来。",
+      "spoken": "可只要揪住其中一条，就能把整条鞭子甩出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g035.wav",
+      "start": 145.5035,
+      "duration": 3.03
+    },
+    {
+      "index": 36,
+      "text": "要想破案，先得摸清研究所的门道，所长鳏夫一个，独生女安娜是所里的掌上明珠。",
+      "spoken": "要想破案，先得摸清研究所的门道，所长鳏夫一个，独生女安娜是所里的掌上明珠。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g036.wav",
+      "start": 148.6335,
+      "duration": 5.8982
+    },
+    {
+      "index": 37,
+      "text": "法克借着采访的机会混进了研究所，安娜大眼睛一眨一眨，领着法克参观。",
+      "spoken": "法克借着采访的机会混进了研究所，安娜大眼睛一眨一眨，领着法克参观。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g037.wav",
+      "start": 154.6317,
+      "duration": 4.7521
+    },
+    {
+      "index": 38,
+      "text": "她说她爹主持的这项研究是替国家保密的顶级项目，研究的是染色体。",
+      "spoken": "她说她爹主持的这项研究是替国家保密的顶级项目，研究的是染色体。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g038.wav",
+      "start": 159.4838,
+      "duration": 4.7852
+    },
+    {
+      "index": 39,
+      "text": "美国那边做过实验，监狱里两百多个重刑犯，一堆人身上带着同一种罕见的染色体。",
+      "spoken": "美国那边做过实验，监狱里两百多个重刑犯，一堆人身上带着同一种罕见的染色体。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g039.wav",
+      "start": 164.369,
+      "duration": 5.46
+    },
+    {
+      "index": 40,
+      "text": "多出来的那截玩意，据说天生就带着犯罪的基因。",
+      "spoken": "多出来的那截玩意，据说天生就带着犯罪的基因。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g040.wav",
+      "start": 169.929,
+      "duration": 3.1295
+    },
+    {
+      "index": 41,
+      "text": "所里已经偷偷给五百多人验过血，连研究所自己的研究员，一个没落。",
+      "spoken": "所里已经偷偷给五百多人验过血，连研究所自己的研究员，一个没落。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g041.wav",
+      "start": 173.1585,
+      "duration": 4.1906
+    },
+    {
+      "index": 42,
+      "text": "安娜撇撇嘴说，档案上一旦盖上戳，走到哪都甩不掉。",
+      "spoken": "安娜撇撇嘴说，档案上一旦盖上戳，走到哪都甩不掉。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g042.wav",
+      "start": 177.4492,
+      "duration": 3.4185
+    },
+    {
+      "index": 43,
+      "text": "英国人老伊，工作狂，脾气爆，私底下却最爱讲冷笑话。",
+      "spoken": "英国人老伊，工作狂，脾气爆，私底下却最爱讲冷笑话。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g043.wav",
+      "start": 180.9676,
+      "duration": 4.393
+    },
+    {
+      "index": 44,
+      "text": "老莫，老实人，一辈子活在特教授的影子里，没出息。",
+      "spoken": "老莫，老实人，一辈子活在特教授的影子里，没出息。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g044.wav",
+      "start": 185.4607,
+      "duration": 3.723
+    },
+    {
+      "index": 45,
+      "text": "德国人老布最阔气，白色捷豹配司机，别墅游艇样样有。",
+      "spoken": "德国人老布最阔气，白色捷豹配司机，别墅游艇样样有。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g045.wav",
+      "start": 189.2837,
+      "duration": 3.8427
+    },
+    {
+      "index": 46,
+      "text": "还有最年轻的神童，十几岁就拿了国际大奖，可他之前待的那家单位是被人撵出来的。",
+      "spoken": "还有最年轻的神童，十几岁就拿了国际大奖，可他之前待的那家单位是被人撵出来的。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g046.wav",
+      "start": 193.2263,
+      "duration": 5.6265
+    },
+    {
+      "index": 47,
+      "text": "法克和玛德兵分两路，去找老卡的未婚妻小碧。",
+      "spoken": "法克和玛德兵分两路，去找老卡的未婚妻小碧。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g047.wav",
+      "start": 198.9528,
+      "duration": 3.0656
+    },
+    {
+      "index": 48,
+      "text": "小碧是那种冷冰冰的美人，咖啡店坐着眼皮都不抬，问什么都说不知道。",
+      "spoken": "小碧是那种冷冰冰的美人，咖啡店坐着眼皮都不抬，问什么都说不知道。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g048.wav",
+      "start": 202.1185,
+      "duration": 4.6141
+    },
+    {
+      "index": 49,
+      "text": "玛德也不急，聊了两句就起身告辞，回家路上小饼干拽拽他的衣角。",
+      "spoken": "玛德也不急，聊了两句就起身告辞，回家路上小饼干拽拽他的衣角。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g049.wav",
+      "start": 206.8326,
+      "duration": 4.76
+    },
+    {
+      "index": 50,
+      "text": "说叔叔，那个阿姨不对劲，她脖子上挂着一块老式怀表，里面嵌着一张男人的小照片。",
+      "spoken": "说叔叔，那个阿姨不对劲，她脖子上挂着一块老式怀表，里面嵌着一张男人的小照片。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g050.wav",
+      "start": 211.6926,
+      "duration": 5.593
+    },
+    {
+      "index": 51,
+      "text": "果然当天晚上小碧一个人摸到老卡的车里，翻出一张叠得整整齐齐的纸条。",
+      "spoken": "果然当天晚上小碧一个人摸到老卡的车里，翻出一张叠得整整齐齐的纸条。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g051.wav",
+      "start": 217.3855,
+      "duration": 5.085
+    },
+    {
+      "index": 52,
+      "text": "纸条上写着凶手的名字，她把它塞进怀表后面的暗格，合上表盖就当什么都没发生。",
+      "spoken": "纸条上写着凶手的名字，她把它塞进怀表后面的暗格，合上表盖就当什么都没发生。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g052.wav",
+      "start": 222.5705,
+      "duration": 5.598
+    },
+    {
+      "index": 53,
+      "text": "她盘算着明天就把纸条交给法克，自己绝不露面，可惜，她等不到明天了。",
+      "spoken": "她盘算着明天就把纸条交给法克，自己绝不露面，可惜，她等不到明天了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g053.wav",
+      "start": 228.2685,
+      "duration": 4.7528
+    },
+    {
+      "index": 54,
+      "text": "回到家门刚关上灯就灭了，一个黑影从暗处扑上来掐住她的脖子。",
+      "spoken": "回到家门刚关上灯就灭了，一个黑影从暗处扑上来掐住她的脖子。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g054.wav",
+      "start": 233.1214,
+      "duration": 4.7408
+    },
+    {
+      "index": 55,
+      "text": "黑影把她屋里翻了个底朝天，抽屉，衣柜，床底，全翻了。",
+      "spoken": "黑影把她屋里翻了个底朝天，抽屉，衣柜，床底，全翻了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g055.wav",
+      "start": 237.9622,
+      "duration": 4.4131
+    },
+    {
+      "index": 56,
+      "text": "可他做梦也想不到，证据就挂在小碧脖子上，跟着她一块入了土。",
+      "spoken": "可他做梦也想不到，证据就挂在小碧脖子上，跟着她一块入了土。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g056.wav",
+      "start": 242.4753,
+      "duration": 4.4227
+    },
+    {
+      "index": 57,
+      "text": "第二天法克和玛德一人收到一封匿名信，就一句话，再查下去，送你们全家上路。",
+      "spoken": "第二天法克和玛德一人收到一封匿名信，就一句话，再查下去，送你们全家上路。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g057.wav",
+      "start": 246.9979,
+      "duration": 5.308
+    },
+    {
+      "index": 58,
+      "text": "当天夜里玛德被一股煤气味呛醒，有人趁夜拧开了他家的煤气阀。",
+      "spoken": "当天夜里玛德被一股煤气味呛醒，有人趁夜拧开了他家的煤气阀。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g058.wav",
+      "start": 252.406,
+      "duration": 4.6222
+    },
+    {
+      "index": 59,
+      "text": "两人一合计，光靠明查不够，得来点阴的，法克找到了老相识神偷小吉。",
+      "spoken": "两人一合计，光靠明查不够，得来点阴的，法克找到了老相识神偷小吉。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g059.wav",
+      "start": 257.1282,
+      "duration": 5.1315
+    },
+    {
+      "index": 60,
+      "text": "保险柜撬开，值钱的没有，翻出来两样东西。",
+      "spoken": "保险柜撬开，值钱的没有，翻出来两样东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g060.wav",
+      "start": 262.3597,
+      "duration": 2.7522
+    },
+    {
+      "index": 61,
+      "text": "一份档案写着安娜的身世，她根本不是特教授亲生的，是从罗马少年法庭领回来的孤儿。",
+      "spoken": "一份档案写着安娜的身世，她根本不是特教授亲生的，是从罗马少年法庭领回来的孤儿。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g061.wav",
+      "start": 265.212,
+      "duration": 5.7048
+    },
+    {
+      "index": 62,
+      "text": "还有一本特教授的私人日记，字里行间全是对养女说不清道不明的感情。",
+      "spoken": "还有一本特教授的私人日记，字里行间全是对养女说不清道不明的感情。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g062.wav",
+      "start": 271.0168,
+      "duration": 4.9817
+    },
+    {
+      "index": 63,
+      "text": "日记里写着，我孤独，绝望，跟女人没法正常相处，安娜长成大姑娘了，",
+      "spoken": "日记里写着，我孤独，绝望，跟女人没法正常相处，安娜长成大姑娘了，",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g063.wav",
+      "start": 276.0985,
+      "duration": 5.253
+    },
+    {
+      "index": 64,
+      "text": "这算不算一个父亲该有的感情。",
+      "spoken": "这算不算一个父亲该有的感情。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g064.wav",
+      "start": 281.4515,
+      "duration": 1.89
+    },
+    {
+      "index": 65,
+      "text": "正乱着，安娜深夜登门，端着杯牛奶刚要喝，玛德忽然开口，别喝。",
+      "spoken": "正乱着，安娜深夜登门，端着杯牛奶刚要喝，玛德忽然开口，别喝。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g065.wav",
+      "start": 283.4415,
+      "duration": 4.586
+    },
+    {
+      "index": 66,
+      "text": "他鼻子一抽，说刚才有人摸进来在奶里加了料，就等着有人端起来。",
+      "spoken": "他鼻子一抽，说刚才有人摸进来在奶里加了料，就等着有人端起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g066.wav",
+      "start": 288.1275,
+      "duration": 4.286
+    },
+    {
+      "index": 67,
+      "text": "安娜端着杯子手悬在半空，半天没敢动，玛德心里咯噔，这姑娘顿住的那一下太可疑了。",
+      "spoken": "安娜端着杯子手悬在半空，半天没敢动，玛德心里咯噔，这姑娘顿住的那一下太可疑了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g067.wav",
+      "start": 292.5135,
+      "duration": 5.666
+    },
+    {
+      "index": 68,
+      "text": "第二天法克跟她对质，越说越急，说你压根不是特教授的女儿，谁知道你骨子里流着谁的血。",
+      "spoken": "第二天法克跟她对质，越说越急，说你压根不是特教授的女儿，谁知道你骨子里流着谁的血。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g068.wav",
+      "start": 298.2795,
+      "duration": 6.0383
+    },
+    {
+      "index": 69,
+      "text": "他盯着她的手问，昨晚有人用剑扎伤了凶手，你的手怎么多了道新伤。",
+      "spoken": "他盯着她的手问，昨晚有人用剑扎伤了凶手，你的手怎么多了道新伤。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g069.wav",
+      "start": 304.4178,
+      "duration": 4.3935
+    },
+    {
+      "index": 70,
+      "text": "安娜眼泪一下就下来了，说那是她打碎花瓶划的，说她从小在研究所长大，那里就是她的家。",
+      "spoken": "安娜眼泪一下就下来了，说那是她打碎花瓶划的，说她从小在研究所长大，那里就是她的家。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g070.wav",
+      "start": 308.9113,
+      "duration": 6.458
+    },
+    {
+      "index": 71,
+      "text": "这时候研究所那边又炸了锅，德国人老布跑了，连辞职信都没交。",
+      "spoken": "这时候研究所那边又炸了锅，德国人老布跑了，连辞职信都没交。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g071.wav",
+      "start": 315.4693,
+      "duration": 4.5293
+    },
+    {
+      "index": 72,
+      "text": "一个男人找上门，说他恨老布入骨，愿意告诉法克老布藏在哪，条件是别惊动警察。",
+      "spoken": "一个男人找上门，说他恨老布入骨，愿意告诉法克老布藏在哪，条件是别惊动警察。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g072.wav",
+      "start": 320.0985,
+      "duration": 5.236
+    },
+    {
+      "index": 73,
+      "text": "法克按地址赶到城郊一栋小屋，推门进去，晚了。",
+      "spoken": "法克按地址赶到城郊一栋小屋，推门进去，晚了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g073.wav",
+      "start": 325.4345,
+      "duration": 3.1726
+    },
+    {
+      "index": 74,
+      "text": "老布歪在椅子上，胸口几个窟窿，番茄汁流了一地，早就咽了气。",
+      "spoken": "老布歪在椅子上，胸口几个窟窿，番茄汁流了一地，早就咽了气。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g074.wav",
+      "start": 328.7071,
+      "duration": 4.2122
+    },
+    {
+      "index": 75,
+      "text": "这案子越查越邪，每一条线索都断在一具新尸体上，凶手像是长了一双千里眼。",
+      "spoken": "这案子越查越邪，每一条线索都断在一具新尸体上，凶手像是长了一双千里眼。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g075.wav",
+      "start": 333.0194,
+      "duration": 5.1271
+    },
+    {
+      "index": 76,
+      "text": "玛德却忽然开了窍，说咱们都漏了一个地方。",
+      "spoken": "玛德却忽然开了窍，说咱们都漏了一个地方。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g076.wav",
+      "start": 338.2465,
+      "duration": 3.3238
+    },
+    {
+      "index": 77,
+      "text": "凶手翻遍屋子都没找到，可纸条就挂在她脖子上，如今小碧已经下葬，那块怀表也跟着进了墓室。",
+      "spoken": "凶手翻遍屋子都没找到，可纸条就挂在她脖子上，如今小碧已经下葬，那块怀表也跟着进了墓室。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g077.wav",
+      "start": 341.6703,
+      "duration": 6.3329
+    },
+    {
+      "index": 78,
+      "text": "法克差点跳起来，说盗墓，玛德说你有更好的办法。",
+      "spoken": "法克差点跳起来，说盗墓，玛德说你有更好的办法。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g078.wav",
+      "start": 348.1032,
+      "duration": 3.253
+    },
+    {
+      "index": 79,
+      "text": "当天深夜月黑风高，一老一少摸进墓园，撬开小碧家的墓室。",
+      "spoken": "当天深夜月黑风高，一老一少摸进墓园，撬开小碧家的墓室。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g079.wav",
+      "start": 351.4562,
+      "duration": 4.456
+    },
+    {
+      "index": 80,
+      "text": "棺材盖一推，玛德伸手进去摸到那块冰凉的怀表，掰开后盖，暗格里果然夹着一张叠好的纸条。",
+      "spoken": "棺材盖一推，玛德伸手进去摸到那块冰凉的怀表，掰开后盖，暗格里果然夹着一张叠好的纸条。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g080.wav",
+      "start": 356.0122,
+      "duration": 6.28
+    },
+    {
+      "index": 81,
+      "text": "纸条上字迹发糊，像是抹了什么胶，两人正要细看，墓室的门被人从外面锁上了。",
+      "spoken": "纸条上字迹发糊，像是抹了什么胶，两人正要细看，墓室的门被人从外面锁上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g081.wav",
+      "start": 362.3922,
+      "duration": 5.4818
+    },
+    {
+      "index": 82,
+      "text": "黑影从暗处扑出来，一把抢走玛德手里的怀表。",
+      "spoken": "黑影从暗处扑出来，一把抢走玛德手里的怀表。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g082.wav",
+      "start": 367.9739,
+      "duration": 3.0241
+    },
+    {
+      "index": 83,
+      "text": "玛德不慌，反手从手杖里抽出一把细长的剑，顺手一送。",
+      "spoken": "玛德不慌，反手从手杖里抽出一把细长的剑，顺手一送。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g083.wav",
+      "start": 371.098,
+      "duration": 3.8463
+    },
+    {
+      "index": 84,
+      "text": "剑尖扎进黑影的肩膀，黑影惨叫一声捂着伤口翻墙跑了。",
+      "spoken": "剑尖扎进黑影的肩膀，黑影惨叫一声捂着伤口翻墙跑了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g084.wav",
+      "start": 375.0443,
+      "duration": 4.218
+    },
+    {
+      "index": 85,
+      "text": "怀表没了，纸条没了，玛德却笑了，他说值。",
+      "spoken": "怀表没了，纸条没了，玛德却笑了，他说值。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g085.wav",
+      "start": 379.3623,
+      "duration": 3.0232
+    },
+    {
+      "index": 86,
+      "text": "那一剑扎得结结实实，只要找到肩膀上带新伤的人，凶手就跑不掉了。",
+      "spoken": "那一剑扎得结结实实，只要找到肩膀上带新伤的人，凶手就跑不掉了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g086.wav",
+      "start": 382.4855,
+      "duration": 4.286
+    },
+    {
+      "index": 87,
+      "text": "可惜他们高兴了还不到半天，当天夜里电话响了。",
+      "spoken": "可惜他们高兴了还不到半天，当天夜里电话响了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g087.wav",
+      "start": 386.8715,
+      "duration": 3.016
+    },
+    {
+      "index": 88,
+      "text": "电话那头一个沙哑的声音，一字一顿，小饼干在我手上。",
+      "spoken": "电话那头一个沙哑的声音，一字一顿，小饼干在我手上。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g088.wav",
+      "start": 389.9875,
+      "duration": 3.5506
+    },
+    {
+      "index": 89,
+      "text": "想让她活着就把纸条交出来，报警的话，就等着收尸。",
+      "spoken": "想让她活着就把纸条交出来，报警的话，就等着收尸。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g089.wav",
+      "start": 393.6381,
+      "duration": 3.9774
+    },
+    {
+      "index": 90,
+      "text": "警察连夜出动，把研究所围了个水泄不通，可整栋楼搜遍了，愣是没找到小饼干的影子。",
+      "spoken": "警察连夜出动，把研究所围了个水泄不通，可整栋楼搜遍了，愣是没找到小饼干的影子。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g090.wav",
+      "start": 397.7156,
+      "duration": 5.6818
+    },
+    {
+      "index": 91,
+      "text": "玛德拄着手杖站在走廊里耳朵竖得老高，忽然听见楼上传来细细的呜咽声。",
+      "spoken": "玛德拄着手杖站在走廊里耳朵竖得老高，忽然听见楼上传来细细的呜咽声。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g091.wav",
+      "start": 403.4974,
+      "duration": 4.9127
+    },
+    {
+      "index": 92,
+      "text": "法克一抬头，看见天花板上，一串新鲜的红点子一路往天台方向滴。",
+      "spoken": "法克一抬头，看见天花板上，一串新鲜的红点子一路往天台方向滴。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g092.wav",
+      "start": 408.5101,
+      "duration": 4.788
+    },
+    {
+      "index": 93,
+      "text": "两人追着血迹冲上天台，天台边，那个年轻的神童正按着一个被绑住嘴的小姑娘。",
+      "spoken": "两人追着血迹冲上天台，天台边，那个年轻的神童正按着一个被绑住嘴的小姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g093.wav",
+      "start": 413.3981,
+      "duration": 5.546
+    },
+    {
+      "index": 94,
+      "text": "他举刀要扎，法克想都没想飞身扑了过去，替小饼干硬生生挨了这一刀。",
+      "spoken": "他举刀要扎，法克想都没想飞身扑了过去，替小饼干硬生生挨了这一刀。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g094.wav",
+      "start": 419.0441,
+      "duration": 5.0488
+    },
+    {
+      "index": 95,
+      "text": "警察呼啦啦冲上天台，神童丢开刀撒腿就跑，天台另一头，盲玛德横着手杖堵住了他的去路。",
+      "spoken": "警察呼啦啦冲上天台，神童丢开刀撒腿就跑，天台另一头，盲玛德横着手杖堵住了他的去路。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g095.wav",
+      "start": 424.1929,
+      "duration": 6.6148
+    },
+    {
+      "index": 96,
+      "text": "神童喘着粗气忽然就笑了，笑里全是绝望，他全招了。",
+      "spoken": "神童喘着粗气忽然就笑了，笑里全是绝望，他全招了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g096.wav",
+      "start": 430.9078,
+      "duration": 4.0132
+    },
+    {
+      "index": 97,
+      "text": "那晚闯进档案室的就是他，研究所验血查那条犯罪基因，他的血样偏偏查出了那多出来的一截。",
+      "spoken": "那晚闯进档案室的就是他，研究所验血查那条犯罪基因，他的血样偏偏查出了那多出来的一截。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g097.wav",
+      "start": 435.0209,
+      "duration": 6.1431
+    },
+    {
+      "index": 98,
+      "text": "按规定，带这条基因的人要被清出研究所，档案上永远钉着天生罪犯的戳。",
+      "spoken": "按规定，带这条基因的人要被清出研究所，档案上永远钉着天生罪犯的戳。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g098.wav",
+      "start": 441.264,
+      "duration": 5.4855
+    },
+    {
+      "index": 99,
+      "text": "他连夜潜入档案室，把自己的检测卡换成了一张阴性的。",
+      "spoken": "他连夜潜入档案室，把自己的检测卡换成了一张阴性的。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g099.wav",
+      "start": 446.8495,
+      "duration": 3.6214
+    },
+    {
+      "index": 100,
+      "text": "偏偏老卡眼尖发现了，还拿这事勒索他，他只能送老卡上路。",
+      "spoken": "偏偏老卡眼尖发现了，还拿这事勒索他，他只能送老卡上路。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g100.wav",
+      "start": 450.5709,
+      "duration": 3.958
+    },
+    {
+      "index": 101,
+      "text": "然后摄影记者，小碧，老布，一个个摸到线索的人，全让他灭了口。",
+      "spoken": "然后摄影记者，小碧，老布，一个个摸到线索的人，全让他灭了口。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g101.wav",
+      "start": 454.6289,
+      "duration": 4.926
+    },
+    {
+      "index": 102,
+      "text": "玛德站在他面前声音发冷，只问一句，小饼干呢。",
+      "spoken": "玛德站在他面前声音发冷，只问一句，小饼干呢。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g102.wav",
+      "start": 459.6549,
+      "duration": 3.3539
+    },
+    {
+      "index": 103,
+      "text": "神童咧嘴一笑，说那丫头啊，我早就送她上路了。",
+      "spoken": "神童咧嘴一笑，说那丫头啊，我早就送她上路了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g103.wav",
+      "start": 463.1088,
+      "duration": 3.2034
+    },
+    {
+      "index": 104,
+      "text": "他赌的是，一个盲人看不见小饼干还活没活着，可他赌错了。",
+      "spoken": "他赌的是，一个盲人看不见小饼干还活没活着，可他赌错了。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g104.wav",
+      "start": 466.4122,
+      "duration": 3.926
+    },
+    {
+      "index": 105,
+      "text": "玛德闷吼一声，手杖横扫，神童整个人砸穿天窗，直直坠下电梯井。",
+      "spoken": "玛德闷吼一声，手杖横扫，神童整个人砸穿天窗，直直坠下电梯井。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g105.wav",
+      "start": 470.4382,
+      "duration": 4.8978
+    },
+    {
+      "index": 106,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g106.wav",
+      "start": 475.4359,
+      "duration": 0.71
+    },
+    {
+      "index": 107,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g107.wav",
+      "start": 476.2459,
+      "duration": 1.5394
+    },
+    {
+      "index": 108,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\13-猫之九条命\\build\\voice_groups\\trim\\g108.wav",
+      "start": 477.8853,
+      "duration": 0.05
+    }
+  ]
+}

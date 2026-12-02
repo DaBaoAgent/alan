@@ -1,0 +1,848 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:104",
+  "duration": 465.984,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 104,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "布拉格那栋老别墅的浴缸里水还是热的，女孩把裙子褪到腰上，回头跟男友撒娇，要他替她搓背。",
+      "spoken": "布拉格那栋老别墅的浴缸里水还是热的，女孩把裙子褪到腰上，回头跟男友撒娇，要他替她搓背。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 5.9924
+    },
+    {
+      "index": 2,
+      "text": "镜子后面的墙，轻轻开了一道缝。",
+      "spoken": "镜子后面的墙，轻轻开了一道缝。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.0924,
+      "duration": 2.216
+    },
+    {
+      "index": 3,
+      "text": "等她再被人找到，人已经洗得干干净净，换上一身白裙子，端端正正坐在花丛里，",
+      "spoken": "等她再被人找到，人已经洗得干干净净，换上一身白裙子，端端正正坐在花丛里，",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g003.wav",
+      "start": 8.4084,
+      "duration": 5.2483
+    },
+    {
+      "index": 4,
+      "text": "妆容比活着的时候还精致。",
+      "spoken": "妆容比活着的时候还精致。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g004.wav",
+      "start": 13.7567,
+      "duration": 1.7881
+    },
+    {
+      "index": 5,
+      "text": "那双眼睛一眨都不眨，姑娘早就嗝屁了，坐成了一个瓷娃娃。",
+      "spoken": "那双眼睛一眨都不眨，姑娘早就嗝屁了，坐成了一个瓷娃娃。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g005.wav",
+      "start": 15.6448,
+      "duration": 4.3745
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g006.wav",
+      "start": 20.1193,
+      "duration": 2.866
+    },
+    {
+      "index": 7,
+      "text": "带来一九七一年上映的意大利惊悚片《玻璃娃娃的短夜》。",
+      "spoken": "带来一九七一年上映的意大利惊悚片《玻璃娃娃的短夜》。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g007.wav",
+      "start": 23.0853,
+      "duration": 3.6286
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g008.wav",
+      "start": 26.8139,
+      "duration": 1.2026
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，女主是邦德片那位邦女郎，处女作就是这部。",
+      "spoken": "卡司嘛，女主是邦德片那位邦女郎，处女作就是这部。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g009.wav",
+      "start": 28.1165,
+      "duration": 4.1957
+    },
+    {
+      "index": 10,
+      "text": "上世纪六十年代末的布拉格，铁幕底下，街上灰扑扑的，满街穿大衣的便衣。",
+      "spoken": "上世纪六十年代末的布拉格，铁幕底下，街上灰扑扑的，满街穿大衣的便衣。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g010.wav",
+      "start": 32.4122,
+      "duration": 5.5429
+    },
+    {
+      "index": 11,
+      "text": "美国记者玛德常驻在这儿，靠一支笔吃饭，相好侯丽是从苏联逃出来的，没家没证件，",
+      "spoken": "美国记者玛德常驻在这儿，靠一支笔吃饭，相好侯丽是从苏联逃出来的，没家没证件，",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g011.wav",
+      "start": 38.0551,
+      "duration": 5.5014
+    },
+    {
+      "index": 12,
+      "text": "只有一箱子漂亮衣裳。",
+      "spoken": "只有一箱子漂亮衣裳。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g012.wav",
+      "start": 43.6566,
+      "duration": 1.3888
+    },
+    {
+      "index": 13,
+      "text": "那晚烛光晚餐，侯丽给玛德夹菜，说自己总做噩梦，梦见玛德突然走了，把她像件行李一样扔下。",
+      "spoken": "那晚烛光晚餐，侯丽给玛德夹菜，说自己总做噩梦，梦见玛德突然走了，把她像件行李一样扔下。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g013.wav",
+      "start": 45.1454,
+      "duration": 6.5527
+    },
+    {
+      "index": 14,
+      "text": "玛德握紧她的手，保证一个月后去伦敦上任，一定带上她。",
+      "spoken": "玛德握紧她的手，保证一个月后去伦敦上任，一定带上她。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g014.wav",
+      "start": 51.7981,
+      "duration": 3.8827
+    },
+    {
+      "index": 15,
+      "text": "侯丽问他见过蝴蝶没有，说有些蝴蝶翅膀漂亮得很，却一辈子飞不起来，只能在地上扑棱。",
+      "spoken": "侯丽问他见过蝴蝶没有，说有些蝴蝶翅膀漂亮得很，却一辈子飞不起来，只能在地上扑棱。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g015.wav",
+      "start": 55.7809,
+      "duration": 5.6986
+    },
+    {
+      "index": 16,
+      "text": "她最怕的就是当那样的蝴蝶，玛德笑了，说放心，我带你飞出这片天。",
+      "spoken": "她最怕的就是当那样的蝴蝶，玛德笑了，说放心，我带你飞出这片天。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g016.wav",
+      "start": 61.5794,
+      "duration": 4.3899
+    },
+    {
+      "index": 17,
+      "text": "两人逛古玩店，玛德买下一对蝴蝶标本送她。",
+      "spoken": "两人逛古玩店，玛德买下一对蝴蝶标本送她。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g017.wav",
+      "start": 66.0693,
+      "duration": 2.7731
+    },
+    {
+      "index": 18,
+      "text": "他不知道，这对飞不起来的蝴蝶，后来成了他一辈子的噩梦。",
+      "spoken": "他不知道，这对飞不起来的蝴蝶，后来成了他一辈子的噩梦。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g018.wav",
+      "start": 68.9424,
+      "duration": 3.603
+    },
+    {
+      "index": 19,
+      "text": "玛德的前女友幂幂也是报馆同行，还惦记着他，一见侯丽，醋坛子当场打翻，阴阳怪气地劝，",
+      "spoken": "玛德的前女友幂幂也是报馆同行，还惦记着他，一见侯丽，醋坛子当场打翻，阴阳怪气地劝，",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g019.wav",
+      "start": 72.6454,
+      "duration": 6.2821
+    },
+    {
+      "index": 20,
+      "text": "说这姑娘水太深。",
+      "spoken": "说这姑娘水太深。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g020.wav",
+      "start": 79.0275,
+      "duration": 1.728
+    },
+    {
+      "index": 21,
+      "text": "几天后，内政部高官瓦总办酒会，玛德带着侯丽出席。",
+      "spoken": "几天后，内政部高官瓦总办酒会，玛德带着侯丽出席。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g021.wav",
+      "start": 80.8555,
+      "duration": 3.9261
+    },
+    {
+      "index": 22,
+      "text": "侯丽往那儿一站，全场男人的眼珠子全黏在她身上。",
+      "spoken": "侯丽往那儿一站，全场男人的眼珠子全黏在她身上。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g022.wav",
+      "start": 84.8815,
+      "duration": 3.228
+    },
+    {
+      "index": 23,
+      "text": "心外科的卡尔丁教授也凑过来夸，谁娶了是谁的福气，可他哪知道，这满屋子衣冠楚楚的老头，",
+      "spoken": "心外科的卡尔丁教授也凑过来夸，谁娶了是谁的福气，可他哪知道，这满屋子衣冠楚楚的老头，",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g023.wav",
+      "start": 88.2095,
+      "duration": 6.2185
+    },
+    {
+      "index": 24,
+      "text": "个个都认得她。",
+      "spoken": "个个都认得她。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g024.wav",
+      "start": 94.528,
+      "duration": 0.946
+    },
+    {
+      "index": 25,
+      "text": "幂幂也来了，往玛德身上贴被挡开，这笔账全记在了侯丽头上。",
+      "spoken": "幂幂也来了，往玛德身上贴被挡开，这笔账全记在了侯丽头上。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g025.wav",
+      "start": 95.574,
+      "duration": 4.423
+    },
+    {
+      "index": 26,
+      "text": "玛德以为好事将近，结果那晚报馆接到爆料，说有个大人物坠楼。",
+      "spoken": "玛德以为好事将近，结果那晚报馆接到爆料，说有个大人物坠楼。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g026.wav",
+      "start": 100.0971,
+      "duration": 4.0573
+    },
+    {
+      "index": 27,
+      "text": "他扛着相机赶到现场，连个人影都没有，是条假消息，等他跑回家，侯丽没了。",
+      "spoken": "他扛着相机赶到现场，连个人影都没有，是条假消息，等他跑回家，侯丽没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g027.wav",
+      "start": 104.2544,
+      "duration": 5.0895
+    },
+    {
+      "index": 28,
+      "text": "衣裳首饰行李一样没少，人却凭空蒸发了。",
+      "spoken": "衣裳首饰行李一样没少，人却凭空蒸发了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g028.wav",
+      "start": 109.4439,
+      "duration": 2.928
+    },
+    {
+      "index": 29,
+      "text": "玛德冲进警局，老柯翘着腿打官腔，说这城里每年都有姑娘不见。",
+      "spoken": "玛德冲进警局，老柯翘着腿打官腔，说这城里每年都有姑娘不见。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g029.wav",
+      "start": 112.4719,
+      "duration": 4.4802
+    },
+    {
+      "index": 30,
+      "text": "玛德吼他，说侯丽不是自己走的，是被人弄走的，老柯冷笑一声，说证据呢。",
+      "spoken": "玛德吼他，说侯丽不是自己走的，是被人弄走的，老柯冷笑一声，说证据呢。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g030.wav",
+      "start": 117.0521,
+      "duration": 5.1815
+    },
+    {
+      "index": 31,
+      "text": "玛德扎进档案室，近年失踪的姑娘个个都是漂亮人儿，不见之前都出入过同一家高档会所。",
+      "spoken": "玛德扎进档案室，近年失踪的姑娘个个都是漂亮人儿，不见之前都出入过同一家高档会所。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g031.wav",
+      "start": 122.3335,
+      "duration": 5.6371
+    },
+    {
+      "index": 32,
+      "text": "他找到一对老夫妻，闺女几年前也是这么没的，当妈的冲出来轰人。",
+      "spoken": "他找到一对老夫妻，闺女几年前也是这么没的，当妈的冲出来轰人。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g032.wav",
+      "start": 128.0706,
+      "duration": 4.4784
+    },
+    {
+      "index": 33,
+      "text": "玛德前脚出门，一个老阿伯后脚追上来，压低嗓门说想知道真相，明晚老车站见。",
+      "spoken": "玛德前脚出门，一个老阿伯后脚追上来，压低嗓门说想知道真相，明晚老车站见。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g033.wav",
+      "start": 132.649,
+      "duration": 5.5811
+    },
+    {
+      "index": 34,
+      "text": "只撂下一句，那些姑娘是被人收走的，专挑好看的当饵去钓大人物。",
+      "spoken": "只撂下一句，那些姑娘是被人收走的，专挑好看的当饵去钓大人物。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g034.wav",
+      "start": 138.3301,
+      "duration": 4.6127
+    },
+    {
+      "index": 35,
+      "text": "说完，老阿伯一头扎进雪里，没了影。",
+      "spoken": "说完，老阿伯一头扎进雪里，没了影。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g035.wav",
+      "start": 143.0428,
+      "duration": 2.7637
+    },
+    {
+      "index": 36,
+      "text": "第二晚玛德准时到了老车站，老阿伯却没露面，他正张望，铁轨那头忽然传来一声钝响。",
+      "spoken": "第二晚玛德准时到了老车站，老阿伯却没露面，他正张望，铁轨那头忽然传来一声钝响。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g036.wav",
+      "start": 145.9065,
+      "duration": 5.773
+    },
+    {
+      "index": 37,
+      "text": "老阿伯不知被谁推下了站台，直挺挺栽进铁轨，轰隆一声，火车碾过，人当场就没了。",
+      "spoken": "老阿伯不知被谁推下了站台，直挺挺栽进铁轨，轰隆一声，火车碾过，人当场就没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g037.wav",
+      "start": 151.7795,
+      "duration": 6.0331
+    },
+    {
+      "index": 38,
+      "text": "玛德扑过去，只来得及捡起他攥在手心的一盒火柴。",
+      "spoken": "玛德扑过去，只来得及捡起他攥在手心的一盒火柴。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g038.wav",
+      "start": 157.9125,
+      "duration": 3.4493
+    },
+    {
+      "index": 39,
+      "text": "你猜怎么着，火柴盒上印着一行金字，九十九俱乐部。",
+      "spoken": "你猜怎么着，火柴盒上印着一行金字，九十九俱乐部。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g039.wav",
+      "start": 161.4618,
+      "duration": 3.458
+    },
+    {
+      "index": 40,
+      "text": "法克是玛德在报馆的铁哥们，两人一起查，这九十九俱乐部表面是高雅会所，会员全是退位的老权贵。",
+      "spoken": "法克是玛德在报馆的铁哥们，两人一起查，这九十九俱乐部表面是高雅会所，会员全是退位的老权贵。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g040.wav",
+      "start": 165.0198,
+      "duration": 7.0987
+    },
+    {
+      "index": 41,
+      "text": "说白了，搁今天就是一个高端会所版的杀猪盘。",
+      "spoken": "说白了，搁今天就是一个高端会所版的杀猪盘。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g041.wav",
+      "start": 172.2185,
+      "duration": 3.408
+    },
+    {
+      "index": 42,
+      "text": "墙根拉琴的盲眼老爹收了盒烟，说这俱乐部邪门得很，巴黎、伦敦、纽约、东京，哪儿都有分号。",
+      "spoken": "墙根拉琴的盲眼老爹收了盒烟，说这俱乐部邪门得很，巴黎、伦敦、纽约、东京，哪儿都有分号。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g042.wav",
+      "start": 175.7265,
+      "duration": 6.4509
+    },
+    {
+      "index": 43,
+      "text": "法克还查到，黑魔法里九十九这个数，意思是人走到头了，玛德心里咯噔一下。",
+      "spoken": "法克还查到，黑魔法里九十九这个数，意思是人走到头了，玛德心里咯噔一下。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g043.wav",
+      "start": 182.2774,
+      "duration": 5.3565
+    },
+    {
+      "index": 44,
+      "text": "当晚他摸进九十九俱乐部的后楼，满屋古董，墙上挂着一排蝴蝶标本，全钉在玻璃框里。",
+      "spoken": "当晚他摸进九十九俱乐部的后楼，满屋古董，墙上挂着一排蝴蝶标本，全钉在玻璃框里。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g044.wav",
+      "start": 187.7339,
+      "duration": 5.8122
+    },
+    {
+      "index": 45,
+      "text": "最里面一间屋子摆满鲜花，花丛深处，端端正正坐着一个白裙子姑娘。",
+      "spoken": "最里面一间屋子摆满鲜花，花丛深处，端端正正坐着一个白裙子姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g045.wav",
+      "start": 193.6461,
+      "duration": 4.617
+    },
+    {
+      "index": 46,
+      "text": "她垂着眼，像睡熟了，又像尊瓷娃娃，玛德心头一紧，那身影像极了侯丽。",
+      "spoken": "她垂着眼，像睡熟了，又像尊瓷娃娃，玛德心头一紧，那身影像极了侯丽。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g046.wav",
+      "start": 198.3631,
+      "duration": 5.2549
+    },
+    {
+      "index": 47,
+      "text": "他刚要冲过去，后脑勺就挨了一记闷棍，看门人抡家伙扑上来。",
+      "spoken": "他刚要冲过去，后脑勺就挨了一记闷棍，看门人抡家伙扑上来。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g047.wav",
+      "start": 203.718,
+      "duration": 3.7535
+    },
+    {
+      "index": 48,
+      "text": "玛德翻窗跳进雪地，连滚带爬跑了，他差一步，只差一步，就能看清那张脸。",
+      "spoken": "玛德翻窗跳进雪地，连滚带爬跑了，他差一步，只差一步，就能看清那张脸。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g048.wav",
+      "start": 207.5715,
+      "duration": 5.193
+    },
+    {
+      "index": 49,
+      "text": "法克蹲在对街的电话亭里盯梢，夜里他打来电话，压着嗓子说今晚有大场面，好像要搞仪式。",
+      "spoken": "法克蹲在对街的电话亭里盯梢，夜里他打来电话，压着嗓子说今晚有大场面，好像要搞仪式。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g049.wav",
+      "start": 212.8645,
+      "duration": 6.0005
+    },
+    {
+      "index": 50,
+      "text": "话没说完，电话那头玻璃碎了，玛德冲着话筒喊他的名字，听筒里只剩粗重的喘息。",
+      "spoken": "话没说完，电话那头玻璃碎了，玛德冲着话筒喊他的名字，听筒里只剩粗重的喘息。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g050.wav",
+      "start": 218.9651,
+      "duration": 5.46
+    },
+    {
+      "index": 51,
+      "text": "然后啪一声，断了，等玛德赶到，法克瘫在电话亭里，胸口一片殷红。",
+      "spoken": "然后啪一声，断了，等玛德赶到，法克瘫在电话亭里，胸口一片殷红。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g051.wav",
+      "start": 224.5251,
+      "duration": 5.2665
+    },
+    {
+      "index": 52,
+      "text": "番茄汁顺着玻璃往下淌，人早就没了声息，手里还攥着玛德的手绢，连栽赃的道具都备好了。",
+      "spoken": "番茄汁顺着玻璃往下淌，人早就没了声息，手里还攥着玛德的手绢，连栽赃的道具都备好了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g052.wav",
+      "start": 229.8916,
+      "duration": 5.962
+    },
+    {
+      "index": 53,
+      "text": "没两天，玛德在河边看人拉琴，后腰被人一推，整个人栽下冰河，河水刺骨，他拼了老命才爬上岸。",
+      "spoken": "没两天，玛德在河边看人拉琴，后腰被人一推，整个人栽下冰河，河水刺骨，他拼了老命才爬上岸。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g053.wav",
+      "start": 235.9537,
+      "duration": 6.842
+    },
+    {
+      "index": 54,
+      "text": "这一下他彻底明白了，对方不是吓唬他，是真要他的命。",
+      "spoken": "这一下他彻底明白了，对方不是吓唬他，是真要他的命。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g054.wav",
+      "start": 242.8956,
+      "duration": 3.43
+    },
+    {
+      "index": 55,
+      "text": "他闯进警局找老柯理论，老柯一拍桌子，说侯丽是他害的，法克也是他害的。",
+      "spoken": "他闯进警局找老柯理论，老柯一拍桌子，说侯丽是他害的，法克也是他害的。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g055.wav",
+      "start": 246.4256,
+      "duration": 5.6467
+    },
+    {
+      "index": 56,
+      "text": "又说人证物证连手绢都在，认了吧，还能留条命。",
+      "spoken": "又说人证物证连手绢都在，认了吧，还能留条命。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g056.wav",
+      "start": 252.1723,
+      "duration": 3.23
+    },
+    {
+      "index": 57,
+      "text": "玛德气笑了，说证据呢，老柯脸一沉，说不认就送疗养院，电疗伺候。",
+      "spoken": "玛德气笑了，说证据呢，老柯脸一沉，说不认就送疗养院，电疗伺候。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g057.wav",
+      "start": 255.5023,
+      "duration": 4.9457
+    },
+    {
+      "index": 58,
+      "text": "就在这节骨眼上，瓦总来了，一脸慈祥，说玛德是他朋友，谁也别乱来，他亲自送回家。",
+      "spoken": "就在这节骨眼上，瓦总来了，一脸慈祥，说玛德是他朋友，谁也别乱来，他亲自送回家。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g058.wav",
+      "start": 260.548,
+      "duration": 5.9937
+    },
+    {
+      "index": 59,
+      "text": "玛德还以为来了救星，千恩万谢上了车，车开出两条街，瓦总的脸就变了。",
+      "spoken": "玛德还以为来了救星，千恩万谢上了车，车开出两条街，瓦总的脸就变了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g059.wav",
+      "start": 266.6417,
+      "duration": 4.806
+    },
+    {
+      "index": 60,
+      "text": "他点上雪茄，说玛德不是一直想进九十九俱乐部看看吗，他就是俱乐部的当家人。",
+      "spoken": "他点上雪茄，说玛德不是一直想进九十九俱乐部看看吗，他就是俱乐部的当家人。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g060.wav",
+      "start": 271.5477,
+      "duration": 5.3131
+    },
+    {
+      "index": 61,
+      "text": "玛德愣住了，瓦总接着说，侯丽就是他们养的蝴蝶。",
+      "spoken": "玛德愣住了，瓦总接着说，侯丽就是他们养的蝴蝶。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g061.wav",
+      "start": 276.9607,
+      "duration": 3.1669
+    },
+    {
+      "index": 62,
+      "text": "他们满世界收罗漂亮姑娘，好吃好喝养着，驯成诱饵，放到你身边，缠住你，绊住你。",
+      "spoken": "他们满世界收罗漂亮姑娘，好吃好喝养着，驯成诱饵，放到你身边，缠住你，绊住你。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g062.wav",
+      "start": 280.2276,
+      "duration": 5.749
+    },
+    {
+      "index": 63,
+      "text": "侯丽就是放到玛德身边的那只，可她假戏真做，真爱上了玛德，还缠着办出境想私奔。",
+      "spoken": "侯丽就是放到玛德身边的那只，可她假戏真做，真爱上了玛德，还缠着办出境想私奔。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g063.wav",
+      "start": 286.0766,
+      "duration": 5.6497
+    },
+    {
+      "index": 64,
+      "text": "这样的叛徒，留着做什么。",
+      "spoken": "这样的叛徒，留着做什么。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g064.wav",
+      "start": 291.8263,
+      "duration": 1.7862
+    },
+    {
+      "index": 65,
+      "text": "到了瓦总的公寓，他拉开冰箱门，笑吟吟地让玛德去送送心上人。",
+      "spoken": "到了瓦总的公寓，他拉开冰箱门，笑吟吟地让玛德去送送心上人。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g065.wav",
+      "start": 293.7125,
+      "duration": 4.2299
+    },
+    {
+      "index": 66,
+      "text": "冰箱里，侯丽蜷成一团，穿着那条白裙子，脸上还带着妆，人已经硬了。",
+      "spoken": "冰箱里，侯丽蜷成一团，穿着那条白裙子，脸上还带着妆，人已经硬了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g066.wav",
+      "start": 298.0424,
+      "duration": 4.8895
+    },
+    {
+      "index": 67,
+      "text": "玛德这才知道，那晚花丛里端坐的白裙子身影，真是她。",
+      "spoken": "玛德这才知道，那晚花丛里端坐的白裙子身影，真是她。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g067.wav",
+      "start": 303.0319,
+      "duration": 3.736
+    },
+    {
+      "index": 68,
+      "text": "玛德当场崩溃，掀翻瓦总，连夜冲回九十九俱乐部，今晚要么找回侯丽，要么跟这鬼地方同归于尽。",
+      "spoken": "玛德当场崩溃，掀翻瓦总，连夜冲回九十九俱乐部，今晚要么找回侯丽，要么跟这鬼地方同归于尽。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g068.wav",
+      "start": 306.8678,
+      "duration": 6.7632
+    },
+    {
+      "index": 69,
+      "text": "俱乐部地下灯火通明，满堂黑袍人围着一口口玻璃柜。",
+      "spoken": "俱乐部地下灯火通明，满堂黑袍人围着一口口玻璃柜。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g069.wav",
+      "start": 313.7311,
+      "duration": 3.516
+    },
+    {
+      "index": 70,
+      "text": "柜子里立着一个个白裙子姑娘，妆容精致，一动不动，像一群被抽走了魂的娃娃。",
+      "spoken": "柜子里立着一个个白裙子姑娘，妆容精致，一动不动，像一群被抽走了魂的娃娃。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g070.wav",
+      "start": 317.3471,
+      "duration": 5.3376
+    },
+    {
+      "index": 71,
+      "text": "全世界的蝴蝶，都在这儿了。",
+      "spoken": "全世界的蝴蝶，都在这儿了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g071.wav",
+      "start": 322.7846,
+      "duration": 1.9134
+    },
+    {
+      "index": 72,
+      "text": "瓦总披着黑袍走出来，说这才是他们真正的宝贝，她们还喘着气，可跟没了也没什么两样。",
+      "spoken": "瓦总披着黑袍走出来，说这才是他们真正的宝贝，她们还喘着气，可跟没了也没什么两样。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g072.wav",
+      "start": 324.798,
+      "duration": 5.652
+    },
+    {
+      "index": 73,
+      "text": "玛德嘶吼着扑上去，被一圈人摁住，瓦总居高临下，说不急。",
+      "spoken": "玛德嘶吼着扑上去，被一圈人摁住，瓦总居高临下，说不急。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g073.wav",
+      "start": 330.55,
+      "duration": 4.278
+    },
+    {
+      "index": 74,
+      "text": "明天天亮，全城都会知道他心脏骤停，他会以意外的名义，被体面地埋进土里。",
+      "spoken": "明天天亮，全城都会知道他心脏骤停，他会以意外的名义，被体面地埋进土里。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g074.wav",
+      "start": 334.928,
+      "duration": 5.308
+    },
+    {
+      "index": 75,
+      "text": "最妙的是，到时候他脑子还清醒，能听见土一层层落下来，可就是动不了一根手指。",
+      "spoken": "最妙的是，到时候他脑子还清醒，能听见土一层层落下来，可就是动不了一根手指。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g075.wav",
+      "start": 340.3361,
+      "duration": 5.416
+    },
+    {
+      "index": 76,
+      "text": "他就在棺材里慢慢疯吧，说完，有人一针扎在玛德脖颈上。",
+      "spoken": "他就在棺材里慢慢疯吧，说完，有人一针扎在玛德脖颈上。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g076.wav",
+      "start": 345.852,
+      "duration": 3.74
+    },
+    {
+      "index": 77,
+      "text": "玛德眼前一黑，什么都不知道了。",
+      "spoken": "玛德眼前一黑，什么都不知道了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g077.wav",
+      "start": 349.692,
+      "duration": 2.0603
+    },
+    {
+      "index": 78,
+      "text": "镜头一转，清晨的公园，长椅上玛德直挺挺躺着，像具没了气的空壳，雪花落了一身。",
+      "spoken": "镜头一转，清晨的公园，长椅上玛德直挺挺躺着，像具没了气的空壳，雪花落了一身。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g078.wav",
+      "start": 351.8523,
+      "duration": 5.864
+    },
+    {
+      "index": 79,
+      "text": "遛早的老太太报了警，医生一查，心脏停跳，体温冰凉，当场宣布人没了，送太平间。",
+      "spoken": "遛早的老太太报了警，医生一查，心脏停跳，体温冰凉，当场宣布人没了，送太平间。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g079.wav",
+      "start": 357.8164,
+      "duration": 6.0231
+    },
+    {
+      "index": 80,
+      "text": "冷柜抽屉拉开，玛德被推进去，哐当一声锁上，黑暗里，他的意识慢慢醒了。",
+      "spoken": "冷柜抽屉拉开，玛德被推进去，哐当一声锁上，黑暗里，他的意识慢慢醒了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g080.wav",
+      "start": 363.9394,
+      "duration": 5.2004
+    },
+    {
+      "index": 81,
+      "text": "他听得见，看得见，心里跟明镜似的，可一根手指头都动不了。",
+      "spoken": "他听得见，看得见，心里跟明镜似的，可一根手指头都动不了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g081.wav",
+      "start": 369.2399,
+      "duration": 4.378
+    },
+    {
+      "index": 82,
+      "text": "他在心里喊，我还活着，你们倒是睁眼看看我，没人听见。",
+      "spoken": "他在心里喊，我还活着，你们倒是睁眼看看我，没人听见。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g082.wav",
+      "start": 373.7179,
+      "duration": 3.7555
+    },
+    {
+      "index": 83,
+      "text": "年轻医生小伊凡蹲在冷柜前，越看越不对劲，这人体温没降，身子也没僵，像还留着口气。",
+      "spoken": "年轻医生小伊凡蹲在冷柜前，越看越不对劲，这人体温没降，身子也没僵，像还留着口气。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g083.wav",
+      "start": 377.5734,
+      "duration": 6.3831
+    },
+    {
+      "index": 84,
+      "text": "他想再抢救，被老教授拦住，说停跳三个多钟头了。",
+      "spoken": "他想再抢救，被老教授拦住，说停跳三个多钟头了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g084.wav",
+      "start": 384.0565,
+      "duration": 3.728
+    },
+    {
+      "index": 85,
+      "text": "小伊凡不甘心，说万一他还活着呢，没人理他。",
+      "spoken": "小伊凡不甘心，说万一他还活着呢，没人理他。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g085.wav",
+      "start": 387.8845,
+      "duration": 3.1893
+    },
+    {
+      "index": 86,
+      "text": "第二天，警局开记者会，老柯红光满面，宣布结案，说那个美国记者害了女朋友，又害了查案的同事。",
+      "spoken": "第二天，警局开记者会，老柯红光满面，宣布结案，说那个美国记者害了女朋友，又害了查案的同事。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g086.wav",
+      "start": 391.1738,
+      "duration": 6.6031
+    },
+    {
+      "index": 87,
+      "text": "案子就这么结了，人没了，口供没了，栽赃栽得干干净净。",
+      "spoken": "案子就这么结了，人没了，口供没了，栽赃栽得干干净净。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g087.wav",
+      "start": 397.8769,
+      "duration": 3.7844
+    },
+    {
+      "index": 88,
+      "text": "而九十九俱乐部那头，瓦总正跟卡尔丁教授碰杯，就是酒会上那个心外科老头。",
+      "spoken": "而九十九俱乐部那头，瓦总正跟卡尔丁教授碰杯，就是酒会上那个心外科老头。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g088.wav",
+      "start": 401.7613,
+      "duration": 5.263
+    },
+    {
+      "index": 89,
+      "text": "瓦总说，玛德那具身子交给他，上一堂手术示范课，当着学生的面让他闭嘴。",
+      "spoken": "瓦总说，玛德那具身子交给他，上一堂手术示范课，当着学生的面让他闭嘴。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g089.wav",
+      "start": 407.1244,
+      "duration": 5.1223
+    },
+    {
+      "index": 90,
+      "text": "卡尔丁推推眼镜，说手稳得很。",
+      "spoken": "卡尔丁推推眼镜，说手稳得很。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g090.wav",
+      "start": 412.3466,
+      "duration": 2.173
+    },
+    {
+      "index": 91,
+      "text": "手术示范课那天，无影灯雪亮，一圈医学生围在手术台边，大气都不敢出。",
+      "spoken": "手术示范课那天，无影灯雪亮，一圈医学生围在手术台边，大气都不敢出。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g091.wav",
+      "start": 414.6196,
+      "duration": 5.4731
+    },
+    {
+      "index": 92,
+      "text": "卡尔丁慢条斯理地讲，刀口要准，手要稳，一个哆嗦人就没了。",
+      "spoken": "卡尔丁慢条斯理地讲，刀口要准，手要稳，一个哆嗦人就没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g092.wav",
+      "start": 420.1927,
+      "duration": 4.1825
+    },
+    {
+      "index": 93,
+      "text": "手术台上躺着的正是心脏骤停的玛德，台下最后一排，坐着红眼圈来送他最后一程的幂幂。",
+      "spoken": "手术台上躺着的正是心脏骤停的玛德，台下最后一排，坐着红眼圈来送他最后一程的幂幂。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g093.wav",
+      "start": 424.4752,
+      "duration": 6.3646
+    },
+    {
+      "index": 94,
+      "text": "她不知道，白布底下那个人，还听得见她说话。",
+      "spoken": "她不知道，白布底下那个人，还听得见她说话。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g094.wav",
+      "start": 430.9398,
+      "duration": 3.138
+    },
+    {
+      "index": 95,
+      "text": "玛德听见她的声音，心里忽然涌上一股力气，他拼了命地想动，想让他们知道他还活着。",
+      "spoken": "玛德听见她的声音，心里忽然涌上一股力气，他拼了命地想动，想让他们知道他还活着。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g095.wav",
+      "start": 434.1778,
+      "duration": 5.3816
+    },
+    {
+      "index": 96,
+      "text": "他的手指头真的动了一下。",
+      "spoken": "他的手指头真的动了一下。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g096.wav",
+      "start": 439.6594,
+      "duration": 1.516
+    },
+    {
+      "index": 97,
+      "text": "他使出吃奶的劲，一点一点，把那只手从白布底下抬了起来，有学生看见了，刚要开口。",
+      "spoken": "他使出吃奶的劲，一点一点，把那只手从白布底下抬了起来，有学生看见了，刚要开口。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g097.wav",
+      "start": 441.2754,
+      "duration": 5.4335
+    },
+    {
+      "index": 98,
+      "text": "卡尔丁头也不回，把玛德那只手轻轻按了回去，又扯过白布盖了个严实。",
+      "spoken": "卡尔丁头也不回，把玛德那只手轻轻按了回去，又扯过白布盖了个严实。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g098.wav",
+      "start": 446.8089,
+      "duration": 4.7577
+    },
+    {
+      "index": 99,
+      "text": "然后他举起手术刀，对准玛德的心口，说各位同学看好了，这一刀，要快，要准。",
+      "spoken": "然后他举起手术刀，对准玛德的心口，说各位同学看好了，这一刀，要快，要准。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g099.wav",
+      "start": 451.6666,
+      "duration": 5.737
+    },
+    {
+      "index": 100,
+      "text": "玛德在心里绝望地嘶吼，手术刀落下了。",
+      "spoken": "玛德在心里绝望地嘶吼，手术刀落下了。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g100.wav",
+      "start": 457.5036,
+      "duration": 2.65
+    },
+    {
+      "index": 101,
+      "text": "台下，幂幂的尖叫声撕裂了整个手术室。",
+      "spoken": "台下，幂幂的尖叫声撕裂了整个手术室。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g101.wav",
+      "start": 460.2536,
+      "duration": 2.926
+    },
+    {
+      "index": 102,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g102.wav",
+      "start": 463.2796,
+      "duration": 0.736
+    },
+    {
+      "index": 103,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g103.wav",
+      "start": 464.1156,
+      "duration": 1.718
+    },
+    {
+      "index": 104,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\14-玻璃娃娃的短夜\\build\\voice_groups\\trim\\g104.wav",
+      "start": 465.9336,
+      "duration": 0.05
+    }
+  ]
+}

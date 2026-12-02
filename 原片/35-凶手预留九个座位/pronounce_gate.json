@@ -1,0 +1,60 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\35-凶手预留九个座位\\35-凶手预留九个座位解说稿.txt",
+  "chars": 2644,
+  "checked_at": "2026-12-01 10:20:02",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "咽气",
+        "read": "yàn qì",
+        "note": "咽 yàn（断气），不读 yān / yè",
+        "lines": [
+          89
+        ],
+        "samples": [
+          "很久，算到玛德一咽气，房子和公司就都"
+        ],
+        "fix": null
+      },
+      {
+        "word": "闷响",
+        "read": "mèn xiǎng",
+        "note": "闷 mèn（低沉）",
+        "lines": [
+          62
+        ],
+        "samples": [
+          "在墙里，谁撞都只闷响，顶上是一条窄廊"
+        ],
+        "fix": null
+      }
+    ],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "抠",
+        "read": "kōu",
+        "note": "抠开",
+        "lines": [
+          61
+        ],
+        "samples": [
+          "痕，像有人用指甲抠过。"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

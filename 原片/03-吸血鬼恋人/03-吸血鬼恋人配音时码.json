@@ -1,0 +1,784 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:96",
+  "duration": 453.479,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 96,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "古堡的浴室里水汽蒸得看不清人，小姐把衣裳褪在椅子上，泡进那只老铜浴缸，",
+      "spoken": "古堡的浴室里水汽蒸得看不清人，小姐把衣裳褪在椅子上，泡进那只老铜浴缸，",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 5.0862
+    },
+    {
+      "index": 2,
+      "text": "一勺温水一勺温水往肩上浇。",
+      "spoken": "一勺温水一勺温水往肩上浇。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g002.wav",
+      "start": 5.1862,
+      "duration": 2.2388
+    },
+    {
+      "index": 3,
+      "text": "烛火忽地矮了半截，那个新来的美人儿已经站在缸边，说今晚来替她搓背。",
+      "spoken": "烛火忽地矮了半截，那个新来的美人儿已经站在缸边，说今晚来替她搓背。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g003.wav",
+      "start": 7.525,
+      "duration": 4.9234
+    },
+    {
+      "index": 4,
+      "text": "她刚把背转过去，脖子上就凉了一下，那双手比缸里的水还冷。",
+      "spoken": "她刚把背转过去，脖子上就凉了一下，那双手比缸里的水还冷。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g004.wav",
+      "start": 12.5485,
+      "duration": 4.5156
+    },
+    {
+      "index": 5,
+      "text": "一缸热水慢慢变成红的，小姐头一歪沉了下去，嗝屁的时候连喊都没喊出声。",
+      "spoken": "一缸热水慢慢变成红的，小姐头一歪沉了下去，嗝屁的时候连喊都没喊出声。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g005.wav",
+      "start": 17.1641,
+      "duration": 5.3471
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g006.wav",
+      "start": 22.6112,
+      "duration": 2.9425
+    },
+    {
+      "index": 7,
+      "text": "带来一九七〇年上映的英国恐怖片《吸血鬼恋人》。",
+      "spoken": "带来一九七〇年上映的英国恐怖片《吸血鬼恋人》。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g007.wav",
+      "start": 25.6537,
+      "duration": 3.2603
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g008.wav",
+      "start": 29.014,
+      "duration": 1.17
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，一屋子美人，越温柔越危险。",
+      "spoken": "卡司嘛，一屋子美人，越温柔越危险。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g009.wav",
+      "start": 30.284,
+      "duration": 2.84
+    },
+    {
+      "index": 10,
+      "text": "废话不多说，故事得从两百年前讲起。",
+      "spoken": "废话不多说，故事得从两百年前讲起。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g010.wav",
+      "start": 33.224,
+      "duration": 2.46
+    },
+    {
+      "index": 11,
+      "text": "画面一转，雾气缭绕的坟场，一座古堡立在夜色里。",
+      "spoken": "画面一转，雾气缭绕的坟场，一座古堡立在夜色里。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g011.wav",
+      "start": 35.784,
+      "duration": 3.6196
+    },
+    {
+      "index": 12,
+      "text": "老男爵的声音缓缓响起，说当年他姐姐就是被卡恩斯坦家那帮东西害没的。",
+      "spoken": "老男爵的声音缓缓响起，说当年他姐姐就是被卡恩斯坦家那帮东西害没的。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g012.wav",
+      "start": 39.5036,
+      "duration": 5.0944
+    },
+    {
+      "index": 13,
+      "text": "姐姐没了以后，他把悼词夹进书里，发誓要亲手关上这本账。",
+      "spoken": "姐姐没了以后，他把悼词夹进书里，发誓要亲手关上这本账。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g013.wav",
+      "start": 44.698,
+      "duration": 3.7321
+    },
+    {
+      "index": 14,
+      "text": "那一夜坟场的土动了，一个穿薄纱裙的女人从墓里爬出来，美得不像话。",
+      "spoken": "那一夜坟场的土动了，一个穿薄纱裙的女人从墓里爬出来，美得不像话。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g014.wav",
+      "start": 48.5301,
+      "duration": 4.8138
+    },
+    {
+      "index": 15,
+      "text": "老男爵守着坟等了一整夜，等的就是她，剑光一闪，那女人的脑袋当场搬了家。",
+      "spoken": "老男爵守着坟等了一整夜，等的就是她，剑光一闪，那女人的脑袋当场搬了家。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g015.wav",
+      "start": 53.4438,
+      "duration": 5.0628
+    },
+    {
+      "index": 16,
+      "text": "他以为卡恩斯坦家的祸根除干净了，可他不知道，藏得最深的那座墓他压根没找着。",
+      "spoken": "他以为卡恩斯坦家的祸根除干净了，可他不知道，藏得最深的那座墓他压根没找着。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g016.wav",
+      "start": 58.6066,
+      "duration": 5.2778
+    },
+    {
+      "index": 17,
+      "text": "那座墓的主人，几十年后会自己爬出来，接着祸害人间。",
+      "spoken": "那座墓的主人，几十年后会自己爬出来，接着祸害人间。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g017.wav",
+      "start": 63.9844,
+      "duration": 3.896
+    },
+    {
+      "index": 18,
+      "text": "镜头一转，几十年过去，奥地利一座庄园里灯火通明。",
+      "spoken": "镜头一转，几十年过去，奥地利一座庄园里灯火通明。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g018.wav",
+      "start": 67.9804,
+      "duration": 4.0233
+    },
+    {
+      "index": 19,
+      "text": "老将军正在给他当亲闺女疼的侄女小劳拉办生日舞会。",
+      "spoken": "老将军正在给他当亲闺女疼的侄女小劳拉办生日舞会。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g019.wav",
+      "start": 72.1037,
+      "duration": 3.7799
+    },
+    {
+      "index": 20,
+      "text": "宾客散场的时候，小艾玛跟她爹莫老爷也起身告辞，说要赶夜路回家。",
+      "spoken": "宾客散场的时候，小艾玛跟她爹莫老爷也起身告辞，说要赶夜路回家。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g020.wav",
+      "start": 75.9836,
+      "duration": 4.606
+    },
+    {
+      "index": 21,
+      "text": "就在这时候，门口来了辆马车，一位自称伯爵夫人的贵妇带着一个姑娘姗姗来迟。",
+      "spoken": "就在这时候，门口来了辆马车，一位自称伯爵夫人的贵妇带着一个姑娘姗姗来迟。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g021.wav",
+      "start": 80.6896,
+      "duration": 5.5201
+    },
+    {
+      "index": 22,
+      "text": "那姑娘一进场，满屋子的目光全被她勾走了，她管自己叫玛希拉。",
+      "spoken": "那姑娘一进场，满屋子的目光全被她勾走了，她管自己叫玛希拉。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g022.wav",
+      "start": 86.3097,
+      "duration": 4.268
+    },
+    {
+      "index": 23,
+      "text": "其实她就是当年坟场里跑掉的那一位，侯丽这个名字咱后头再细说。",
+      "spoken": "其实她就是当年坟场里跑掉的那一位，侯丽这个名字咱后头再细说。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g023.wav",
+      "start": 90.6777,
+      "duration": 4.839
+    },
+    {
+      "index": 24,
+      "text": "侯丽的美是会咬人的那种美，在场的小伙子看直了眼，姑娘们心里发毛。",
+      "spoken": "侯丽的美是会咬人的那种美，在场的小伙子看直了眼，姑娘们心里发毛。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g024.wav",
+      "start": 95.6167,
+      "duration": 4.8044
+    },
+    {
+      "index": 25,
+      "text": "隔天清早管家慌了神，说新来的那位小姐半夜不见了，找了大半夜她自己走回来，说庄园太大迷了路。",
+      "spoken": "隔天清早管家慌了神，说新来的那位小姐半夜不见了，找了大半夜她自己走回来，说庄园太大迷了路。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g025.wav",
+      "start": 100.5211,
+      "duration": 6.9502
+    },
+    {
+      "index": 26,
+      "text": "小劳拉觉得她有趣，拉着她说个没完，侯丽说一见她就投缘，俩人成了好姐妹。",
+      "spoken": "小劳拉觉得她有趣，拉着她说个没完，侯丽说一见她就投缘，俩人成了好姐妹。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g026.wav",
+      "start": 107.5713,
+      "duration": 4.9
+    },
+    {
+      "index": 27,
+      "text": "可到了夜里，小劳拉就遭罪了，她做噩梦，梦里一只大灰猫压在她身上掐她的脖子。",
+      "spoken": "可到了夜里，小劳拉就遭罪了，她做噩梦，梦里一只大灰猫压在她身上掐她的脖子。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g027.wav",
+      "start": 112.5713,
+      "duration": 5.2444
+    },
+    {
+      "index": 28,
+      "text": "惊醒过来浑身冷汗，胸口还多了两个针尖大的小孔。",
+      "spoken": "惊醒过来浑身冷汗，胸口还多了两个针尖大的小孔。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g028.wav",
+      "start": 117.9157,
+      "duration": 3.4259
+    },
+    {
+      "index": 29,
+      "text": "大夫来看过，一口咬定是贫血，说现在的姑娘不好好吃饭净惦记身材，补铁的药开了一堆，",
+      "spoken": "大夫来看过，一口咬定是贫血，说现在的姑娘不好好吃饭净惦记身材，补铁的药开了一堆，",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g029.wav",
+      "start": 121.4417,
+      "duration": 6.4024
+    },
+    {
+      "index": 30,
+      "text": "一点用没有。",
+      "spoken": "一点用没有。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g030.wav",
+      "start": 127.9441,
+      "duration": 0.788
+    },
+    {
+      "index": 31,
+      "text": "小劳拉一天比一天虚，白天的太阳都晒不暖她。",
+      "spoken": "小劳拉一天比一天虚，白天的太阳都晒不暖她。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g031.wav",
+      "start": 128.8321,
+      "duration": 2.892
+    },
+    {
+      "index": 32,
+      "text": "那一夜侯丽又不见了，说去小教堂祷告，天蒙蒙亮管家去送汤，推开门人就僵在门口。",
+      "spoken": "那一夜侯丽又不见了，说去小教堂祷告，天蒙蒙亮管家去送汤，推开门人就僵在门口。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g032.wav",
+      "start": 131.8241,
+      "duration": 6.0119
+    },
+    {
+      "index": 33,
+      "text": "小劳拉躺在床上，脸色白得透明，胸口两个小孔，早没了气息。",
+      "spoken": "小劳拉躺在床上，脸色白得透明，胸口两个小孔，早没了气息。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g033.wav",
+      "start": 137.936,
+      "duration": 4.4281
+    },
+    {
+      "index": 34,
+      "text": "老将军抱着她老泪纵横，他最疼的姑娘，好好一个大活人就这么没了。",
+      "spoken": "老将军抱着她老泪纵横，他最疼的姑娘，好好一个大活人就这么没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g034.wav",
+      "start": 142.4641,
+      "duration": 4.383
+    },
+    {
+      "index": 35,
+      "text": "小劳拉下葬后，侯丽也人间蒸发了。",
+      "spoken": "小劳拉下葬后，侯丽也人间蒸发了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g035.wav",
+      "start": 146.9471,
+      "duration": 2.5897
+    },
+    {
+      "index": 36,
+      "text": "老将军咽不下这口气，托人四处打听，最后听说有个老男爵，专门收拾卡恩斯坦家那路脏东西。",
+      "spoken": "老将军咽不下这口气，托人四处打听，最后听说有个老男爵，专门收拾卡恩斯坦家那路脏东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g036.wav",
+      "start": 149.6368,
+      "duration": 5.9537
+    },
+    {
+      "index": 37,
+      "text": "画面一转，侯丽又出现了，还是那张脸，却换了个身份。",
+      "spoken": "画面一转，侯丽又出现了，还是那张脸，却换了个身份。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g037.wav",
+      "start": 155.6905,
+      "duration": 3.9424
+    },
+    {
+      "index": 38,
+      "text": "这回她管自己叫卡蜜拉，跟着那位伯爵夫人到了一户英国富商门前。",
+      "spoken": "这回她管自己叫卡蜜拉，跟着那位伯爵夫人到了一户英国富商门前。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g038.wav",
+      "start": 159.7329,
+      "duration": 4.38
+    },
+    {
+      "index": 39,
+      "text": "富商就是莫老爷，住在离卡恩斯坦老宅不远的地方。",
+      "spoken": "富商就是莫老爷，住在离卡恩斯坦老宅不远的地方。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g039.wav",
+      "start": 164.2129,
+      "duration": 3.6027
+    },
+    {
+      "index": 40,
+      "text": "母女俩在莫家宅子外的路上演了一出马车事故，莫老爷心善，把人迎进门好茶好饭招待。",
+      "spoken": "母女俩在莫家宅子外的路上演了一出马车事故，莫老爷心善，把人迎进门好茶好饭招待。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g040.wav",
+      "start": 167.9157,
+      "duration": 5.9631
+    },
+    {
+      "index": 41,
+      "text": "伯爵夫人又说自己有急事得赶路，想把侄女托给莫老爷照顾几天，莫老爷没多想，一口应下。",
+      "spoken": "伯爵夫人又说自己有急事得赶路，想把侄女托给莫老爷照顾几天，莫老爷没多想，一口应下。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g041.wav",
+      "start": 173.9787,
+      "duration": 5.978
+    },
+    {
+      "index": 42,
+      "text": "侯丽就这么住进了莫家，莫老爷的闺女正是小艾玛，纯得像张白纸，什么都不懂。",
+      "spoken": "侯丽就这么住进了莫家，莫老爷的闺女正是小艾玛，纯得像张白纸，什么都不懂。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g042.wav",
+      "start": 180.0567,
+      "duration": 4.666
+    },
+    {
+      "index": 43,
+      "text": "她翻出莫家的好料子，撺掇小艾玛试试那件露肩缎子裙，小艾玛红着脸换上，",
+      "spoken": "她翻出莫家的好料子，撺掇小艾玛试试那件露肩缎子裙，小艾玛红着脸换上，",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g043.wav",
+      "start": 184.8227,
+      "duration": 5.0093
+    },
+    {
+      "index": 44,
+      "text": "站在镜子前自己都不敢认。",
+      "spoken": "站在镜子前自己都不敢认。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g044.wav",
+      "start": 189.932,
+      "duration": 1.9631
+    },
+    {
+      "index": 45,
+      "text": "住进来的头一夜，怪事就来了，小艾玛半夜惊醒，说看见一只大灰猫蹲在她床头。",
+      "spoken": "住进来的头一夜，怪事就来了，小艾玛半夜惊醒，说看见一只大灰猫蹲在她床头。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g045.wav",
+      "start": 191.9951,
+      "duration": 5.686
+    },
+    {
+      "index": 46,
+      "text": "那猫大得像狼，一双眼睛亮得吓人。",
+      "spoken": "那猫大得像狼，一双眼睛亮得吓人。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g046.wav",
+      "start": 197.7811,
+      "duration": 2.4
+    },
+    {
+      "index": 47,
+      "text": "女管家幂幂打着灯笼进来，只当她说胡话，把家猫古斯塔夫抱给她看，说梦见的怕不就是这小东西。",
+      "spoken": "女管家幂幂打着灯笼进来，只当她说胡话，把家猫古斯塔夫抱给她看，说梦见的怕不就是这小东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g047.wav",
+      "start": 200.2811,
+      "duration": 6.7952
+    },
+    {
+      "index": 48,
+      "text": "一个个没了的时候脸色都白得吓人，身上的血像是被抽得干干净净。",
+      "spoken": "一个个没了的时候脸色都白得吓人，身上的血像是被抽得干干净净。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g048.wav",
+      "start": 207.1763,
+      "duration": 4.7088
+    },
+    {
+      "index": 49,
+      "text": "钟声一响，侯丽就变得特别暴躁，小艾玛拉她出去散心，她冲着丧葬的方向发脾气。",
+      "spoken": "钟声一响，侯丽就变得特别暴躁，小艾玛拉她出去散心，她冲着丧葬的方向发脾气。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g049.wav",
+      "start": 211.9851,
+      "duration": 5.4136
+    },
+    {
+      "index": 50,
+      "text": "夜里侯丽开始往小艾玛床边凑，小艾玛把心里话说给她听，说自己老做同一个梦。",
+      "spoken": "夜里侯丽开始往小艾玛床边凑，小艾玛把心里话说给她听，说自己老做同一个梦。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g050.wav",
+      "start": 217.4987,
+      "duration": 5.3822
+    },
+    {
+      "index": 51,
+      "text": "灰猫蹲在床尾直勾勾盯着她，然后压上来掐住她的喉咙，再往后，那猫就变成了侯丽的脸。",
+      "spoken": "灰猫蹲在床尾直勾勾盯着她，然后压上来掐住她的喉咙，再往后，那猫就变成了侯丽的脸。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g051.wav",
+      "start": 222.9808,
+      "duration": 6.4729
+    },
+    {
+      "index": 52,
+      "text": "她搂着她亲她，她一点都不想躲，可脖子那儿针扎一样疼，感觉浑身的精气都被往外抽。",
+      "spoken": "她搂着她亲她，她一点都不想躲，可脖子那儿针扎一样疼，感觉浑身的精气都被往外抽。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g052.wav",
+      "start": 229.5537,
+      "duration": 5.678
+    },
+    {
+      "index": 53,
+      "text": "侯丽把她搂进怀里，说只要她在就没人能伤她，小艾玛安心了，可她不知道，越安心陷得越深。",
+      "spoken": "侯丽把她搂进怀里，说只要她在就没人能伤她，小艾玛安心了，可她不知道，越安心陷得越深。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g053.wav",
+      "start": 235.3317,
+      "duration": 6.6468
+    },
+    {
+      "index": 54,
+      "text": "莫老爷要去维也纳谈生意，临走前把小艾玛托付给了幂幂，又托了个人让常来照看。",
+      "spoken": "莫老爷要去维也纳谈生意，临走前把小艾玛托付给了幂幂，又托了个人让常来照看。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g054.wav",
+      "start": 242.0785,
+      "duration": 5.466
+    },
+    {
+      "index": 55,
+      "text": "这人叫玛德，是老将军庄园里的管事，也是小劳拉生前的未婚夫，人长得精神，骑术又好。",
+      "spoken": "这人叫玛德，是老将军庄园里的管事，也是小劳拉生前的未婚夫，人长得精神，骑术又好。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g055.wav",
+      "start": 247.6444,
+      "duration": 5.8484
+    },
+    {
+      "index": 56,
+      "text": "她抱住小艾玛，说不许任何人把她抢走，她要小艾玛爱她一辈子。",
+      "spoken": "她抱住小艾玛，说不许任何人把她抢走，她要小艾玛爱她一辈子。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g056.wav",
+      "start": 253.5928,
+      "duration": 4.1662
+    },
+    {
+      "index": 57,
+      "text": "莫老爷一走，小艾玛的病一天重过一天，大夫被请来了，正是当年给小劳拉看病的那一位。",
+      "spoken": "莫老爷一走，小艾玛的病一天重过一天，大夫被请来了，正是当年给小劳拉看病的那一位。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g057.wav",
+      "start": 257.859,
+      "duration": 6.2888
+    },
+    {
+      "index": 58,
+      "text": "大夫一搭脉脸色就变了，他让管家连夜去弄大蒜花，挂满小艾玛的屋子，说那味儿能驱邪。",
+      "spoken": "大夫一搭脉脸色就变了，他让管家连夜去弄大蒜花，挂满小艾玛的屋子，说那味儿能驱邪。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g058.wav",
+      "start": 264.2478,
+      "duration": 5.8791
+    },
+    {
+      "index": 59,
+      "text": "还特意叮嘱，别让那位家庭教师靠近病人半步，幂幂站在门外把这话听了个清清楚楚。",
+      "spoken": "还特意叮嘱，别让那位家庭教师靠近病人半步，幂幂站在门外把这话听了个清清楚楚。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g059.wav",
+      "start": 270.2269,
+      "duration": 5.693
+    },
+    {
+      "index": 60,
+      "text": "等大夫一走，她转头就把大蒜花全撤了。",
+      "spoken": "等大夫一走，她转头就把大蒜花全撤了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g060.wav",
+      "start": 276.02,
+      "duration": 2.6424
+    },
+    {
+      "index": 61,
+      "text": "老管家心里发毛，他去找镇上懂行的老人打听，老人给他讲了卡恩斯坦家的旧账。",
+      "spoken": "老管家心里发毛，他去找镇上懂行的老人打听，老人给他讲了卡恩斯坦家的旧账。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g061.wav",
+      "start": 278.7623,
+      "duration": 5.5726
+    },
+    {
+      "index": 62,
+      "text": "说有个年轻男爵，把他们家的坟一座一座刨开全给料理了，唯独有一座墓他怎么都找不着。",
+      "spoken": "说有个年轻男爵，把他们家的坟一座一座刨开全给料理了，唯独有一座墓他怎么都找不着。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g062.wav",
+      "start": 284.4349,
+      "duration": 6.1831
+    },
+    {
+      "index": 63,
+      "text": "他骑马往家赶，半道上马突然受惊，嘶鸣着不肯走，黑暗里一声惨叫，天亮，大夫再没回来。",
+      "spoken": "他骑马往家赶，半道上马突然受惊，嘶鸣着不肯走，黑暗里一声惨叫，天亮，大夫再没回来。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g063.wav",
+      "start": 290.718,
+      "duration": 6.0947
+    },
+    {
+      "index": 64,
+      "text": "这一下，莫家上下全慌了，有人连夜去维也纳把莫老爷请了回来。",
+      "spoken": "这一下，莫家上下全慌了，有人连夜去维也纳把莫老爷请了回来。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g064.wav",
+      "start": 296.9127,
+      "duration": 4.336
+    },
+    {
+      "index": 65,
+      "text": "莫老爷到家正撞上两位客人，来的是老将军，还有他请回来的那位老男爵。",
+      "spoken": "莫老爷到家正撞上两位客人，来的是老将军，还有他请回来的那位老男爵。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g065.wav",
+      "start": 301.3487,
+      "duration": 4.4313
+    },
+    {
+      "index": 66,
+      "text": "老将军说他们正要去卡恩斯坦老宅收拾那路脏东西，莫老爷说起闺女病得蹊跷，大夫还半路没的。",
+      "spoken": "老将军说他们正要去卡恩斯坦老宅收拾那路脏东西，莫老爷说起闺女病得蹊跷，大夫还半路没的。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g066.wav",
+      "start": 305.8799,
+      "duration": 6.408
+    },
+    {
+      "index": 67,
+      "text": "老男爵听完心里咯噔一下，说要先看一样东西。",
+      "spoken": "老男爵听完心里咯噔一下，说要先看一样东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g067.wav",
+      "start": 312.3879,
+      "duration": 3.0027
+    },
+    {
+      "index": 68,
+      "text": "老男爵领着他们进了卡恩斯坦古堡的大厅，墙上挂着一幅画像，画里是个年轻姑娘，甜甜的一张脸。",
+      "spoken": "老男爵领着他们进了卡恩斯坦古堡的大厅，墙上挂着一幅画像，画里是个年轻姑娘，甜甜的一张脸。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g068.wav",
+      "start": 315.4906,
+      "duration": 6.2563
+    },
+    {
+      "index": 69,
+      "text": "老男爵指着画像说，这是卡恩斯坦家的小女儿米卡拉，当年他漏掉的，就是她。",
+      "spoken": "老男爵指着画像说，这是卡恩斯坦家的小女儿米卡拉，当年他漏掉的，就是她。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g069.wav",
+      "start": 321.847,
+      "duration": 4.7825
+    },
+    {
+      "index": 70,
+      "text": "老将军盯着画像腿一软差点没站住，说这姑娘他见过，化名玛希拉，住过他家的，害了他家小劳拉的。",
+      "spoken": "老将军盯着画像腿一软差点没站住，说这姑娘他见过，化名玛希拉，住过他家的，害了他家小劳拉的。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g070.wav",
+      "start": 326.7295,
+      "duration": 6.7729
+    },
+    {
+      "index": 71,
+      "text": "莫老爷也反应过来，说这姑娘现在就在我家，她管自己叫卡蜜拉。",
+      "spoken": "莫老爷也反应过来，说这姑娘现在就在我家，她管自己叫卡蜜拉。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g071.wav",
+      "start": 333.6024,
+      "duration": 4.586
+    },
+    {
+      "index": 72,
+      "text": "老男爵一拍大腿说坏了，这种吸血鬼吸饱一回血，就得回棺材里躺上很久，现在赶去兴许还来得及。",
+      "spoken": "老男爵一拍大腿说坏了，这种吸血鬼吸饱一回血，就得回棺材里躺上很久，现在赶去兴许还来得及。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g072.wav",
+      "start": 338.2884,
+      "duration": 6.5716
+    },
+    {
+      "index": 73,
+      "text": "玛德二话不说翻身上马，他认得这片林子里的每一条小路，说抄近路半个时辰就能到莫家。",
+      "spoken": "玛德二话不说翻身上马，他认得这片林子里的每一条小路，说抄近路半个时辰就能到莫家。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g073.wav",
+      "start": 344.9599,
+      "duration": 6.1926
+    },
+    {
+      "index": 74,
+      "text": "莫家这边，侯丽也动了手，她把昏沉沉的小艾玛摇醒，说要带她走，回自己的家。",
+      "spoken": "莫家这边，侯丽也动了手，她把昏沉沉的小艾玛摇醒，说要带她走，回自己的家。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g074.wav",
+      "start": 351.2525,
+      "duration": 5.0319
+    },
+    {
+      "index": 75,
+      "text": "小艾玛迷迷糊糊问那我爹呢，侯丽不答，只说她要给她力量，让她快点起来。",
+      "spoken": "小艾玛迷迷糊糊问那我爹呢，侯丽不答，只说她要给她力量，让她快点起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g075.wav",
+      "start": 356.3844,
+      "duration": 4.6927
+    },
+    {
+      "index": 76,
+      "text": "她刚把人扶到门口，幂幂追了出来，跪在地上哭着求她，说带上我吧，我也跟你走。",
+      "spoken": "她刚把人扶到门口，幂幂追了出来，跪在地上哭着求她，说带上我吧，我也跟你走。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g076.wav",
+      "start": 361.1771,
+      "duration": 5.1149
+    },
+    {
+      "index": 77,
+      "text": "侯丽停下脚步回头看了她一眼，下一瞬扑了上去，一口咬住幂幂的脖子。",
+      "spoken": "侯丽停下脚步回头看了她一眼，下一瞬扑了上去，一口咬住幂幂的脖子。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g077.wav",
+      "start": 366.392,
+      "duration": 4.4274
+    },
+    {
+      "index": 78,
+      "text": "幂幂连一声都没吭，软软摔在地上没了声息，番茄汁顺着她的嘴角淌了一地。",
+      "spoken": "幂幂连一声都没吭，软软摔在地上没了声息，番茄汁顺着她的嘴角淌了一地。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g078.wav",
+      "start": 370.9194,
+      "duration": 5.4608
+    },
+    {
+      "index": 79,
+      "text": "马蹄声由远及近，玛德到了，他冲进屋一眼看见地上的幂幂，又看见门口正要上车的两个人。",
+      "spoken": "马蹄声由远及近，玛德到了，他冲进屋一眼看见地上的幂幂，又看见门口正要上车的两个人。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g079.wav",
+      "start": 376.4803,
+      "duration": 6.1705
+    },
+    {
+      "index": 80,
+      "text": "他拔出一把短剑横在胸前，剑柄上镶着十字架，直直逼向侯丽。",
+      "spoken": "他拔出一把短剑横在胸前，剑柄上镶着十字架，直直逼向侯丽。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g080.wav",
+      "start": 382.7507,
+      "duration": 4.4836
+    },
+    {
+      "index": 81,
+      "text": "侯丽看见那东西像被烫了一样尖叫着后退，化作一团雾气卷过屋顶，往卡恩斯坦古堡的方向逃了。",
+      "spoken": "侯丽看见那东西像被烫了一样尖叫着后退，化作一团雾气卷过屋顶，往卡恩斯坦古堡的方向逃了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g081.wav",
+      "start": 387.3344,
+      "duration": 6.4362
+    },
+    {
+      "index": 82,
+      "text": "玛德顾不得追，一把抱起小艾玛，发现她还有一口气，赶紧让下人抬回屋。",
+      "spoken": "玛德顾不得追，一把抱起小艾玛，发现她还有一口气，赶紧让下人抬回屋。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g082.wav",
+      "start": 393.8706,
+      "duration": 4.6376
+    },
+    {
+      "index": 83,
+      "text": "卡恩斯坦古堡的小教堂里，老将军、老男爵、莫老爷早堵在那儿了。",
+      "spoken": "卡恩斯坦古堡的小教堂里，老将军、老男爵、莫老爷早堵在那儿了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g083.wav",
+      "start": 398.6083,
+      "duration": 4.6665
+    },
+    {
+      "index": 84,
+      "text": "果然，没过多久，一道雾气钻进教堂，侯丽现了身，看见满屋子的人想逃却已经晚了。",
+      "spoken": "果然，没过多久，一道雾气钻进教堂，侯丽现了身，看见满屋子的人想逃却已经晚了。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g084.wav",
+      "start": 403.3747,
+      "duration": 6.196
+    },
+    {
+      "index": 85,
+      "text": "老男爵和莫老爷一左一右按住棺材，侯丽被逼到墙角无路可退，只能恨恨地盯着他们。",
+      "spoken": "老男爵和莫老爷一左一右按住棺材，侯丽被逼到墙角无路可退，只能恨恨地盯着他们。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g085.wav",
+      "start": 409.6707,
+      "duration": 5.4109
+    },
+    {
+      "index": 86,
+      "text": "老将军走到她面前，说直到今天他才看清，这双眼睛里的邪气。",
+      "spoken": "老将军走到她面前，说直到今天他才看清，这双眼睛里的邪气。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g086.wav",
+      "start": 415.1816,
+      "duration": 4.6201
+    },
+    {
+      "index": 87,
+      "text": "他举起木桩，噗呲一声钉进她的心口，侯丽惨叫一声，番茄汁顺着棺材缝汩汩往外淌。",
+      "spoken": "他举起木桩，噗呲一声钉进她的心口，侯丽惨叫一声，番茄汁顺着棺材缝汩汩往外淌。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g087.wav",
+      "start": 419.9017,
+      "duration": 5.9979
+    },
+    {
+      "index": 88,
+      "text": "老男爵上前补了一剑，那脑袋当场搬家，两百年的账，一笔勾销。",
+      "spoken": "老男爵上前补了一剑，那脑袋当场搬家，两百年的账，一笔勾销。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g088.wav",
+      "start": 425.9996,
+      "duration": 4.4731
+    },
+    {
+      "index": 89,
+      "text": "天亮以后，小艾玛醒了，气色一天比一天好，脸上又有了血色。",
+      "spoken": "天亮以后，小艾玛醒了，气色一天比一天好，脸上又有了血色。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g089.wav",
+      "start": 430.5726,
+      "duration": 4.183
+    },
+    {
+      "index": 90,
+      "text": "那幅米卡拉的画像还挂在古堡大厅的墙上，可不知什么时候，画里的人变成了一具枯骨，",
+      "spoken": "那幅米卡拉的画像还挂在古堡大厅的墙上，可不知什么时候，画里的人变成了一具枯骨，",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g090.wav",
+      "start": 434.8556,
+      "duration": 5.9502
+    },
+    {
+      "index": 91,
+      "text": "龇着一口獠牙。",
+      "spoken": "龇着一口獠牙。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g091.wav",
+      "start": 440.9059,
+      "duration": 1.1287
+    },
+    {
+      "index": 92,
+      "text": "远远的山坡上，一个穿黑衣服的男人把这一切都看在眼里，嘴角一勾，像看了一出好戏。",
+      "spoken": "远远的山坡上，一个穿黑衣服的男人把这一切都看在眼里，嘴角一勾，像看了一出好戏。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g092.wav",
+      "start": 442.1346,
+      "duration": 6.1522
+    },
+    {
+      "index": 93,
+      "text": "也许，卡恩斯坦家的故事还没完。",
+      "spoken": "也许，卡恩斯坦家的故事还没完。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g093.wav",
+      "start": 448.3868,
+      "duration": 2.296
+    },
+    {
+      "index": 94,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g094.wav",
+      "start": 450.7828,
+      "duration": 0.7936
+    },
+    {
+      "index": 95,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g095.wav",
+      "start": 451.6763,
+      "duration": 1.6528
+    },
+    {
+      "index": 96,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\03-吸血鬼恋人\\build\\voice_groups\\trim\\g096.wav",
+      "start": 453.4292,
+      "duration": 0.05
+    }
+  ]
+}

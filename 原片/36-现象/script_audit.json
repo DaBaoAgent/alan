@@ -1,0 +1,75 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\36-现象\\36-现象解说稿.txt",
+  "checked_at": "2026-12-01 10:19:55",
+  "chars": 2762,
+  "sentences": 113,
+  "status": "PASS",
+  "blocking": [],
+  "changes": [],
+  "hints": [
+    {
+      "kind": "高频词组",
+      "phrase": "里只有一",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "布太太的",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "这话的时",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "话的时候",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的时",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "这话的时候",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的时候",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "来的时候",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "那天夜里",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "两个人在",
+      "count": 3
+    },
+    {
+      "kind": "相邻句共用",
+      "phrase": "说她身上",
+      "length": 4,
+      "line": 56,
+      "a": "学校里的人开始拿她当怪物，说她身上招虫子，晚上还会站着走路。",
+      "b": "她们说她身上有股味道，说她夜里站着走路像个死人。"
+    }
+  ]
+}

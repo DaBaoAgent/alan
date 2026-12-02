@@ -1,0 +1,1008 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:124",
+  "duration": 560.366,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 124,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "情人节的地下舞会散了场，一对小情人摸黑钻进旧机房，酒劲上头，女孩把裙子撩到腰上，",
+      "spoken": "情人节的地下舞会散了场，一对小情人摸黑钻进旧机房，酒劲上头，女孩把裙子撩到腰上，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.2122
+    },
+    {
+      "index": 2,
+      "text": "人跨坐在男孩腿上，两个人笑得上气不接下气。",
+      "spoken": "人跨坐在男孩腿上，两个人笑得上气不接下气。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.3122,
+      "duration": 3.1853
+    },
+    {
+      "index": 3,
+      "text": "谁也没听见背后那台二十年没转过一次的老钻机，自己转了起来。",
+      "spoken": "谁也没听见背后那台二十年没转过一次的老钻机，自己转了起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g003.wav",
+      "start": 9.5975,
+      "duration": 4.223
+    },
+    {
+      "index": 4,
+      "text": "等同伴举着矿灯找过来，一根粗钻杆已经把俩人穿成了一串糖葫芦，衣裳半褪，人早凉透了。",
+      "spoken": "等同伴举着矿灯找过来，一根粗钻杆已经把俩人穿成了一串糖葫芦，衣裳半褪，人早凉透了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g004.wav",
+      "start": 13.9205,
+      "duration": 6.3531
+    },
+    {
+      "index": 5,
+      "text": "这是《血腥情人节》，一九八一年的加拿大片子，在这座矿底下，亲热比下井还要命。",
+      "spoken": "这是《血腥情人节》，一九八一年的加拿大片子，在这座矿底下，亲热比下井还要命。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g005.wav",
+      "start": 20.3736,
+      "duration": 5.4893
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g006.wav",
+      "start": 25.9629,
+      "duration": 2.8474
+    },
+    {
+      "index": 7,
+      "text": "带来一九八一年上映的加拿大恐怖片《血腥情人节》。",
+      "spoken": "带来一九八一年上映的加拿大恐怖片《血腥情人节》。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g007.wav",
+      "start": 28.9103,
+      "duration": 3.556
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g008.wav",
+      "start": 32.5663,
+      "duration": 1.176
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，金发美人往矿灯下一站，全镇小伙子心跳漏一拍；男的把工装一脱，",
+      "spoken": "卡司嘛，金发美人往矿灯下一站，全镇小伙子心跳漏一拍；男的把工装一脱，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g009.wav",
+      "start": 33.8423,
+      "duration": 5.3616
+    },
+    {
+      "index": 10,
+      "text": "肩背腰腿全是干活练出来的腱子肉。",
+      "spoken": "肩背腰腿全是干活练出来的腱子肉。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g010.wav",
+      "start": 39.3039,
+      "duration": 2.7076
+    },
+    {
+      "index": 11,
+      "text": "这镇子，荷尔蒙比煤尘还浓。",
+      "spoken": "这镇子，荷尔蒙比煤尘还浓。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g011.wav",
+      "start": 42.1115,
+      "duration": 2.39
+    },
+    {
+      "index": 12,
+      "text": "废话不多说，咱们下井，故事得从二十年前讲起。",
+      "spoken": "废话不多说，咱们下井，故事得从二十年前讲起。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g012.wav",
+      "start": 44.6015,
+      "duration": 3.2489
+    },
+    {
+      "index": 13,
+      "text": "这座镇子叫情人节断崖，全镇人靠一座汉尼格矿活着，每年情人节都要在工会大厅办一场舞会。",
+      "spoken": "这座镇子叫情人节断崖，全镇人靠一座汉尼格矿活着，每年情人节都要在工会大厅办一场舞会。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g013.wav",
+      "start": 47.9504,
+      "duration": 6.928
+    },
+    {
+      "index": 14,
+      "text": "全镇姑娘都把压箱底的裙子翻了出来，涂好口红，正要出门。",
+      "spoken": "全镇姑娘都把压箱底的裙子翻了出来，涂好口红，正要出门。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g014.wav",
+      "start": 54.9784,
+      "duration": 4.0351
+    },
+    {
+      "index": 15,
+      "text": "广播里忽然飘来一首歌，一把沙哑的矿工嗓子，不紧不慢地唱。",
+      "spoken": "广播里忽然飘来一首歌，一把沙哑的矿工嗓子，不紧不慢地唱。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g015.wav",
+      "start": 59.1135,
+      "duration": 3.9002
+    },
+    {
+      "index": 16,
+      "text": "唱的是，当心二月十四，血色就要来了，想活着，就别去那场舞会。",
+      "spoken": "唱的是，当心二月十四，血色就要来了，想活着，就别去那场舞会。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g016.wav",
+      "start": 63.1138,
+      "duration": 4.8586
+    },
+    {
+      "index": 17,
+      "text": "歌是谁点的没人知道，镇上的人只当是电台主播的恶趣味，可广播里那位说的每个字，都是真的。",
+      "spoken": "歌是谁点的没人知道，镇上的人只当是电台主播的恶趣味，可广播里那位说的每个字，都是真的。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g017.wav",
+      "start": 68.0724,
+      "duration": 6.0701
+    },
+    {
+      "index": 18,
+      "text": "二十年前那场舞会，出大事了。",
+      "spoken": "二十年前那场舞会，出大事了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g018.wav",
+      "start": 74.2425,
+      "duration": 2.023
+    },
+    {
+      "index": 19,
+      "text": "那晚全矿的人都去跳舞了，只有七个矿工还在井下加班。",
+      "spoken": "那晚全矿的人都去跳舞了，只有七个矿工还在井下加班。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g019.wav",
+      "start": 76.3655,
+      "duration": 3.8027
+    },
+    {
+      "index": 20,
+      "text": "两个工头急着赶舞会，没等手下上井，瓦斯也没查，就提前溜了。",
+      "spoken": "两个工头急着赶舞会，没等手下上井，瓦斯也没查，就提前溜了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g020.wav",
+      "start": 80.2682,
+      "duration": 4.6031
+    },
+    {
+      "index": 21,
+      "text": "轰隆一声，瓦斯炸了，井道塌了，五个人被活活埋在八百米地下。",
+      "spoken": "轰隆一声，瓦斯炸了，井道塌了，五个人被活活埋在八百米地下。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g021.wav",
+      "start": 84.9713,
+      "duration": 4.1831
+    },
+    {
+      "index": 22,
+      "text": "镇上的人一边跳舞，一边挖人，整整挖了六个星期，最后只刨出来一个活口。",
+      "spoken": "镇上的人一边跳舞，一边挖人，整整挖了六个星期，最后只刨出来一个活口。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g022.wav",
+      "start": 89.2544,
+      "duration": 4.8917
+    },
+    {
+      "index": 23,
+      "text": "那个人在地下靠什么撑过来的，镇上没人敢细想。",
+      "spoken": "那个人在地下靠什么撑过来的，镇上没人敢细想。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g023.wav",
+      "start": 94.2461,
+      "duration": 3.3
+    },
+    {
+      "index": 24,
+      "text": "他叫哈利·瓦登，在疯人院里关了一年，第二年情人节，他回来了。",
+      "spoken": "他叫哈利瓦登，在疯人院里关了一年，第二年情人节，他回来了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g024.wav",
+      "start": 97.6461,
+      "duration": 4.1617
+    },
+    {
+      "index": 25,
+      "text": "他找到当年那两个丢下兄弟去跳舞的工头，把人送走，取走他们的心，塞进心形糖果盒，摆回舞会。",
+      "spoken": "他找到当年那两个丢下兄弟去跳舞的工头，把人送走，取走他们的心，塞进心形糖果盒，摆回舞会。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g025.wav",
+      "start": 101.9078,
+      "duration": 6.5626
+    },
+    {
+      "index": 26,
+      "text": "盒子上压着字条，写着谁再办情人节舞会，他就回来，一个一个送。",
+      "spoken": "盒子上压着字条，写着谁再办情人节舞会，他就回来，一个一个送。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g026.wav",
+      "start": 108.5704,
+      "duration": 4.2601
+    },
+    {
+      "index": 27,
+      "text": "从那以后，哈利·瓦登成了这座镇子的诅咒，二十年没人敢碰情人节舞会。",
+      "spoken": "从那以后，哈利瓦登成了这座镇子的诅咒，二十年没人敢碰情人节舞会。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g027.wav",
+      "start": 112.9305,
+      "duration": 4.9023
+    },
+    {
+      "index": 28,
+      "text": "今年，玛德他爹，也就是汉尼格市长，也是这座矿的主人，拍板了，二十年了，该翻篇了，",
+      "spoken": "今年，玛德他爹，也就是汉尼格市长，也是这座矿的主人，拍板了，二十年了，该翻篇了，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g028.wav",
+      "start": 117.9328,
+      "duration": 6.1811
+    },
+    {
+      "index": 29,
+      "text": "舞会重新办。",
+      "spoken": "舞会重新办。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g029.wav",
+      "start": 124.2139,
+      "duration": 0.943
+    },
+    {
+      "index": 30,
+      "text": "消息一出全镇都炸了锅，马姐带着姑娘把工会大厅布置得张灯结彩，满墙心形装饰，红得晃眼。",
+      "spoken": "消息一出全镇都炸了锅，马姐带着姑娘把工会大厅布置得张灯结彩，满墙心形装饰，红得晃眼。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g030.wav",
+      "start": 125.2569,
+      "duration": 7.0256
+    },
+    {
+      "index": 31,
+      "text": "市长嘴上说翻篇，心里直打鼓，私底下叮嘱别提二十年来头一回这茬，越低调越好。",
+      "spoken": "市长嘴上说翻篇，心里直打鼓，私底下叮嘱别提二十年来头一回这茬，越低调越好。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g031.wav",
+      "start": 132.3824,
+      "duration": 5.9329
+    },
+    {
+      "index": 32,
+      "text": "年轻人哪管这些，早就乐疯了，试裙子的场面最热闹。",
+      "spoken": "年轻人哪管这些，早就乐疯了，试裙子的场面最热闹。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g032.wav",
+      "start": 138.4154,
+      "duration": 3.9326
+    },
+    {
+      "index": 33,
+      "text": "小帕那条新裙子，领口低到一弯腰就得用手按住，开衩高到大腿根，她对着镜子转了两圈，",
+      "spoken": "小帕那条新裙子，领口低到一弯腰就得用手按住，开衩高到大腿根，她对着镜子转了两圈，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g033.wav",
+      "start": 142.448,
+      "duration": 5.9461
+    },
+    {
+      "index": 34,
+      "text": "自己先笑场，说这条今晚穿上，怕是出不了门。",
+      "spoken": "自己先笑场，说这条今晚穿上，怕是出不了门。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g034.wav",
+      "start": 148.494,
+      "duration": 3.1801
+    },
+    {
+      "index": 35,
+      "text": "小格那条更狠，腰收得只剩一把，吸气才拉得上拉链。",
+      "spoken": "小格那条更狠，腰收得只剩一把，吸气才拉得上拉链。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g035.wav",
+      "start": 151.7742,
+      "duration": 3.48
+    },
+    {
+      "index": 36,
+      "text": "小戴蹲在她身后，两只手揪着裙腰往上提，一提一提，整个人几乎贴上去，一屋子姑娘笑得前仰后合。",
+      "spoken": "小戴蹲在她身后，两只手揪着裙腰往上提，一提一提，整个人几乎贴上去，一屋子姑娘笑得前仰后合。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g036.wav",
+      "start": 155.3542,
+      "duration": 7.631
+    },
+    {
+      "index": 37,
+      "text": "还有几个姑娘干脆只穿衬裙在屋里跑来跑去，窗帘也没拉，小戴举着熨斗追在后头喊，别烫着别烫着。",
+      "spoken": "还有几个姑娘干脆只穿衬裙在屋里跑来跑去，窗帘也没拉，小戴举着熨斗追在后头喊，别烫着别烫着。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g037.wav",
+      "start": 163.0851,
+      "duration": 7.056
+    },
+    {
+      "index": 38,
+      "text": "她们不知道，这可能是这辈子最后一次笑得这么没心没肺。",
+      "spoken": "她们不知道，这可能是这辈子最后一次笑得这么没心没肺。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g038.wav",
+      "start": 170.2411,
+      "duration": 3.638
+    },
+    {
+      "index": 39,
+      "text": "这边热闹，那边玛德却高兴不起来，他是矿主的儿子，前几年跑去西海岸闯荡，灰溜溜回了镇。",
+      "spoken": "这边热闹，那边玛德却高兴不起来，他是矿主的儿子，前几年跑去西海岸闯荡，灰溜溜回了镇。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g039.wav",
+      "start": 173.9791,
+      "duration": 6.4731
+    },
+    {
+      "index": 40,
+      "text": "他爹让他下井干活，他一回那矿洞就浑身不自在，总觉得哪里不对劲。",
+      "spoken": "他爹让他下井干活，他一回那矿洞就浑身不自在，总觉得哪里不对劲。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g040.wav",
+      "start": 180.5522,
+      "duration": 4.7737
+    },
+    {
+      "index": 41,
+      "text": "更别扭的是，他回来才发现，走后的第二年，心爱的姑娘侯丽就跟好兄弟法克好上了。",
+      "spoken": "更别扭的是，他回来才发现，走后的第二年，心爱的姑娘侯丽就跟好兄弟法克好上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g041.wav",
+      "start": 185.4259,
+      "duration": 5.7798
+    },
+    {
+      "index": 42,
+      "text": "玛德想挽回，侯丽心里有气，说他一走两年，信不写，电话不打。",
+      "spoken": "玛德想挽回，侯丽心里有气，说他一走两年，信不写，电话不打。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g042.wav",
+      "start": 191.3057,
+      "duration": 4.5431
+    },
+    {
+      "index": 43,
+      "text": "法克更是一肚子醋，话里话外全是刺，放话让玛德离侯丽远点。",
+      "spoken": "法克更是一肚子醋，话里话外全是刺，放话让玛德离侯丽远点。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g043.wav",
+      "start": 195.9487,
+      "duration": 3.9442
+    },
+    {
+      "index": 44,
+      "text": "两人在矿场上差点动手，侯丽气得扭头就走，说你们俩都是混蛋。",
+      "spoken": "两人在矿场上差点动手，侯丽气得扭头就走，说你们俩都是混蛋。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g044.wav",
+      "start": 199.993,
+      "duration": 4.236
+    },
+    {
+      "index": 45,
+      "text": "舞会的日子定了，怪事也来了，先是工会大厅门口，不知谁放了一盒心形巧克力。",
+      "spoken": "舞会的日子定了，怪事也来了，先是工会大厅门口，不知谁放了一盒心形巧克力。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g045.wav",
+      "start": 204.329,
+      "duration": 4.9893
+    },
+    {
+      "index": 46,
+      "text": "大伙儿只当是哪个追求者的浪漫，打开一看，盒子里躺着的是一颗人心。",
+      "spoken": "大伙儿只当是哪个追求者的浪漫，打开一看，盒子里躺着的是一颗人心。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g046.wav",
+      "start": 209.4183,
+      "duration": 4.386
+    },
+    {
+      "index": 47,
+      "text": "盒子底下压着张字条，上头是首打油诗，玫瑰是红的，紫罗兰是蓝的，有一个已经没了，",
+      "spoken": "盒子底下压着张字条，上头是首打油诗，玫瑰是红的，紫罗兰是蓝的，有一个已经没了，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g047.wav",
+      "start": 213.9043,
+      "duration": 6.2184
+    },
+    {
+      "index": 48,
+      "text": "下一个就是你。",
+      "spoken": "下一个就是你。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g048.wav",
+      "start": 220.2227,
+      "duration": 0.9854
+    },
+    {
+      "index": 49,
+      "text": "警长老纽连夜打电话去东州疯人院查哈利·瓦登，那边支支吾吾，说档案里查无此人。",
+      "spoken": "警长老纽连夜打电话去东州疯人院查哈利瓦登，那边支支吾吾，说档案里查无此人。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g049.wav",
+      "start": 221.3081,
+      "duration": 5.6479
+    },
+    {
+      "index": 50,
+      "text": "二十年了，转走的，放出去的，没了的，都有可能，老纽后脊梁发凉。",
+      "spoken": "二十年了，转走的，放出去的，没了的，都有可能，老纽后脊梁发凉。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g050.wav",
+      "start": 227.056,
+      "duration": 4.73
+    },
+    {
+      "index": 51,
+      "text": "那这盒人心，是谁送来的。",
+      "spoken": "那这盒人心，是谁送来的。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g051.wav",
+      "start": 231.886,
+      "duration": 2.0725
+    },
+    {
+      "index": 52,
+      "text": "当晚，马姐一个人留在大厅地下室，收拾第二天要用的装饰。",
+      "spoken": "当晚，马姐一个人留在大厅地下室，收拾第二天要用的装饰。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g052.wav",
+      "start": 234.0585,
+      "duration": 3.84
+    },
+    {
+      "index": 53,
+      "text": "第二天清早，工人在锅炉房边找到了她，人已经凉透，心被人取走了。",
+      "spoken": "第二天清早，工人在锅炉房边找到了她，人已经凉透，心被人取走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g053.wav",
+      "start": 237.9985,
+      "duration": 4.6472
+    },
+    {
+      "index": 54,
+      "text": "她身边搁着一只新的糖果盒，缝隙里还在往外渗番茄酱，一滴一滴落在地板上。",
+      "spoken": "她身边搁着一只新的糖果盒，缝隙里还在往外渗番茄酱，一滴一滴落在地板上。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g054.wav",
+      "start": 242.7457,
+      "duration": 5.6531
+    },
+    {
+      "index": 55,
+      "text": "盒子里是张字条，上头写着，已经送走一个，再送走一个，不取消舞会，还有第三个。",
+      "spoken": "盒子里是张字条，上头写着，已经送走一个，再送走一个，不取消舞会，还有第三个。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g055.wav",
+      "start": 248.4987,
+      "duration": 5.5211
+    },
+    {
+      "index": 56,
+      "text": "市长吓得连夜撕海报、封大厅，广播里一遍一遍通知，舞会取消。",
+      "spoken": "市长吓得连夜撕海报、封大厅，广播里一遍一遍通知，舞会取消。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g056.wav",
+      "start": 254.1199,
+      "duration": 4.5325
+    },
+    {
+      "index": 57,
+      "text": "年轻人不干了，好不容易盼来的情人节说不办就不办，谢特第一个跳出来说怕啥。",
+      "spoken": "年轻人不干了，好不容易盼来的情人节说不办就不办，谢特第一个跳出来说怕啥。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g057.wav",
+      "start": 258.7524,
+      "duration": 5.176
+    },
+    {
+      "index": 58,
+      "text": "哈利·瓦登不过是二十年前的鬼故事，坟头草都长老高了。",
+      "spoken": "哈利瓦登不过是二十年前的鬼故事，坟头草都长老高了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g058.wav",
+      "start": 264.0284,
+      "duration": 3.4935
+    },
+    {
+      "index": 59,
+      "text": "有人把主意打到玛德家的矿上，底下有娱乐室，有台球桌，啤酒管够。",
+      "spoken": "有人把主意打到玛德家的矿上，底下有娱乐室，有台球桌，啤酒管够。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g059.wav",
+      "start": 267.6219,
+      "duration": 4.658
+    },
+    {
+      "index": 60,
+      "text": "矿车跟过山车似的，两千英尺深，谁也管不着，一帮天不怕地不怕的年轻人说干就干，",
+      "spoken": "矿车跟过山车似的，两千英尺深，谁也管不着，一帮天不怕地不怕的年轻人说干就干，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g060.wav",
+      "start": 272.3799,
+      "duration": 5.6219
+    },
+    {
+      "index": 61,
+      "text": "把舞会搬进了矿井。",
+      "spoken": "把舞会搬进了矿井。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g061.wav",
+      "start": 278.1018,
+      "duration": 1.35
+    },
+    {
+      "index": 62,
+      "text": "酒馆里那个整天讲哈利传说的老矿工，气得直拍桌子，说你们就作吧。",
+      "spoken": "酒馆里那个整天讲哈利传说的老矿工，气得直拍桌子，说你们就作吧。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g062.wav",
+      "start": 279.5518,
+      "duration": 4.2442
+    },
+    {
+      "index": 63,
+      "text": "没人听他的，老矿工拎着个假人模型，趁夜色下井，想扮一回哈利·瓦登吓唬那帮崽子。",
+      "spoken": "没人听他的，老矿工拎着个假人模型，趁夜色下井，想扮一回哈利瓦登吓唬那帮崽子。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g063.wav",
+      "start": 283.896,
+      "duration": 5.5672
+    },
+    {
+      "index": 64,
+      "text": "可这套把戏没吓着孩子，倒把真凶招来了，矿道里传出半声闷响，再没人见过老矿工。",
+      "spoken": "可这套把戏没吓着孩子，倒把真凶招来了，矿道里传出半声闷响，再没人见过老矿工。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g064.wav",
+      "start": 289.5632,
+      "duration": 5.39
+    },
+    {
+      "index": 65,
+      "text": "矿洞深处，情人节的地下舞会正式开场，啤酒箱子摞成台子，音乐开到最大，矿灯挂在梁上当彩灯，",
+      "spoken": "矿洞深处，情人节的地下舞会正式开场，啤酒箱子摞成台子，音乐开到最大，矿灯挂在梁上当彩灯，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g065.wav",
+      "start": 295.0532,
+      "duration": 6.9032
+    },
+    {
+      "index": 66,
+      "text": "满洞都是荷尔蒙。",
+      "spoken": "满洞都是荷尔蒙。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g066.wav",
+      "start": 302.0564,
+      "duration": 1.147
+    },
+    {
+      "index": 67,
+      "text": "几对男女在暗处贴着跳，裙子蹭着工装裤，谁也不管旁边有没有人。",
+      "spoken": "几对男女在暗处贴着跳，裙子蹭着工装裤，谁也不管旁边有没有人。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g067.wav",
+      "start": 303.3034,
+      "duration": 4.375
+    },
+    {
+      "index": 68,
+      "text": "还有人把外套垫进矿车斗里，两个人滚进去，矿车一晃，笑成一团。",
+      "spoken": "还有人把外套垫进矿车斗里，两个人滚进去，矿车一晃，笑成一团。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g068.wav",
+      "start": 307.7784,
+      "duration": 4.64
+    },
+    {
+      "index": 69,
+      "text": "侯丽被玛德和法克夹在中间，两头受气。",
+      "spoken": "侯丽被玛德和法克夹在中间，两头受气。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g069.wav",
+      "start": 312.5184,
+      "duration": 2.9725
+    },
+    {
+      "index": 70,
+      "text": "法克搂着她钻进一条偏巷，把人抵在岩壁上亲，手顺着裙侧往上，侯丽推了两下没推开。",
+      "spoken": "法克搂着她钻进一条偏巷，把人抵在岩壁上亲，手顺着裙侧往上，侯丽推了两下没推开。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g070.wav",
+      "start": 315.591,
+      "duration": 6.21
+    },
+    {
+      "index": 71,
+      "text": "玛德举着灯找过来，光柱正好照在两个人脸上，三个人谁都没说话。",
+      "spoken": "玛德举着灯找过来，光柱正好照在两个人脸上，三个人谁都没说话。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g071.wav",
+      "start": 321.901,
+      "duration": 4.6318
+    },
+    {
+      "index": 72,
+      "text": "侯丽把法克的手拨开，红着眼丢下一句，你们俩都是混蛋，",
+      "spoken": "侯丽把法克的手拨开，红着眼丢下一句，你们俩都是混蛋，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g072.wav",
+      "start": 326.6327,
+      "duration": 3.8012
+    },
+    {
+      "index": 73,
+      "text": "扭头就跟着霍哥一帮人坐矿车下井探险去了。",
+      "spoken": "扭头就跟着霍哥一帮人坐矿车下井探险去了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g073.wav",
+      "start": 330.5339,
+      "duration": 3.1255
+    },
+    {
+      "index": 74,
+      "text": "霍哥举着矿灯一路当导游，说这些巷道十九世纪初就挖好了，哈利·瓦登出事之后没人再来过。",
+      "spoken": "霍哥举着矿灯一路当导游，说这些巷道十九世纪初就挖好了，哈利瓦登出事之后没人再来过。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g074.wav",
+      "start": 333.7595,
+      "duration": 6.0826
+    },
+    {
+      "index": 75,
+      "text": "他哪知道，这句话，一语成谶。",
+      "spoken": "他哪知道，这句话，一语成谶。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g075.wav",
+      "start": 339.942,
+      "duration": 2.3812
+    },
+    {
+      "index": 76,
+      "text": "地面上，娱乐室隔壁的小厨房，小戴正给对象小格煮一锅热狗当宵夜，锅里的水滚得正欢。",
+      "spoken": "地面上，娱乐室隔壁的小厨房，小戴正给对象小格煮一锅热狗当宵夜，锅里的水滚得正欢。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g076.wav",
+      "start": 342.4233,
+      "duration": 6.2916
+    },
+    {
+      "index": 77,
+      "text": "黑暗里，一只戴着手套的手从背后按住他的后脑勺，噗通一声，小戴的脸被按进滚烫的锅里。",
+      "spoken": "黑暗里，一只戴着手套的手从背后按住他的后脑勺，噗通一声，小戴的脸被按进滚烫的锅里。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g077.wav",
+      "start": 348.8148,
+      "duration": 6.2177
+    },
+    {
+      "index": 78,
+      "text": "他连叫都没叫出来就没了声息，等大家发现他时，热狗汤里还多捞出一颗心。",
+      "spoken": "他连叫都没叫出来就没了声息，等大家发现他时，热狗汤里还多捞出一颗心。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g078.wav",
+      "start": 355.1325,
+      "duration": 5.096
+    },
+    {
+      "index": 79,
+      "text": "那边淋浴间也出事了，矿上灰大，幂幂憋了一路，冲进去把工装一件件褪下来堆在铁架上，仰头冲水。",
+      "spoken": "那边淋浴间也出事了，矿上灰大，幂幂憋了一路，冲进去把工装一件件褪下来堆在铁架上，仰头冲水。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g079.wav",
+      "start": 360.3285,
+      "duration": 7.0657
+    },
+    {
+      "index": 80,
+      "text": "水汽腾腾，热水顺着脖颈往下淌，镜子糊成一片，她把头发里的煤渣搓开，刚松一口气。",
+      "spoken": "水汽腾腾，热水顺着脖颈往下淌，镜子糊成一片，她把头发里的煤渣搓开，刚松一口气。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g080.wav",
+      "start": 367.4943,
+      "duration": 5.98
+    },
+    {
+      "index": 81,
+      "text": "头顶那根淋浴杆忽然噗呲一声。",
+      "spoken": "头顶那根淋浴杆忽然噗呲一声。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g081.wav",
+      "start": 373.5743,
+      "duration": 2.238
+    },
+    {
+      "index": 82,
+      "text": "番茄酱混着热水淌了一地，顺着地漏打转，尖叫声刚起了个头就断了。",
+      "spoken": "番茄酱混着热水淌了一地，顺着地漏打转，尖叫声刚起了个头就断了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g082.wav",
+      "start": 375.9123,
+      "duration": 4.746
+    },
+    {
+      "index": 83,
+      "text": "第二天有人推门进去，帘子底下只露出一双光脚。",
+      "spoken": "第二天有人推门进去，帘子底下只露出一双光脚。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g083.wav",
+      "start": 380.7583,
+      "duration": 3.538
+    },
+    {
+      "index": 84,
+      "text": "有人扯着嗓子喊，说哈利·瓦登回来了，他就在这儿，大伙儿这才慌了神，求救的求救，乱窜的乱窜。",
+      "spoken": "有人扯着嗓子喊，说哈利瓦登回来了，他就在这儿，大伙儿这才慌了神，求救的求救，乱窜的乱窜。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g084.wav",
+      "start": 384.3963,
+      "duration": 6.23
+    },
+    {
+      "index": 85,
+      "text": "玛德和法克二话不说，拎着矿灯就往井下冲，侯丽他们还在下面。",
+      "spoken": "玛德和法克二话不说，拎着矿灯就往井下冲，侯丽他们还在下面。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g085.wav",
+      "start": 390.7263,
+      "duration": 4.3125
+    },
+    {
+      "index": 86,
+      "text": "两人商量好，玛德走废弃的老巷道，法克走上层，最后在罐笼口汇合。",
+      "spoken": "两人商量好，玛德走废弃的老巷道，法克走上层，最后在罐笼口汇合。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g086.wav",
+      "start": 395.1387,
+      "duration": 4.8725
+    },
+    {
+      "index": 87,
+      "text": "井下漆黑一片，只有两盏头灯，晃出一圈一圈的光。",
+      "spoken": "井下漆黑一片，只有两盏头灯，晃出一圈一圈的光。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g087.wav",
+      "start": 400.1112,
+      "duration": 3.6258
+    },
+    {
+      "index": 88,
+      "text": "玛德先摸进旧机房，门虚掩着，里头有动静。",
+      "spoken": "玛德先摸进旧机房，门虚掩着，里头有动静。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g088.wav",
+      "start": 403.8371,
+      "duration": 3.1722
+    },
+    {
+      "index": 89,
+      "text": "胖迈克把小哈抵在那台老钻机的机身上，裙摆撩到腰，两个人的喘息压着机器嗡嗡的余响。",
+      "spoken": "胖迈克把小哈抵在那台老钻机的机身上，裙摆撩到腰，两个人的喘息压着机器嗡嗡的余响。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g089.wav",
+      "start": 407.1093,
+      "duration": 6.0126
+    },
+    {
+      "index": 90,
+      "text": "玛德站在门口，进也不是退也不是，正想悄悄退出去，那台二十年没转过一次的老钻机，",
+      "spoken": "玛德站在门口，进也不是退也不是，正想悄悄退出去，那台二十年没转过一次的老钻机，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g090.wav",
+      "start": 413.2219,
+      "duration": 5.623
+    },
+    {
+      "index": 91,
+      "text": "忽然自己动了。",
+      "spoken": "忽然自己动了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g091.wav",
+      "start": 418.9449,
+      "duration": 0.8916
+    },
+    {
+      "index": 92,
+      "text": "等他举起灯照过去，两个人已经被一根粗钻杆一前一后串成了糖葫芦，裙子还挂在腰上，",
+      "spoken": "等他举起灯照过去，两个人已经被一根粗钻杆一前一后串成了糖葫芦，裙子还挂在腰上，",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g092.wav",
+      "start": 419.9365,
+      "duration": 5.8783
+    },
+    {
+      "index": 93,
+      "text": "人早没气多时。",
+      "spoken": "人早没气多时。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g093.wav",
+      "start": 425.9148,
+      "duration": 1.038
+    },
+    {
+      "index": 94,
+      "text": "就是片头那一对。",
+      "spoken": "就是片头那一对。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g094.wav",
+      "start": 427.0528,
+      "duration": 1.088
+    },
+    {
+      "index": 95,
+      "text": "霍哥举灯来找他们，刚喊两声，黑暗里几声闷响，钢钉钉进了他的脑门，他仰面栽倒。",
+      "spoken": "霍哥举灯来找他们，刚喊两声，黑暗里几声闷响，钢钉钉进了他的脑门，他仰面栽倒。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g095.wav",
+      "start": 428.2408,
+      "duration": 5.6826
+    },
+    {
+      "index": 96,
+      "text": "侯丽和小帕往罐笼跑，可电控箱早被人砸烂，只能爬井筒，一行人沿着锈铁梯往上挪。",
+      "spoken": "侯丽和小帕往罐笼跑，可电控箱早被人砸烂，只能爬井筒，一行人沿着锈铁梯往上挪。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g096.wav",
+      "start": 434.0234,
+      "duration": 5.826
+    },
+    {
+      "index": 97,
+      "text": "头顶忽然传来绳子断裂的声音，一个黑影直直砸下来，砸在她们脚边，是谢特。",
+      "spoken": "头顶忽然传来绳子断裂的声音，一个黑影直直砸下来，砸在她们脚边，是谢特。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g097.wav",
+      "start": 439.9494,
+      "duration": 5.3002
+    },
+    {
+      "index": 98,
+      "text": "刚才第一个跑掉的谢特，人已经凉透，有人把他吊在井筒上方，专等他们爬到一半才松绳。",
+      "spoken": "刚才第一个跑掉的谢特，人已经凉透，有人把他吊在井筒上方，专等他们爬到一半才松绳。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g098.wav",
+      "start": 445.3495,
+      "duration": 6.0728
+    },
+    {
+      "index": 99,
+      "text": "谢特的惨样把侯丽吓得不轻，可她更揪心的，是玛德和法克。",
+      "spoken": "谢特的惨样把侯丽吓得不轻，可她更揪心的，是玛德和法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g099.wav",
+      "start": 451.5224,
+      "duration": 4.4676
+    },
+    {
+      "index": 100,
+      "text": "他们撤到一条横跨水坑的窄道上，法克殿后让姑娘们先过，踩着湿滑的木梁挪到中间。",
+      "spoken": "他们撤到一条横跨水坑的窄道上，法克殿后让姑娘们先过，踩着湿滑的木梁挪到中间。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g100.wav",
+      "start": 456.0899,
+      "duration": 5.8436
+    },
+    {
+      "index": 101,
+      "text": "咔嚓，木梁断了，六十英尺深的水坑，扑通一声，法克沉了下去，再没冒头。",
+      "spoken": "咔嚓，木梁断了，六十英尺深的水坑，扑通一声，法克沉了下去，再没冒头。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g101.wav",
+      "start": 462.0335,
+      "duration": 5.1056
+    },
+    {
+      "index": 102,
+      "text": "玛德扒在边上直勾勾盯着水面，水面上只剩一圈一圈荡开的波纹。",
+      "spoken": "玛德扒在边上直勾勾盯着水面，水面上只剩一圈一圈荡开的波纹。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g102.wav",
+      "start": 467.2392,
+      "duration": 4.3995
+    },
+    {
+      "index": 103,
+      "text": "有人拉住他，说太晚了，法克没了。",
+      "spoken": "有人拉住他，说太晚了，法克没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g103.wav",
+      "start": 471.7387,
+      "duration": 2.4034
+    },
+    {
+      "index": 104,
+      "text": "侯丽整个人都软了，玛德红着眼把她拽起来，说走，必须活着出去。",
+      "spoken": "侯丽整个人都软了，玛德红着眼把她拽起来，说走，必须活着出去。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g104.wav",
+      "start": 474.242,
+      "duration": 4.246
+    },
+    {
+      "index": 105,
+      "text": "黑暗中，那盏头灯又亮了，提镐的杀手追来了。",
+      "spoken": "黑暗中，那盏头灯又亮了，提镐的杀手追来了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g105.wav",
+      "start": 478.588,
+      "duration": 2.978
+    },
+    {
+      "index": 106,
+      "text": "最后的巷道里，光柱扫过一张张惊惶的脸，玛德护着侯丽一路狂奔。",
+      "spoken": "最后的巷道里，光柱扫过一张张惊惶的脸，玛德护着侯丽一路狂奔。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g106.wav",
+      "start": 481.666,
+      "duration": 4.2594
+    },
+    {
+      "index": 107,
+      "text": "镐子砸在岩壁上的闷响，从头顶，从身后，一阵一阵追着他们。",
+      "spoken": "镐子砸在岩壁上的闷响，从头顶，从身后，一阵一阵追着他们。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g107.wav",
+      "start": 486.0254,
+      "duration": 4.63
+    },
+    {
+      "index": 108,
+      "text": "火星子一串一串往下掉，烟尘呛得人睁不开眼。",
+      "spoken": "火星子一串一串往下掉，烟尘呛得人睁不开眼。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g108.wav",
+      "start": 490.7554,
+      "duration": 3.3618
+    },
+    {
+      "index": 109,
+      "text": "小帕落在最后，扶住铁栏杆喘气，黑暗里，镐子抡了过来。",
+      "spoken": "小帕落在最后，扶住铁栏杆喘气，黑暗里，镐子抡了过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g109.wav",
+      "start": 494.2172,
+      "duration": 4.104
+    },
+    {
+      "index": 110,
+      "text": "侯丽眼睁睁看着闺蜜倒下去，哭喊着要往回冲，玛德一把将她箍住，任她哭喊就是不松手。",
+      "spoken": "侯丽眼睁睁看着闺蜜倒下去，哭喊着要往回冲，玛德一把将她箍住，任她哭喊就是不松手。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g110.wav",
+      "start": 498.4212,
+      "duration": 6.018
+    },
+    {
+      "index": 111,
+      "text": "玛德心里渐渐发毛，杀手追他们的路线永远比他俩快一步，好像早就知道这条巷道通向哪里。",
+      "spoken": "玛德心里渐渐发毛，杀手追他们的路线永远比他俩快一步，好像早就知道这条巷道通向哪里。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g111.wav",
+      "start": 504.5392,
+      "duration": 5.8073
+    },
+    {
+      "index": 112,
+      "text": "他哪知道，追着他们不放的根本不是二十年前的鬼，而是一个比鬼更懂这座矿的人。",
+      "spoken": "他哪知道，追着他们不放的根本不是二十年前的鬼，而是一个比鬼更懂这座矿的人。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g112.wav",
+      "start": 510.4465,
+      "duration": 4.9715
+    },
+    {
+      "index": 113,
+      "text": "终于，一截断头路挡住了去路，身后，那盏头灯一步一步逼近，杀手举起了镐。",
+      "spoken": "终于，一截断头路挡住了去路，身后，那盏头灯一步一步逼近，杀手举起了镐。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g113.wav",
+      "start": 515.518,
+      "duration": 5.5494
+    },
+    {
+      "index": 114,
+      "text": "玛德弯腰抄起一块石头，用尽全身力气抡出去，哐当一声，头灯碎了，光柱灭了。",
+      "spoken": "玛德弯腰抄起一块石头，用尽全身力气抡出去，哐当一声，头灯碎了，光柱灭了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g114.wav",
+      "start": 521.1674,
+      "duration": 5.436
+    },
+    {
+      "index": 115,
+      "text": "紧接着轰隆一声，头顶的岩层整个塌了下来，杀手被埋在乱石下面，烟尘滚滚，一片漆黑。",
+      "spoken": "紧接着轰隆一声，头顶的岩层整个塌了下来，杀手被埋在乱石下面，烟尘滚滚，一片漆黑。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g115.wav",
+      "start": 526.7034,
+      "duration": 6.4316
+    },
+    {
+      "index": 116,
+      "text": "天蒙蒙亮了，警长老纽带着人把玛德和侯丽从塌方边上刨了出来。",
+      "spoken": "天蒙蒙亮了，警长老纽带着人把玛德和侯丽从塌方边上刨了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g116.wav",
+      "start": 533.235,
+      "duration": 4.816
+    },
+    {
+      "index": 117,
+      "text": "两人浑身是伤，嘴唇发白，一句话都说不出来。",
+      "spoken": "两人浑身是伤，嘴唇发白，一句话都说不出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g117.wav",
+      "start": 538.151,
+      "duration": 3.2839
+    },
+    {
+      "index": 118,
+      "text": "老纽蹲在他们面前，沉默很久才开口，说东州那边回电了。",
+      "spoken": "老纽蹲在他们面前，沉默很久才开口，说东州那边回电了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g118.wav",
+      "start": 541.5349,
+      "duration": 4.358
+    },
+    {
+      "index": 119,
+      "text": "哈利·瓦登，五年前就已经没了，白纸黑字，错不了。",
+      "spoken": "哈利瓦登，五年前就已经没了，白纸黑字，错不了。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g119.wav",
+      "start": 545.9929,
+      "duration": 3.2331
+    },
+    {
+      "index": 120,
+      "text": "玛德和侯丽愣住了，那这两天提着镐子在矿道里送走一条条人命的，究竟是谁。",
+      "spoken": "玛德和侯丽愣住了，那这两天提着镐子在矿道里送走一条条人命的，究竟是谁。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g120.wav",
+      "start": 549.326,
+      "duration": 5.0842
+    },
+    {
+      "index": 121,
+      "text": "晨雾里，矿井深处，仿佛还有一盏头灯亮着。",
+      "spoken": "晨雾里，矿井深处，仿佛还有一盏头灯亮着。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g121.wav",
+      "start": 554.5102,
+      "duration": 3.123
+    },
+    {
+      "index": 122,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g122.wav",
+      "start": 557.7332,
+      "duration": 0.69
+    },
+    {
+      "index": 123,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g123.wav",
+      "start": 558.5232,
+      "duration": 1.693
+    },
+    {
+      "index": 124,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\21-血腥情人节\\build\\voice_groups\\trim\\g124.wav",
+      "start": 560.3162,
+      "duration": 0.05
+    }
+  ]
+}

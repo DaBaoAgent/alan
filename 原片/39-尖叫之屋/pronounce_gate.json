@@ -1,0 +1,35 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\39-尖叫之屋\\39-尖叫之屋解说稿.txt",
+  "chars": 2650,
+  "checked_at": "2026-12-01 10:20:02",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "抠",
+        "read": "kōu",
+        "note": "抠开",
+        "lines": [
+          114
+        ],
+        "samples": [
+          "手抓着门框，指甲抠进木头里。"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

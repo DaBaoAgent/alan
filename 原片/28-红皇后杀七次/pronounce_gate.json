@@ -1,0 +1,97 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\28-红皇后杀七次\\28-红皇后杀七次解说稿.txt",
+  "chars": 2701,
+  "checked_at": "2026-12-01 10:20:01",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "咽气",
+        "read": "yàn qì",
+        "note": "咽 yàn（断气），不读 yān / yè",
+        "lines": [
+          37
+        ],
+        "samples": [
+          "老爷子一咽气，宅子里的人开始"
+        ],
+        "fix": null
+      },
+      {
+        "word": "闷响",
+        "read": "mèn xiǎng",
+        "note": "闷 mèn（低沉）",
+        "lines": [
+          94
+        ],
+        "samples": [
+          "浮起来，撞在墙上闷响，声音在狭小的空"
+        ],
+        "fix": null
+      },
+      {
+        "word": "伺候",
+        "read": "cì hou",
+        "note": "伺 cì（伺候），不读 sì",
+        "lines": [
+          74
+        ],
+        "samples": [
+          "她伺候老爷子十年，端屎"
+        ],
+        "fix": null
+      },
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          33
+        ],
+        "samples": [
+          "一天早上被人发现倒在书房里。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "窖",
+        "read": "jiào",
+        "note": "地窖/酒窖",
+        "lines": [
+          39,
+          64,
+          65,
+          66,
+          67,
+          69,
+          92,
+          93,
+          94,
+          97,
+          105,
+          113
+        ],
+        "samples": [
+          "西厢的厨娘，去地窖拿酒，第二天才被",
+          "气，把人拖到了地窖。",
+          "她把幂幂藏在酒窖的夹墙里，每天夜"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

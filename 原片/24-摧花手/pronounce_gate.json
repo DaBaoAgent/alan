@@ -1,0 +1,60 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\24-摧花手\\24-摧花手解说稿.txt",
+  "chars": 2728,
+  "checked_at": "2026-12-01 09:53:43",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "咯噔",
+        "read": "gē dēng",
+        "note": "咯 gē（拟声），不读 kǎ / luò",
+        "lines": [
+          80
+        ],
+        "samples": [
+          "玛德心里咯噔一下，那间画廊就"
+        ],
+        "fix": null
+      }
+    ],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "撂",
+        "read": "liào",
+        "note": "撂挑子",
+        "lines": [
+          28
+        ],
+        "samples": [
+          "老莫把话撂下，案子没结之前"
+        ],
+        "fix": null
+      },
+      {
+        "word": "瞟",
+        "read": "piǎo",
+        "note": "瞟着（斜眼看）",
+        "lines": [
+          97
+        ],
+        "samples": [
+          "眼睛一直往他身后瞟。"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

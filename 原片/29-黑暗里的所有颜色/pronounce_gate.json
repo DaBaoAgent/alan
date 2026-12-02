@@ -1,0 +1,37 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\29-黑暗里的所有颜色\\29-黑暗里的所有颜色解说稿.txt",
+  "chars": 2668,
+  "checked_at": "2026-12-01 10:20:01",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          57,
+          82
+        ],
+        "samples": [
+          "两条狼狗，她被扑倒在石阶上，胳膊上撕",
+          "克的胸口，人往后倒在一片枯叶上。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [],
+    "names": []
+  },
+  "fix_history": []
+}

@@ -1,0 +1,52 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\40-狂乱\\40-狂乱解说稿.txt",
+  "checked_at": "2026-12-01 10:19:55",
+  "chars": 2651,
+  "sentences": 105,
+  "status": "PASS",
+  "blocking": [],
+  "changes": [],
+  "hints": [
+    {
+      "kind": "高频词组",
+      "phrase": "话的时候",
+      "count": 5
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "这话的时",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的时",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "这话的时候",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "说这话的时候",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "站在门口",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "谢特站在",
+      "count": 3
+    }
+  ]
+}

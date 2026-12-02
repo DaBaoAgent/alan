@@ -1,0 +1,78 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\38-阴风阵阵\\38-阴风阵阵解说稿.txt",
+  "chars": 2740,
+  "checked_at": "2026-12-01 10:20:02",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [
+    {
+      "context": "起来，那女人叫海伦娜·马。 照片上那栋楼比",
+      "ok": true,
+      "spoken": "去点连读"
+    }
+  ],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "剖",
+        "read": "pōu",
+        "note": "剖 pōu（剖开），不读 pāo",
+        "lines": [
+          86
+        ],
+        "samples": [
+          "，图上是一栋楼的剖面，几个房间用红"
+        ],
+        "fix": null
+      },
+      {
+        "word": "扫帚",
+        "read": "sào zhou",
+        "note": "扫 sào（扫帚），不读 sǎo",
+        "lines": [
+          34
+        ],
+        "samples": [
+          "里有人在扫落叶，扫帚刮在石板上。"
+        ],
+        "fix": null
+      },
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          30
+        ],
+        "samples": [
+          "到第三圈，人直接倒在把杆上。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [
+      {
+        "word": "檐",
+        "read": "yán",
+        "note": "帽檐",
+        "lines": [
+          119
+        ],
+        "samples": [
+          "坐在最后一排，帽檐压得很低，看完第"
+        ],
+        "fix": null
+      }
+    ],
+    "names": []
+  },
+  "fix_history": []
+}

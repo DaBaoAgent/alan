@@ -1,0 +1,37 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\32-第五根绳\\32-第五根绳解说稿.txt",
+  "chars": 2693,
+  "checked_at": "2026-12-01 10:20:02",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          81,
+          101
+        ],
+        "samples": [
+          "心脏先撑不住，人倒在落叶上，手里还攥",
+          "割在她喉咙上，人倒在芦苇里。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [],
+    "names": []
+  },
+  "fix_history": []
+}

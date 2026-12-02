@@ -1,0 +1,47 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\33-血鸢尾案\\33-血鸢尾案解说稿.txt",
+  "chars": 2650,
+  "checked_at": "2026-12-01 10:20:02",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "暗处",
+        "read": "àn chù",
+        "note": "处 chù（地方），不读 chǔ",
+        "lines": [
+          97
+        ],
+        "samples": [
+          "玛德从暗处出来，说自己没杀"
+        ],
+        "fix": null
+      },
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          77
+        ],
+        "samples": [
+          "的袖子全染了，人倒在他脚边。"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [],
+    "names": []
+  },
+  "fix_history": []
+}

@@ -1,0 +1,832 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:102",
+  "duration": 480.97,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 102,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "那晚老宅楼上的房间里，女人把裙子从头上褪下来，趴在床上等男人替她抹油，",
+      "spoken": "那晚老宅楼上的房间里，女人把裙子从头上褪下来，趴在床上等男人替她抹油，",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 5.1716
+    },
+    {
+      "index": 2,
+      "text": "笑声一阵一阵往楼下飘。",
+      "spoken": "笑声一阵一阵往楼下飘。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g002.wav",
+      "start": 5.2716,
+      "duration": 1.7873
+    },
+    {
+      "index": 3,
+      "text": "弹钢琴的年轻人听见布料被撕开的声音，还当是他们在闹。",
+      "spoken": "弹钢琴的年轻人听见布料被撕开的声音，还当是他们在闹。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g003.wav",
+      "start": 7.1589,
+      "duration": 3.4957
+    },
+    {
+      "index": 4,
+      "text": "等他扶着墙摸上楼，屋里只剩一条扯破的丝袜，和空气里没散尽的香水味。",
+      "spoken": "等他扶着墙摸上楼，屋里只剩一条扯破的丝袜，和空气里没散尽的香水味。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g004.wav",
+      "start": 10.7546,
+      "duration": 4.8672
+    },
+    {
+      "index": 5,
+      "text": "那一面墙上溅的全是红的，女人连衣裳都没来得及穿回去，就这么嗝屁了。",
+      "spoken": "那一面墙上溅的全是红的，女人连衣裳都没来得及穿回去，就这么嗝屁了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g005.wav",
+      "start": 15.7218,
+      "duration": 4.7016
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g006.wav",
+      "start": 20.5234,
+      "duration": 2.8731
+    },
+    {
+      "index": 7,
+      "text": "带来一九七八年上映的意大利铅黄悬疑片《血影》。",
+      "spoken": "带来一九七八年上映的意大利铅黄悬疑片《血影》。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g007.wav",
+      "start": 23.4964,
+      "duration": 3.5146
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g008.wav",
+      "start": 27.111,
+      "duration": 1.5561
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，老教授配短发女记者，一岛的人都藏着事。",
+      "spoken": "卡司嘛，老教授配短发女记者，一岛的人都藏着事。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g009.wav",
+      "start": 28.7671,
+      "duration": 3.6579
+    },
+    {
+      "index": 10,
+      "text": "很多年前，野地边上，一个少女正低头赶路。",
+      "spoken": "很多年前，野地边上，一个少女正低头赶路。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g010.wav",
+      "start": 32.525,
+      "duration": 3.3345
+    },
+    {
+      "index": 11,
+      "text": "身后一双戴手套的黑手悄无声息地探了过来，少女连喊都没喊出口，脖子就被勒住。",
+      "spoken": "身后一双戴手套的黑手悄无声息地探了过来，少女连喊都没喊出口，脖子就被勒住。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g011.wav",
+      "start": 35.9595,
+      "duration": 5.1832
+    },
+    {
+      "index": 12,
+      "text": "少女摔在草丛里，手里攥着三张被撕下来的纸页，上面印着拉丁文的经文。",
+      "spoken": "少女摔在草丛里，手里攥着三张被撕下来的纸页，上面印着拉丁文的经文。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g012.wav",
+      "start": 41.2428,
+      "duration": 5.1692
+    },
+    {
+      "index": 13,
+      "text": "等有人发现她，凶手早没了影，这桩案子一悬就是十几年。",
+      "spoken": "等有人发现她，凶手早没了影，这桩案子一悬就是十几年。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g013.wav",
+      "start": 46.512,
+      "duration": 4.3814
+    },
+    {
+      "index": 14,
+      "text": "十几年后，镜头一转，威尼斯附近一座小岛。",
+      "spoken": "十几年后，镜头一转，威尼斯附近一座小岛。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g014.wav",
+      "start": 50.9934,
+      "duration": 3.1131
+    },
+    {
+      "index": 15,
+      "text": "大学教授玛德请了长假回岛上休养，他这些年头疼失眠神经衰弱，大夫劝他换个环境。",
+      "spoken": "大学教授玛德请了长假回岛上休养，他这些年头疼失眠神经衰弱，大夫劝他换个环境。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g015.wav",
+      "start": 54.2064,
+      "duration": 6.348
+    },
+    {
+      "index": 16,
+      "text": "码头边他碰上一位姑娘，笨手笨脚打翻红酒溅了自己一身。",
+      "spoken": "码头边他碰上一位姑娘，笨手笨脚打翻红酒溅了自己一身。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g016.wav",
+      "start": 60.6544,
+      "duration": 4.2135
+    },
+    {
+      "index": 17,
+      "text": "姑娘手忙脚乱地擦，说自己叫侯丽，做室内设计的，顺带也画画。",
+      "spoken": "姑娘手忙脚乱地擦，说自己叫侯丽，做室内设计的，顺带也画画。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g017.wav",
+      "start": 64.9679,
+      "duration": 4.6831
+    },
+    {
+      "index": 18,
+      "text": "一个住岛上，一个常来岛上，两人道别时约好改天岛上见。",
+      "spoken": "一个住岛上，一个常来岛上，两人道别时约好改天岛上见。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g018.wav",
+      "start": 69.751,
+      "duration": 4.1195
+    },
+    {
+      "index": 19,
+      "text": "镜头一转，岛上那家小饭馆，玛德的哥哥法克早备好一桌酒菜等着他。",
+      "spoken": "镜头一转，岛上那家小饭馆，玛德的哥哥法克早备好一桌酒菜等着他。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g019.wav",
+      "start": 73.9706,
+      "duration": 5.05
+    },
+    {
+      "index": 20,
+      "text": "法克是岛上的神父，教堂里的一把手，镇上谁家红白喜事都绕不开他。",
+      "spoken": "法克是岛上的神父，教堂里的一把手，镇上谁家红白喜事都绕不开他。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g020.wav",
+      "start": 79.1206,
+      "duration": 4.7021
+    },
+    {
+      "index": 21,
+      "text": "兄弟俩边吃边聊，法克一提起岛上这些人就直摇头叹气，说岛上住着四位大人物。",
+      "spoken": "兄弟俩边吃边聊，法克一提起岛上这些人就直摇头叹气，说岛上住着四位大人物。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g021.wav",
+      "start": 83.9226,
+      "duration": 5.7412
+    },
+    {
+      "index": 22,
+      "text": "头一位是镇上的神婆，专搞降神会装神弄鬼，听说还偷摸录客户的音拿去做文章。",
+      "spoken": "头一位是镇上的神婆，专搞降神会装神弄鬼，听说还偷摸录客户的音拿去做文章。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g022.wav",
+      "start": 89.7638,
+      "duration": 6.348
+    },
+    {
+      "index": 23,
+      "text": "第二位是有钱的大夫，手痒爱赌，当年擦枪走火打没了自家老婆，愣是靠关系全身而退。",
+      "spoken": "第二位是有钱的大夫，手痒爱赌，当年擦枪走火打没了自家老婆，愣是靠关系全身而退。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g023.wav",
+      "start": 96.2117,
+      "duration": 5.7813
+    },
+    {
+      "index": 24,
+      "text": "第三位是接生婆娜蒂，私下替人做见不得光的手术，坊间还传她家里藏着个疯癫的儿子。",
+      "spoken": "第三位是接生婆娜蒂，私下替人做见不得光的手术，坊间还传她家里藏着个疯癫的儿子。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g024.wav",
+      "start": 102.0931,
+      "duration": 6.2327
+    },
+    {
+      "index": 25,
+      "text": "第四位是个老伯爵，专祸害小男孩，教区好几个当妈的都来教堂哭诉过。",
+      "spoken": "第四位是个老伯爵，专祸害小男孩，教区好几个当妈的都来教堂哭诉过。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g025.wav",
+      "start": 108.4258,
+      "duration": 5.066
+    },
+    {
+      "index": 26,
+      "text": "当晚玛德就住在教堂隔壁的神父宅里，睡到半夜外头哐当一声门响。",
+      "spoken": "当晚玛德就住在教堂隔壁的神父宅里，睡到半夜外头哐当一声门响。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g026.wav",
+      "start": 113.5918,
+      "duration": 4.9423
+    },
+    {
+      "index": 27,
+      "text": "紧接着法克一头撞进屋，脸色煞白，说他亲眼看见教堂后头的小广场上，一个女人被人勒倒了。",
+      "spoken": "紧接着法克一头撞进屋，脸色煞白，说他亲眼看见教堂后头的小广场上，一个女人被人勒倒了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g027.wav",
+      "start": 118.6341,
+      "duration": 6.3311
+    },
+    {
+      "index": 28,
+      "text": "第二天一早宪兵队长的船靠了岸，有渔民在教堂后头的沟边发现一具女人的身子。",
+      "spoken": "第二天一早宪兵队长的船靠了岸，有渔民在教堂后头的沟边发现一具女人的身子。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g028.wav",
+      "start": 125.0651,
+      "duration": 5.6823
+    },
+    {
+      "index": 29,
+      "text": "倒下的不是别人，正是那位神婆，脖子上，一道青紫的勒痕。",
+      "spoken": "倒下的不是别人，正是那位神婆，脖子上，一道青紫的勒痕。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g029.wav",
+      "start": 130.8474,
+      "duration": 4.2425
+    },
+    {
+      "index": 30,
+      "text": "老队长咂咂嘴，说这手法跟十几年前野地里那姑娘一模一样，那桩案子到现在都没破。",
+      "spoken": "老队长咂咂嘴，说这手法跟十几年前野地里那姑娘一模一样，那桩案子到现在都没破。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g030.wav",
+      "start": 135.1899,
+      "duration": 5.8831
+    },
+    {
+      "index": 31,
+      "text": "玛德站在人群外头太阳穴突突直跳，他最近一沾野地有关的边就头晕眼花。",
+      "spoken": "玛德站在人群外头太阳穴突突直跳，他最近一沾野地有关的边就头晕眼花。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g031.wav",
+      "start": 141.173,
+      "duration": 5.4473
+    },
+    {
+      "index": 32,
+      "text": "脑子里总闪过一个小男孩的影子，却怎么也想不起那张脸。",
+      "spoken": "脑子里总闪过一个小男孩的影子，却怎么也想不起那张脸。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g032.wav",
+      "start": 146.7203,
+      "duration": 3.5426
+    },
+    {
+      "index": 33,
+      "text": "没两天法克收到一封打字机打的信，上面写着，你的过去，跟一条人命绑在一起。",
+      "spoken": "没两天法克收到一封打字机打的信，上面写着，你的过去，跟一条人命绑在一起。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g033.wav",
+      "start": 150.3629,
+      "duration": 5.64
+    },
+    {
+      "index": 34,
+      "text": "信里还夹着一张泛黄的老照片，照片上是法克玛德兄弟俩和已经过世的母亲。",
+      "spoken": "信里还夹着一张泛黄的老照片，照片上是法克玛德兄弟俩和已经过世的母亲。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g034.wav",
+      "start": 156.1029,
+      "duration": 5.13
+    },
+    {
+      "index": 35,
+      "text": "法克攥着照片手都在抖，他告诉玛德，写信的人这是冲他来的。",
+      "spoken": "法克攥着照片手都在抖，他告诉玛德，写信的人这是冲他来的。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g035.wav",
+      "start": 161.3329,
+      "duration": 4.836
+    },
+    {
+      "index": 36,
+      "text": "镜头一转，侯丽约玛德出海散心，小船划到无人处，侯丽忽然站起身脱了外衣就往水里跳。",
+      "spoken": "镜头一转，侯丽约玛德出海散心，小船划到无人处，侯丽忽然站起身脱了外衣就往水里跳。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g036.wav",
+      "start": 166.2688,
+      "duration": 6.1569
+    },
+    {
+      "index": 37,
+      "text": "侯丽的画室在二楼，壁炉烧得正旺，她套着玛德的浴袍，火光把她的侧脸映得格外好看。",
+      "spoken": "侯丽的画室在二楼，壁炉烧得正旺，她套着玛德的浴袍，火光把她的侧脸映得格外好看。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g037.wav",
+      "start": 172.5257,
+      "duration": 5.4278
+    },
+    {
+      "index": 38,
+      "text": "她说后妈是位画家，年轻时挺有名，如今瘫在轮椅上，满屋子挂的都是老太太的画。",
+      "spoken": "她说后妈是位画家，年轻时挺有名，如今瘫在轮椅上，满屋子挂的都是老太太的画。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g038.wav",
+      "start": 178.0536,
+      "duration": 5.3943
+    },
+    {
+      "index": 39,
+      "text": "第二天佣人一声尖叫划破宅子，伯爵摔在自家的收藏室里。",
+      "spoken": "第二天佣人一声尖叫划破宅子，伯爵摔在自家的收藏室里。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g039.wav",
+      "start": 183.5478,
+      "duration": 3.938
+    },
+    {
+      "index": 40,
+      "text": "胸口插着他收藏的一杆老式长矛，整个人被钉在地板上，番茄汁洇了一大片。",
+      "spoken": "胸口插着他收藏的一杆老式长矛，整个人被钉在地板上，番茄汁洇了一大片。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g040.wav",
+      "start": 187.5859,
+      "duration": 5.0732
+    },
+    {
+      "index": 41,
+      "text": "整座宅子被翻得底朝天，可珠宝现金一件没少，来人不是劫财，是来找东西的。",
+      "spoken": "整座宅子被翻得底朝天，可珠宝现金一件没少，来人不是劫财，是来找东西的。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g041.wav",
+      "start": 192.7591,
+      "duration": 5.4294
+    },
+    {
+      "index": 42,
+      "text": "玛德跟着侯丽去了威尼斯，探望她坐轮椅的后妈。",
+      "spoken": "玛德跟着侯丽去了威尼斯，探望她坐轮椅的后妈。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g042.wav",
+      "start": 198.2885,
+      "duration": 3.076
+    },
+    {
+      "index": 43,
+      "text": "老太太的公寓里挂满了画，侯丽翻出一本相册，里头全是老太太作品的留影。",
+      "spoken": "老太太的公寓里挂满了画，侯丽翻出一本相册，里头全是老太太作品的留影。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g043.wav",
+      "start": 201.4645,
+      "duration": 4.9921
+    },
+    {
+      "index": 44,
+      "text": "翻到某一页，玛德愣住了，那幅画画的是一片野地，野地中央躺着一个姑娘。",
+      "spoken": "翻到某一页，玛德愣住了，那幅画画的是一片野地，野地中央躺着一个姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g044.wav",
+      "start": 206.5566,
+      "duration": 4.5929
+    },
+    {
+      "index": 45,
+      "text": "姑娘手里攥着几页纸，玛德盯着那幅画脑袋嗡的一声，眼前一黑差点栽倒。",
+      "spoken": "姑娘手里攥着几页纸，玛德盯着那幅画脑袋嗡的一声，眼前一黑差点栽倒。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g045.wav",
+      "start": 211.2495,
+      "duration": 5.3528
+    },
+    {
+      "index": 46,
+      "text": "侯丽赶紧扶住他，玛德摆手说没事，可他心里明白，那幅画他绝对在哪见过。",
+      "spoken": "侯丽赶紧扶住他，玛德摆手说没事，可他心里明白，那幅画他绝对在哪见过。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g046.wav",
+      "start": 216.7022,
+      "duration": 5.2653
+    },
+    {
+      "index": 47,
+      "text": "从威尼斯回来没几天，又一桩凶案传来，这次轮到了侯丽的后妈。",
+      "spoken": "从威尼斯回来没几天，又一桩凶案传来，这次轮到了侯丽的后妈。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g047.wav",
+      "start": 222.0675,
+      "duration": 4.3161
+    },
+    {
+      "index": 48,
+      "text": "那天夜里老太太的护工前脚刚走，一道黑影后脚就摸进了公寓。",
+      "spoken": "那天夜里老太太的护工前脚刚走，一道黑影后脚就摸进了公寓。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g048.wav",
+      "start": 226.4836,
+      "duration": 4.5
+    },
+    {
+      "index": 49,
+      "text": "轮椅上的老太太连呼救的力气都没有，眼睁睁看着黑影把她连人带轮椅推进了壁炉。",
+      "spoken": "轮椅上的老太太连呼救的力气都没有，眼睁睁看着黑影把她连人带轮椅推进了壁炉。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g049.wav",
+      "start": 231.0836,
+      "duration": 5.8329
+    },
+    {
+      "index": 50,
+      "text": "火苗蹿起来的那一刻，老太太没了声息，而她最得意的那幅野地油画，也被顺手卷走了。",
+      "spoken": "火苗蹿起来的那一刻，老太太没了声息，而她最得意的那幅野地油画，也被顺手卷走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g050.wav",
+      "start": 237.0165,
+      "duration": 5.6626
+    },
+    {
+      "index": 51,
+      "text": "这中间法克那边也没消停，教堂里那尊大十字架吊绳不知被谁弄断，轰的一声砸下来。",
+      "spoken": "这中间法克那边也没消停，教堂里那尊大十字架吊绳不知被谁弄断，轰的一声砸下来。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g051.wav",
+      "start": 242.7791,
+      "duration": 5.708
+    },
+    {
+      "index": 52,
+      "text": "法克要不是闪得快当场就得成肉饼，玛德爬上去检查断口，绳子是尼龙的，切口干净利落。",
+      "spoken": "法克要不是闪得快当场就得成肉饼，玛德爬上去检查断口，绳子是尼龙的，切口干净利落。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g052.wav",
+      "start": 248.5871,
+      "duration": 5.9431
+    },
+    {
+      "index": 53,
+      "text": "如今神婆没了，伯爵没了，大夫也没了。",
+      "spoken": "如今神婆没了，伯爵没了，大夫也没了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g053.wav",
+      "start": 254.6302,
+      "duration": 2.8588
+    },
+    {
+      "index": 54,
+      "text": "那天夜里大夫的小船刚开出港湾，黑暗中一条快艇直直撞了上来。",
+      "spoken": "那天夜里大夫的小船刚开出港湾，黑暗中一条快艇直直撞了上来。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g054.wav",
+      "start": 257.589,
+      "duration": 4.8229
+    },
+    {
+      "index": 55,
+      "text": "大夫被撞翻进水里，扑腾了两下就再没冒过头。",
+      "spoken": "大夫被撞翻进水里，扑腾了两下就再没冒过头。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g055.wav",
+      "start": 262.512,
+      "duration": 3.4619
+    },
+    {
+      "index": 56,
+      "text": "神婆的圈子一个接一个地没了，玛德越查越觉得，凶手就在这岛上，而且离他很近。",
+      "spoken": "神婆的圈子一个接一个地没了，玛德越查越觉得，凶手就在这岛上，而且离他很近。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g056.wav",
+      "start": 266.0739,
+      "duration": 5.503
+    },
+    {
+      "index": 57,
+      "text": "果然，下一个出事的是法克。",
+      "spoken": "果然，下一个出事的是法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g057.wav",
+      "start": 271.6769,
+      "duration": 1.9627
+    },
+    {
+      "index": 58,
+      "text": "那天黄昏法克去墓园为神婆补念经文，走到半路，一个黑影从墓碑后头蹿出来，一刀扎在他腰上。",
+      "spoken": "那天黄昏法克去墓园为神婆补念经文，走到半路，一个黑影从墓碑后头蹿出来，一刀扎在他腰上。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g058.wav",
+      "start": 273.7395,
+      "duration": 6.7736
+    },
+    {
+      "index": 59,
+      "text": "法克摔在地上，番茄汁顺着衣摆淌了一地，黑影转身就跑，一眨眼消失在矮墙后头。",
+      "spoken": "法克摔在地上，番茄汁顺着衣摆淌了一地，黑影转身就跑，一眨眼消失在矮墙后头。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g059.wav",
+      "start": 280.6131,
+      "duration": 5.9746
+    },
+    {
+      "index": 60,
+      "text": "法克命大，被路过的渔民发现捡回一条命，躺在教堂里养伤。",
+      "spoken": "法克命大，被路过的渔民发现捡回一条命，躺在教堂里养伤。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g060.wav",
+      "start": 286.6877,
+      "duration": 3.878
+    },
+    {
+      "index": 61,
+      "text": "他抓着玛德的手说那黑影他看清了，是接生婆家那个疯儿子。",
+      "spoken": "他抓着玛德的手说那黑影他看清了，是接生婆家那个疯儿子。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g061.wav",
+      "start": 290.6657,
+      "duration": 4.2702
+    },
+    {
+      "index": 62,
+      "text": "玛德亲自去接生婆家探了探，院子里静得出奇，楼上却传来哼唱声。",
+      "spoken": "玛德亲自去接生婆家探了探，院子里静得出奇，楼上却传来哼唱声。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g062.wav",
+      "start": 295.036,
+      "duration": 4.5756
+    },
+    {
+      "index": 63,
+      "text": "他摸上楼撬开一间上了锁的屋子，屋里一个成年男子蜷在床上抱着个布娃娃。",
+      "spoken": "他摸上楼撬开一间上了锁的屋子，屋里一个成年男子蜷在床上抱着个布娃娃。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g063.wav",
+      "start": 299.7116,
+      "duration": 4.7552
+    },
+    {
+      "index": 64,
+      "text": "正是接生婆藏了半辈子的疯儿子小傻。",
+      "spoken": "正是接生婆藏了半辈子的疯儿子小傻。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g064.wav",
+      "start": 304.5668,
+      "duration": 2.5326
+    },
+    {
+      "index": 65,
+      "text": "玛德四下打量，却在这间屋里翻出了神婆家被撬走的笔记本和录音带，还有一台老式打字机。",
+      "spoken": "玛德四下打量，却在这间屋里翻出了神婆家被撬走的笔记本和录音带，还有一台老式打字机。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g065.wav",
+      "start": 307.1994,
+      "duration": 5.9931
+    },
+    {
+      "index": 66,
+      "text": "他一封封比对，打字机上那个古怪的字母T，跟威胁法克的那封信一模一样。",
+      "spoken": "他一封封比对，打字机上那个古怪的字母T，跟威胁法克的那封信一模一样。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g066.wav",
+      "start": 313.2925,
+      "duration": 5.18
+    },
+    {
+      "index": 67,
+      "text": "他拉开衣柜，下一秒整个人僵住了，接生婆娜蒂直挺挺摔在衣柜里，脖子上，一道青紫的勒痕。",
+      "spoken": "他拉开衣柜，下一秒整个人僵住了，接生婆娜蒂直挺挺摔在衣柜里，脖子上，一道青紫的勒痕。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g067.wav",
+      "start": 318.5725,
+      "duration": 6.413
+    },
+    {
+      "index": 68,
+      "text": "当晚教堂里法克撑着伤主持晚祷，经文念到一半，角落的阴影里突然蹿出一个人影。",
+      "spoken": "当晚教堂里法克撑着伤主持晚祷，经文念到一半，角落的阴影里突然蹿出一个人影。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g068.wav",
+      "start": 325.0855,
+      "duration": 5.5731
+    },
+    {
+      "index": 69,
+      "text": "正是小傻，他嗷嗷叫着扑向法克，双手掐住他的脖子越收越紧，嘴里喊着，你害了我娘。",
+      "spoken": "正是小傻，他嗷嗷叫着扑向法克，双手掐住他的脖子越收越紧，嘴里喊着，你害了我娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g069.wav",
+      "start": 330.7586,
+      "duration": 6.036
+    },
+    {
+      "index": 70,
+      "text": "玛德和宪兵队长冲进来，七手八脚把小傻按在地上。",
+      "spoken": "玛德和宪兵队长冲进来，七手八脚把小傻按在地上。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g070.wav",
+      "start": 336.8946,
+      "duration": 3.998
+    },
+    {
+      "index": 71,
+      "text": "队长长出一口气，说闹了半天凶手就是这个疯儿子，接生婆藏了他一辈子，",
+      "spoken": "队长长出一口气，说闹了半天凶手就是这个疯儿子，接生婆藏了他一辈子，",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g071.wav",
+      "start": 340.9926,
+      "duration": 5.368
+    },
+    {
+      "index": 72,
+      "text": "到头来连亲娘都让他送走了。",
+      "spoken": "到头来连亲娘都让他送走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g072.wav",
+      "start": 346.4606,
+      "duration": 1.808
+    },
+    {
+      "index": 73,
+      "text": "他一挥手说案子结了，今晚大家都能睡个安稳觉。",
+      "spoken": "他一挥手说案子结了，今晚大家都能睡个安稳觉。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g073.wav",
+      "start": 348.3686,
+      "duration": 3.0941
+    },
+    {
+      "index": 74,
+      "text": "岛上的人信了，玛德却睡不着，他总觉得哪里不对，把接生婆家搜出来的东西又理了一遍。",
+      "spoken": "岛上的人信了，玛德却睡不着，他总觉得哪里不对，把接生婆家搜出来的东西又理了一遍。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g074.wav",
+      "start": 351.5627,
+      "duration": 5.52
+    },
+    {
+      "index": 75,
+      "text": "忽然他的目光落在那本笔记本上，里头夹着一张泛黄的剪报。",
+      "spoken": "忽然他的目光落在那本笔记本上，里头夹着一张泛黄的剪报。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g075.wav",
+      "start": 357.1827,
+      "duration": 3.8974
+    },
+    {
+      "index": 76,
+      "text": "剪报上是当年野地那桩案子的现场，姑娘摔在草丛里，手里紧紧攥着三张纸页。",
+      "spoken": "剪报上是当年野地那桩案子的现场，姑娘摔在草丛里，手里紧紧攥着三张纸页。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g076.wav",
+      "start": 361.1801,
+      "duration": 5.4931
+    },
+    {
+      "index": 77,
+      "text": "那三页正是姑娘手里攥着的那三页，也是从一本祈祷书里撕下来的。",
+      "spoken": "那三页正是姑娘手里攥着的那三页，也是从一本祈祷书里撕下来的。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g077.wav",
+      "start": 366.7731,
+      "duration": 4.4527
+    },
+    {
+      "index": 78,
+      "text": "神婆出事的那天夜里，法克说他在窗口看见了凶手。",
+      "spoken": "神婆出事的那天夜里，法克说他在窗口看见了凶手。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g078.wav",
+      "start": 371.3258,
+      "duration": 3.4431
+    },
+    {
+      "index": 79,
+      "text": "可接生婆没的那晚，警察都还没到，法克是怎么先一步知道的。",
+      "spoken": "可接生婆没的那晚，警察都还没到，法克是怎么先一步知道的。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g079.wav",
+      "start": 374.8689,
+      "duration": 3.8463
+    },
+    {
+      "index": 80,
+      "text": "玛德连夜冲回教堂，推开法克养伤的房间。",
+      "spoken": "玛德连夜冲回教堂，推开法克养伤的房间。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g080.wav",
+      "start": 378.8152,
+      "duration": 2.94
+    },
+    {
+      "index": 81,
+      "text": "兄弟俩隔着烛火对视，玛德把那本笔记本、那三页纸、老照片、打字机一样一样摆在桌上。",
+      "spoken": "兄弟俩隔着烛火对视，玛德把那本笔记本、那三页纸、老照片、打字机一样一样摆在桌上。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g081.wav",
+      "start": 381.8552,
+      "duration": 5.8744
+    },
+    {
+      "index": 82,
+      "text": "他说，很多年前，那个野地里的姑娘，是被你送走的吧，你当时还是神学院的学生。",
+      "spoken": "他说，很多年前，那个野地里的姑娘，是被你送走的吧，你当时还是神学院的学生。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g082.wav",
+      "start": 387.8295,
+      "duration": 5.4714
+    },
+    {
+      "index": 83,
+      "text": "玛德继续说，神婆为什么勒索你，因为她当年捡到了你落在野地的祈祷书，那书里写着你的名字。",
+      "spoken": "玛德继续说，神婆为什么勒索你，因为她当年捡到了你落在野地的祈祷书，那书里写着你的名字。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g083.wav",
+      "start": 393.4009,
+      "duration": 6.4638
+    },
+    {
+      "index": 84,
+      "text": "姑娘手里攥着的那三页，就是从你祈祷书上撕下来的，神婆拿这个把柄讹了你十几年。",
+      "spoken": "姑娘手里攥着的那三页，就是从你祈祷书上撕下来的，神婆拿这个把柄讹了你十几年。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g084.wav",
+      "start": 399.9647,
+      "duration": 5.628
+    },
+    {
+      "index": 85,
+      "text": "那天夜里接生婆去灭神婆的口，你就在教堂的窗口后头，看得一清二楚。",
+      "spoken": "那天夜里接生婆去灭神婆的口，你就在教堂的窗口后头，看得一清二楚。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g085.wav",
+      "start": 405.6927,
+      "duration": 4.823
+    },
+    {
+      "index": 86,
+      "text": "接生婆怕你认出她，转头又去神婆家翻出了你的祈祷书，这下轮到她来讹你了。",
+      "spoken": "接生婆怕你认出她，转头又去神婆家翻出了你的祈祷书，这下轮到她来讹你了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g086.wav",
+      "start": 410.6157,
+      "duration": 5.1323
+    },
+    {
+      "index": 87,
+      "text": "玛德的声音越来越低，你怕她知道得太多，就把伯爵、把老太太、把大夫都送走了。",
+      "spoken": "玛德的声音越来越低，你怕她知道得太多，就把伯爵、把老太太、把大夫都送走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g087.wav",
+      "start": 415.848,
+      "duration": 5.5926
+    },
+    {
+      "index": 88,
+      "text": "小傻不是凶手，他冲进教堂掐你，是要替亲娘报仇，你倒好，顺手把他推出来当替罪羊。",
+      "spoken": "小傻不是凶手，他冲进教堂掐你，是要替亲娘报仇，你倒好，顺手把他推出来当替罪羊。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g088.wav",
+      "start": 421.5405,
+      "duration": 6.496
+    },
+    {
+      "index": 89,
+      "text": "法克终于崩溃扑通一声跪在地上，老泪纵横。",
+      "spoken": "法克终于崩溃扑通一声跪在地上，老泪纵横。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g089.wav",
+      "start": 428.1365,
+      "duration": 3.2072
+    },
+    {
+      "index": 90,
+      "text": "他说这十几年的每个晚上都能梦见那片野地，梦见那个姑娘手里攥着的三页纸。",
+      "spoken": "他说这十几年的每个晚上都能梦见那片野地，梦见那个姑娘手里攥着的三页纸。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g090.wav",
+      "start": 431.4437,
+      "duration": 4.9467
+    },
+    {
+      "index": 91,
+      "text": "他说他当年才多大，那天路过野地鬼使神差干了那件糊涂事，他怕了一辈子，藏了一辈子。",
+      "spoken": "他说他当年才多大，那天路过野地鬼使神差干了那件糊涂事，他怕了一辈子，藏了一辈子。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g091.wav",
+      "start": 436.4904,
+      "duration": 5.9818
+    },
+    {
+      "index": 92,
+      "text": "玛德站在他面前眼眶通红，说，哥，你知道吗，那天，我也在。",
+      "spoken": "玛德站在他面前眼眶通红，说，哥，你知道吗，那天，我也在。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g092.wav",
+      "start": 442.5722,
+      "duration": 4.6331
+    },
+    {
+      "index": 93,
+      "text": "很多年前他还是个孩子，躲在野地边的树丛里，亲眼看着一切发生。",
+      "spoken": "很多年前他还是个孩子，躲在野地边的树丛里，亲眼看着一切发生。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g093.wav",
+      "start": 447.3053,
+      "duration": 4.6131
+    },
+    {
+      "index": 94,
+      "text": "他这些年头疼失眠失忆不是病，是脑子把那一段锁得太深了。",
+      "spoken": "他这些年头疼失眠失忆不是病，是脑子把那一段锁得太深了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g094.wav",
+      "start": 452.0184,
+      "duration": 4.0361
+    },
+    {
+      "index": 95,
+      "text": "就在这时，教堂的钟无风自响，嗡的一声震得人头皮发麻。",
+      "spoken": "就在这时，教堂的钟无风自响，嗡的一声震得人头皮发麻。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g095.wav",
+      "start": 456.1544,
+      "duration": 4.0736
+    },
+    {
+      "index": 96,
+      "text": "法克像见了鬼一样环顾四周，长椅间影影绰绰，仿佛站着一个个他送走的人。",
+      "spoken": "法克像见了鬼一样环顾四周，长椅间影影绰绰，仿佛站着一个个他送走的人。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g096.wav",
+      "start": 460.328,
+      "duration": 5.1477
+    },
+    {
+      "index": 97,
+      "text": "法克嘶吼一声转身冲出教堂，一头扎进钟楼。",
+      "spoken": "法克嘶吼一声转身冲出教堂，一头扎进钟楼。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g097.wav",
+      "start": 465.5757,
+      "duration": 3.2033
+    },
+    {
+      "index": 98,
+      "text": "法克在钟楼顶上站定，回头看了弟弟最后一眼，纵身一跃。",
+      "spoken": "法克在钟楼顶上站定，回头看了弟弟最后一眼，纵身一跃。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g098.wav",
+      "start": 468.879,
+      "duration": 4.236
+    },
+    {
+      "index": 99,
+      "text": "夜色里只留下一声闷响，玛德扑到窗边，楼下黑漆漆一片，什么也看不见了。",
+      "spoken": "夜色里只留下一声闷响，玛德扑到窗边，楼下黑漆漆一片，什么也看不见了。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g099.wav",
+      "start": 473.215,
+      "duration": 4.8243
+    },
+    {
+      "index": 100,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g100.wav",
+      "start": 478.1393,
+      "duration": 0.948
+    },
+    {
+      "index": 101,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g101.wav",
+      "start": 479.1873,
+      "duration": 1.6331
+    },
+    {
+      "index": 102,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\15-血影\\build\\voice_groups\\trim\\g102.wav",
+      "start": 480.9204,
+      "duration": 0.05
+    }
+  ]
+}

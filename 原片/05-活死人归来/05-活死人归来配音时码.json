@@ -1,0 +1,824 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:101",
+  "duration": 460.656,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 101,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "午夜的坟场阴风阵阵，一个银发姑娘甩着头发晃过来，一边笑一边把身上最后一件也甩进了草丛，",
+      "spoken": "午夜的坟场阴风阵阵，一个银发姑娘甩着头发晃过来，一边笑一边把身上最后一件也甩进了草丛，",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.6031
+    },
+    {
+      "index": 2,
+      "text": "说要给今夜的派对起个头。",
+      "spoken": "说要给今夜的派对起个头。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.7031,
+      "duration": 1.6517
+    },
+    {
+      "index": 3,
+      "text": "两个挖坟的小子眼都直了，谁也没留意她脚底下那块土在动。",
+      "spoken": "两个挖坟的小子眼都直了，谁也没留意她脚底下那块土在动。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g003.wav",
+      "start": 8.4548,
+      "duration": 3.7331
+    },
+    {
+      "index": 4,
+      "text": "等她最后一个转身，一只烂手从泥里钻出来扣住她的脚踝，一拽，人就没了影。",
+      "spoken": "等她最后一个转身，一只烂手从泥里钻出来扣住她的脚踝，一拽，人就没了影。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g004.wav",
+      "start": 12.2879,
+      "duration": 5.0302
+    },
+    {
+      "index": 5,
+      "text": "第二天有人在坟头找到她那件衣裳，姑娘早嗝屁了，脸上还挂着笑。",
+      "spoken": "第二天有人在坟头找到她那件衣裳，姑娘早嗝屁了，脸上还挂着笑。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g005.wav",
+      "start": 17.4181,
+      "duration": 4.2331
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g006.wav",
+      "start": 21.7511,
+      "duration": 2.9501
+    },
+    {
+      "index": 7,
+      "text": "带来一九八五年上映的美国恐怖喜剧《活死人归来》。",
+      "spoken": "带来一九八五年上映的美国恐怖喜剧《活死人归来》。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g007.wav",
+      "start": 24.8013,
+      "duration": 3.346
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻，卡司嘛，银发尖叫女王林妮，坟场那支舞全给了。",
+      "spoken": "本片生肉自翻，卡司嘛，银发尖叫女王林妮，坟场那支舞全给了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g008.wav",
+      "start": 28.2473,
+      "duration": 4.7115
+    },
+    {
+      "index": 9,
+      "text": "废话不多说，故事从肯塔基州独立日假期的那个傍晚说起。",
+      "spoken": "废话不多说，故事从肯塔基州独立日假期的那个傍晚说起。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g009.wav",
+      "start": 33.0588,
+      "duration": 3.7032
+    },
+    {
+      "index": 10,
+      "text": "城郊有家医疗器械仓库什么都卖，印度进口的骷髅架、假肢、轮椅，还有给医学院当靶子的鲜货。",
+      "spoken": "城郊有家医疗器械仓库什么都卖，印度进口的骷髅架、假肢、轮椅，还有给医学院当靶子的鲜货。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g010.wav",
+      "start": 36.862,
+      "duration": 6.8392
+    },
+    {
+      "index": 11,
+      "text": "老板玛德放假前交代完工作走了，老员工法克带着新来的小伙计谢特，一边打包一边吹牛。",
+      "spoken": "老板玛德放假前交代完工作走了，老员工法克带着新来的小伙计谢特，一边打包一边吹牛。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g011.wav",
+      "start": 43.8012,
+      "duration": 5.8283
+    },
+    {
+      "index": 12,
+      "text": "法克说一九六九年匹兹堡一家退伍军人医院，一罐叫三氧宁的毒气漏了，把停尸房的尸体全给弄活了。",
+      "spoken": "法克说一九六九年匹兹堡一家退伍军人医院，一罐叫三氧宁的毒气漏了，把停尸房的尸体全给弄活了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g012.wav",
+      "start": 49.7295,
+      "duration": 6.6327
+    },
+    {
+      "index": 13,
+      "text": "那毒气本是达罗化学公司替军队研制的，原打算拿去喷大麻田。",
+      "spoken": "那毒气本是达罗化学公司替军队研制的，原打算拿去喷大麻田。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g013.wav",
+      "start": 56.4622,
+      "duration": 4.3232
+    },
+    {
+      "index": 14,
+      "text": "后来军队连夜运走尸体和毒土想捂盖子，结果运输部把单子搞错，一车尸体直接拉到了这家仓库。",
+      "spoken": "后来军队连夜运走尸体和毒土想捂盖子，结果运输部把单子搞错，一车尸体直接拉到了这家仓库。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g014.wav",
+      "start": 60.8854,
+      "duration": 6.1974
+    },
+    {
+      "index": 15,
+      "text": "往地下室一扔，就是十四年。",
+      "spoken": "往地下室一扔，就是十四年。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g015.wav",
+      "start": 67.1828,
+      "duration": 2.0638
+    },
+    {
+      "index": 16,
+      "text": "法克领着谢特摸黑下了地下室，角落里立着两口大铁罐，上头印着三氧宁的标志。",
+      "spoken": "法克领着谢特摸黑下了地下室，角落里立着两口大铁罐，上头印着三氧宁的标志。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g016.wav",
+      "start": 69.3466,
+      "duration": 5.6731
+    },
+    {
+      "index": 17,
+      "text": "他伸手拍了拍罐子想证明这玩意儿结实，就这一下，罐子裂了。",
+      "spoken": "他伸手拍了拍罐子想证明这玩意儿结实，就这一下，罐子裂了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g017.wav",
+      "start": 75.1197,
+      "duration": 4.4993
+    },
+    {
+      "index": 18,
+      "text": "一股绿烟噗地喷出来，糊了两人一脸，俩人当场被熏晕过去。",
+      "spoken": "一股绿烟噗地喷出来，糊了两人一脸，俩人当场被熏晕过去。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g018.wav",
+      "start": 79.719,
+      "duration": 4.4185
+    },
+    {
+      "index": 19,
+      "text": "等他们爬起来，满屋子的恶臭熏得人直翻白眼，法克还嘴硬，说这事儿千万别告诉玛德老板。",
+      "spoken": "等他们爬起来，满屋子的恶臭熏得人直翻白眼，法克还嘴硬，说这事儿千万别告诉玛德老板。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g019.wav",
+      "start": 84.2374,
+      "duration": 6.148
+    },
+    {
+      "index": 20,
+      "text": "他俩不知道，那股绿烟早就顺着通风口钻进了冷库，冷库里躺着的那具鲜货正在一点一点抽搐。",
+      "spoken": "他俩不知道，那股绿烟早就顺着通风口钻进了冷库，冷库里躺着的那具鲜货正在一点一点抽搐。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g020.wav",
+      "start": 90.4854,
+      "duration": 6.4227
+    },
+    {
+      "index": 21,
+      "text": "先是手指，再是胳膊，最后整具尸体直挺挺坐了起来。",
+      "spoken": "先是手指，再是胳膊，最后整具尸体直挺挺坐了起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g021.wav",
+      "start": 97.0081,
+      "duration": 3.8308
+    },
+    {
+      "index": 22,
+      "text": "法克正蹲在地上擦地板，忽然听见身后传来一阵呼哧呼哧的动静，像条大狗在喘。",
+      "spoken": "法克正蹲在地上擦地板，忽然听见身后传来一阵呼哧呼哧的动静，像条大狗在喘。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g022.wav",
+      "start": 100.939,
+      "duration": 5.5083
+    },
+    {
+      "index": 23,
+      "text": "他一回头，一具浑身烂得不成样子的活尸正拖着步子朝他扑过来，嗓子里发出锯木头一样的嚎叫。",
+      "spoken": "他一回头，一具浑身烂得不成样子的活尸正拖着步子朝他扑过来，嗓子里发出锯木头一样的嚎叫。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g023.wav",
+      "start": 106.5472,
+      "duration": 6.263
+    },
+    {
+      "index": 24,
+      "text": "两个大老爷们吓得魂飞魄散，连滚带爬把它锁进了隔壁屋。",
+      "spoken": "两个大老爷们吓得魂飞魄散，连滚带爬把它锁进了隔壁屋。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g024.wav",
+      "start": 112.9102,
+      "duration": 3.7186
+    },
+    {
+      "index": 25,
+      "text": "法克哆嗦着给玛德打电话，说出事了，老板，真出事了。",
+      "spoken": "法克哆嗦着给玛德打电话，说出事了，老板，真出事了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g025.wav",
+      "start": 116.7288,
+      "duration": 3.7197
+    },
+    {
+      "index": 26,
+      "text": "玛德火急火燎赶回仓库，三个人围在门外商量对策，一个守门，一个抡着消防斧，一个拿着手电。",
+      "spoken": "玛德火急火燎赶回仓库，三个人围在门外商量对策，一个守门，一个抡着消防斧，一个拿着手电。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g026.wav",
+      "start": 120.5485,
+      "duration": 6.2435
+    },
+    {
+      "index": 27,
+      "text": "法克拍胸脯说放心，他看过那部片子，活尸这东西打烂脑子就完蛋。",
+      "spoken": "法克拍胸脯说放心，他看过那部片子，活尸这东西打烂脑子就完蛋。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g027.wav",
+      "start": 126.892,
+      "duration": 4.6657
+    },
+    {
+      "index": 28,
+      "text": "门一开，活尸嗷一嗓子扑出来，一把就把法克按在了地上。",
+      "spoken": "门一开，活尸嗷一嗓子扑出来，一把就把法克按在了地上。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g028.wav",
+      "start": 131.6577,
+      "duration": 3.74
+    },
+    {
+      "index": 29,
+      "text": "玛德抡起斧子照着它后脑勺就是一下又一下，按电影里的说法，这活尸早该凉透了。",
+      "spoken": "玛德抡起斧子照着它后脑勺就是一下又一下，按电影里的说法，这活尸早该凉透了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g029.wav",
+      "start": 135.4977,
+      "duration": 5.6426
+    },
+    {
+      "index": 30,
+      "text": "可它还在地上扭来扭去，嚎得更凶了。",
+      "spoken": "可它还在地上扭来扭去，嚎得更凶了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g030.wav",
+      "start": 141.2403,
+      "duration": 2.546
+    },
+    {
+      "index": 31,
+      "text": "谢特都快哭了，说法克躺在地上喘着粗气，幽幽来了一句，电影骗了我们。",
+      "spoken": "谢特都快哭了，说法克躺在地上喘着粗气，幽幽来了一句，电影骗了我们。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g031.wav",
+      "start": 143.8863,
+      "duration": 4.7459
+    },
+    {
+      "index": 32,
+      "text": "三人这才明白，脑子打烂了没用，只能另想办法。",
+      "spoken": "三人这才明白，脑子打烂了没用，只能另想办法。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g032.wav",
+      "start": 148.7322,
+      "duration": 3.2825
+    },
+    {
+      "index": 33,
+      "text": "玛德一咬牙找来一把骨锯，几个人七手八脚把活尸当场卸了货，手脚分家装进大号垃圾袋扎紧口。",
+      "spoken": "玛德一咬牙找来一把骨锯，几个人七手八脚把活尸当场卸了货，手脚分家装进大号垃圾袋扎紧口。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g033.wav",
+      "start": 152.1148,
+      "duration": 6.6297
+    },
+    {
+      "index": 34,
+      "text": "袋子里那些零件，还在动。",
+      "spoken": "袋子里那些零件，还在动。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g034.wav",
+      "start": 158.8445,
+      "duration": 1.798
+    },
+    {
+      "index": 35,
+      "text": "镜头一转，仓库对面的街上有座老坟场，门口停着一辆顶棚早拆了的灵车。",
+      "spoken": "镜头一转，仓库对面的街上有座老坟场，门口停着一辆顶棚早拆了的灵车。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g035.wav",
+      "start": 160.7425,
+      "duration": 5.16
+    },
+    {
+      "index": 36,
+      "text": "谢特的女朋友侯丽带着一帮朋克正蹲在坟场里等他下班，鸡冠头，铆钉皮衣，铁链子挂一身。",
+      "spoken": "谢特的女朋友侯丽带着一帮朋克正蹲在坟场里等他下班，鸡冠头，铆钉皮衣，铁链子挂一身。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g036.wav",
+      "start": 166.0025,
+      "duration": 6.5339
+    },
+    {
+      "index": 37,
+      "text": "人群里最疯的那个是幂幂，银发，光脚，说着说着就跳上了墓碑。",
+      "spoken": "人群里最疯的那个是幂幂，银发，光脚，说着说着就跳上了墓碑。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g037.wav",
+      "start": 172.6364,
+      "duration": 4.3824
+    },
+    {
+      "index": 38,
+      "text": "她就着同伴打的手电光蹦了起来，一边蹦一边笑，说这才是人生，这才是派对。",
+      "spoken": "她就着同伴打的手电光蹦了起来，一边蹦一边笑，说这才是人生，这才是派对。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g038.wav",
+      "start": 177.1188,
+      "duration": 5.4689
+    },
+    {
+      "index": 39,
+      "text": "玛德和法克拎着那几袋零件敲开了火葬场的门，入殓师是老艾，跟玛德有二十五年交情。",
+      "spoken": "玛德和法克拎着那几袋零件敲开了火葬场的门，入殓师是老艾，跟玛德有二十五年交情。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g039.wav",
+      "start": 182.6876,
+      "duration": 5.7704
+    },
+    {
+      "index": 40,
+      "text": "玛德好说歹说，求他用火化炉烧点东西，说是几袋得了狂犬病的实验动物，要人道处理。",
+      "spoken": "玛德好说歹说，求他用火化炉烧点东西，说是几袋得了狂犬病的实验动物，要人道处理。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g040.wav",
+      "start": 188.558,
+      "duration": 5.5926
+    },
+    {
+      "index": 41,
+      "text": "玛德没办法只好摊牌，让他先发誓保密，老艾发了誓，玛德这才拉开袋子。",
+      "spoken": "玛德没办法只好摊牌，让他先发誓保密，老艾发了誓，玛德这才拉开袋子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g041.wav",
+      "start": 194.2506,
+      "duration": 5.03
+    },
+    {
+      "index": 42,
+      "text": "袋子里是一截一截还在抽抽的活尸零件，老艾当场差点背过气。",
+      "spoken": "袋子里是一截一截还在抽抽的活尸零件，老艾当场差点背过气。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g042.wav",
+      "start": 199.3806,
+      "duration": 4.1449
+    },
+    {
+      "index": 43,
+      "text": "可二十五年交情摆在那，老艾捏着鼻子，开了炉。",
+      "spoken": "可二十五年交情摆在那，老艾捏着鼻子，开了炉。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g043.wav",
+      "start": 203.6255,
+      "duration": 3.3623
+    },
+    {
+      "index": 44,
+      "text": "火苗呼地窜起来，那些零件在炉膛里蹦着跳着慢慢化成灰，毒气顺着烟囱直冲云霄。",
+      "spoken": "火苗呼地窜起来，那些零件在炉膛里蹦着跳着慢慢化成灰，毒气顺着烟囱直冲云霄。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g044.wav",
+      "start": 207.0878,
+      "duration": 6.0149
+    },
+    {
+      "index": 45,
+      "text": "头顶正好压着一大片雷雨云，这一烧，出大事了。",
+      "spoken": "头顶正好压着一大片雷雨云，这一烧，出大事了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g045.wav",
+      "start": 213.2028,
+      "duration": 3.168
+    },
+    {
+      "index": 46,
+      "text": "那雨水裹着毒气哗啦啦浇下来，落在皮肤上滋滋地直冒烟，跟酸雨一个德行。",
+      "spoken": "那雨水裹着毒气哗啦啦浇下来，落在皮肤上滋滋地直冒烟，跟酸雨一个德行。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g046.wav",
+      "start": 216.4708,
+      "duration": 5.119
+    },
+    {
+      "index": 47,
+      "text": "坟场里侯丽一伙人被浇得皮肤火辣辣地疼，赶紧往车里钻。",
+      "spoken": "坟场里侯丽一伙人被浇得皮肤火辣辣地疼，赶紧往车里钻。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g047.wav",
+      "start": 221.6898,
+      "duration": 3.846
+    },
+    {
+      "index": 48,
+      "text": "没人看见，坟场的地面正在咕嘟咕嘟冒泡。",
+      "spoken": "没人看见，坟场的地面正在咕嘟咕嘟冒泡。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g048.wav",
+      "start": 225.6358,
+      "duration": 2.983
+    },
+    {
+      "index": 49,
+      "text": "第一只灰白的手从新翻的泥土里拱了出来，接着是第二只，第三只。",
+      "spoken": "第一只灰白的手从新翻的泥土里拱了出来，接着是第二只，第三只。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g049.wav",
+      "start": 228.7188,
+      "duration": 5.02
+    },
+    {
+      "index": 50,
+      "text": "满坟场的土包一个接一个裂开，那些刚下葬没多久的、埋了十几年的，全都扒着土爬了出来。",
+      "spoken": "满坟场的土包一个接一个裂开，那些刚下葬没多久的、埋了十几年的，全都扒着土爬了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g050.wav",
+      "start": 233.8388,
+      "duration": 5.87
+    },
+    {
+      "index": 51,
+      "text": "它们张着嘴，喉咙里挤出一个词，一遍一遍地重复，脑子，脑子。",
+      "spoken": "它们张着嘴，喉咙里挤出一个词，一遍一遍地重复，脑子，脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g051.wav",
+      "start": 239.8088,
+      "duration": 4.0851
+    },
+    {
+      "index": 52,
+      "text": "侯丽他们吓疯了，发动灵车想跑，可灵车没顶棚，雨水一个劲往里灌。",
+      "spoken": "侯丽他们吓疯了，发动灵车想跑，可灵车没顶棚，雨水一个劲往里灌。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g052.wav",
+      "start": 243.9939,
+      "duration": 4.8131
+    },
+    {
+      "index": 53,
+      "text": "刚开出没几步，小丧就被一只从车底下钻出来的手拽了下去，惨叫声戛然而止。",
+      "spoken": "刚开出没几步，小丧就被一只从车底下钻出来的手拽了下去，惨叫声戛然而止。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g053.wav",
+      "start": 248.9069,
+      "duration": 5.9615
+    },
+    {
+      "index": 54,
+      "text": "一窝蜂的活尸围住了灵车，侯丽连滚带爬跳出车，没命地往仓库跑。",
+      "spoken": "一窝蜂的活尸围住了灵车，侯丽连滚带爬跳出车，没命地往仓库跑。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g054.wav",
+      "start": 254.9684,
+      "duration": 4.6329
+    },
+    {
+      "index": 55,
+      "text": "她冲进仓库反手关上门，刚松一口气，黑暗里一只手搭上了她的肩膀。",
+      "spoken": "她冲进仓库反手关上门，刚松一口气，黑暗里一只手搭上了她的肩膀。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g055.wav",
+      "start": 259.7012,
+      "duration": 4.9959
+    },
+    {
+      "index": 56,
+      "text": "那是地下室那具泡在毒气里的货，浑身黑乎乎黏糊糊，像一坨会走路的沥青。",
+      "spoken": "那是地下室那具泡在毒气里的货，浑身黑乎乎黏糊糊，像一坨会走路的沥青。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g056.wav",
+      "start": 264.7971,
+      "duration": 5.048
+    },
+    {
+      "index": 57,
+      "text": "千钧一发，小蛛他们冲进来，七手八脚把侯丽从沥青怪手里抢了出来。",
+      "spoken": "千钧一发，小蛛他们冲进来，七手八脚把侯丽从沥青怪手里抢了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g057.wav",
+      "start": 269.9451,
+      "duration": 4.8925
+    },
+    {
+      "index": 58,
+      "text": "几个人用桌子板凳顶住大门，这才算喘上口气。",
+      "spoken": "几个人用桌子板凳顶住大门，这才算喘上口气。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g058.wav",
+      "start": 274.9377,
+      "duration": 3.2219
+    },
+    {
+      "index": 59,
+      "text": "可法克和谢特还在街对面的火葬场，那边也早就炸了锅。",
+      "spoken": "可法克和谢特还在街对面的火葬场，那边也早就炸了锅。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g059.wav",
+      "start": 278.2596,
+      "duration": 3.5403
+    },
+    {
+      "index": 60,
+      "text": "两人从中毒开始就不对劲，先是头痛欲裂，接着浑身发冷，肌肉一块一块发僵。",
+      "spoken": "两人从中毒开始就不对劲，先是头痛欲裂，接着浑身发冷，肌肉一块一块发僵。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g060.wav",
+      "start": 281.8999,
+      "duration": 5.291
+    },
+    {
+      "index": 61,
+      "text": "老艾扒开法克的衣裳，指着那些青紫色的瘀斑，说这叫血液下坠，人没了以后才会这样。",
+      "spoken": "老艾扒开法克的衣裳，指着那些青紫色的瘀斑，说这叫血液下坠，人没了以后才会这样。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g061.wav",
+      "start": 287.2909,
+      "duration": 5.533
+    },
+    {
+      "index": 62,
+      "text": "玛德慌了叫来救护车，救护员一测，血压没有，脉搏没有，体温七十度，跟屋里一个温度。",
+      "spoken": "玛德慌了叫来救护车，救护员一测，血压没有，脉搏没有，体温七十度，跟屋里一个温度。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g062.wav",
+      "start": 292.9239,
+      "duration": 5.6531
+    },
+    {
+      "index": 63,
+      "text": "法克还睁着眼问大夫，我们是不是快不行了。",
+      "spoken": "法克还睁着眼问大夫，我们是不是快不行了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g063.wav",
+      "start": 298.677,
+      "duration": 2.6426
+    },
+    {
+      "index": 64,
+      "text": "救护员半天才憋出一句，从医学上讲你们已经不在了，可你们还在说话，这情况教科书上没有。",
+      "spoken": "救护员半天才憋出一句，从医学上讲你们已经不在了，可你们还在说话，这情况教科书上没有。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g064.wav",
+      "start": 301.4196,
+      "duration": 5.8323
+    },
+    {
+      "index": 65,
+      "text": "话没说完，殡仪馆的门就被撞响了，门外黑压压全是活尸，嘴里喊着脑子，脑子。",
+      "spoken": "话没说完，殡仪馆的门就被撞响了，门外黑压压全是活尸，嘴里喊着脑子，脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g065.wav",
+      "start": 307.3518,
+      "duration": 5.9447
+    },
+    {
+      "index": 66,
+      "text": "救护员刚探头就被拖了出去，街角的警车接到报警呼啸而来，还没停稳就被尸群围了个严实。",
+      "spoken": "救护员刚探头就被拖了出去，街角的警车接到报警呼啸而来，还没停稳就被尸群围了个严实。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g066.wav",
+      "start": 313.3966,
+      "duration": 6.4116
+    },
+    {
+      "index": 67,
+      "text": "机枪响了一阵，很快也没了声，这栋殡仪馆成了孤岛。",
+      "spoken": "机枪响了一阵，很快也没了声，这栋殡仪馆成了孤岛。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g067.wav",
+      "start": 319.9082,
+      "duration": 3.3531
+    },
+    {
+      "index": 68,
+      "text": "他们抓了一只爬上来的女活尸捆在操作台上，那女活尸竟然还会说话。",
+      "spoken": "他们抓了一只爬上来的女活尸捆在操作台上，那女活尸竟然还会说话。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g068.wav",
+      "start": 323.3612,
+      "duration": 4.5
+    },
+    {
+      "index": 69,
+      "text": "老艾问它，你们为什么要吃人，女活尸慢吞吞吐出一句，不是吃人，是吃脑子。",
+      "spoken": "老艾问它，你们为什么要吃人，女活尸慢吞吞吐出一句，不是吃人，是吃脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g069.wav",
+      "start": 327.9612,
+      "duration": 5.2571
+    },
+    {
+      "index": 70,
+      "text": "老艾又问，为什么偏偏是脑子。",
+      "spoken": "老艾又问，为什么偏偏是脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g070.wav",
+      "start": 333.3184,
+      "duration": 2.053
+    },
+    {
+      "index": 71,
+      "text": "女活尸说，疼，活人怕疼，它们更怕疼，它们能感觉到自己正一点一点烂掉，那种疼日夜不停。",
+      "spoken": "女活尸说，疼，活人怕疼，它们更怕疼，它们能感觉到自己正一点一点烂掉，那种疼日夜不停。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g071.wav",
+      "start": 335.4714,
+      "duration": 6.928
+    },
+    {
+      "index": 72,
+      "text": "只有吃了活人的脑子，那种疼才能停一停。",
+      "spoken": "只有吃了活人的脑子，那种疼才能停一停。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g072.wav",
+      "start": 342.4994,
+      "duration": 2.7714
+    },
+    {
+      "index": 73,
+      "text": "说话间法克撑不住了，他被抬进小教堂躺下就不动了。",
+      "spoken": "说话间法克撑不住了，他被抬进小教堂躺下就不动了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g073.wav",
+      "start": 345.3708,
+      "duration": 3.6416
+    },
+    {
+      "index": 74,
+      "text": "老艾探了探鼻息摇摇头，说他走了，可话没说完，法克眼皮又睁开了。",
+      "spoken": "老艾探了探鼻息摇摇头，说他走了，可话没说完，法克眼皮又睁开了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g074.wav",
+      "start": 349.1124,
+      "duration": 4.3522
+    },
+    {
+      "index": 75,
+      "text": "他直挺挺坐起来，喉咙里滚出那两个字，脑子，教堂里一片尖叫。",
+      "spoken": "他直挺挺坐起来，喉咙里滚出那两个字，脑子，教堂里一片尖叫。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g075.wav",
+      "start": 353.5646,
+      "duration": 4.4459
+    },
+    {
+      "index": 76,
+      "text": "更让人头皮发麻的是谢特，手指咔吧咔吧拧成了麻花，脸一块一块往下掉。",
+      "spoken": "更让人头皮发麻的是谢特，手指咔吧咔吧拧成了麻花，脸一块一块往下掉。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g076.wav",
+      "start": 358.1105,
+      "duration": 5.0603
+    },
+    {
+      "index": 77,
+      "text": "玛德把两个人锁在小教堂里，侯丽说什么也不肯走，非要陪着谢特。",
+      "spoken": "玛德把两个人锁在小教堂里，侯丽说什么也不肯走，非要陪着谢特。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g077.wav",
+      "start": 363.2708,
+      "duration": 4.1871
+    },
+    {
+      "index": 78,
+      "text": "她隔着门板喊他的名字，哭得上气不接下气，门里面谢特竟然应了声。",
+      "spoken": "她隔着门板喊他的名字，哭得上气不接下气，门里面谢特竟然应了声。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g078.wav",
+      "start": 367.5579,
+      "duration": 4.4942
+    },
+    {
+      "index": 79,
+      "text": "他拖着哭腔说，亲爱的对不起，我闻得到你的脑子。",
+      "spoken": "他拖着哭腔说，亲爱的对不起，我闻得到你的脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g079.wav",
+      "start": 372.1521,
+      "duration": 3.4406
+    },
+    {
+      "index": 80,
+      "text": "他说他好疼，浑身上下都在烂，只有她能让他不疼，他求她开门，让他尝一口活人的脑子。",
+      "spoken": "他说他好疼，浑身上下都在烂，只有她能让他不疼，他求她开门，让他尝一口活人的脑子。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g080.wav",
+      "start": 375.6927,
+      "duration": 5.7726
+    },
+    {
+      "index": 81,
+      "text": "他说，他爱她。",
+      "spoken": "他说，他爱她。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g081.wav",
+      "start": 381.5653,
+      "duration": 1.286
+    },
+    {
+      "index": 82,
+      "text": "那场面又瘆人又心酸，侯丽靠着门板哭成了泪人。",
+      "spoken": "那场面又瘆人又心酸，侯丽靠着门板哭成了泪人。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g082.wav",
+      "start": 382.9513,
+      "duration": 3.403
+    },
+    {
+      "index": 83,
+      "text": "门里的谢特等不到回应急了，抡起拳头砸门，最后一拳整个手掌咔嚓一声从腕子上断了下来。",
+      "spoken": "门里的谢特等不到回应急了，抡起拳头砸门，最后一拳整个手掌咔嚓一声从腕子上断了下来。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g083.wav",
+      "start": 386.4542,
+      "duration": 6.456
+    },
+    {
+      "index": 84,
+      "text": "可他还在砸，断口蹭着门板，一下又一下。",
+      "spoken": "可他还在砸，断口蹭着门板，一下又一下。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g084.wav",
+      "start": 393.0102,
+      "duration": 2.846
+    },
+    {
+      "index": 85,
+      "text": "玛德他们踹开门把侯丽抢了出来，老艾抄起一瓶硝酸照着谢特的脸泼过去。",
+      "spoken": "玛德他们踹开门把侯丽抢了出来，老艾抄起一瓶硝酸照着谢特的脸泼过去。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g085.wav",
+      "start": 395.9562,
+      "duration": 5.476
+    },
+    {
+      "index": 86,
+      "text": "趁着混乱，法克不见了。",
+      "spoken": "趁着混乱，法克不见了。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g086.wav",
+      "start": 401.5322,
+      "duration": 1.6976
+    },
+    {
+      "index": 87,
+      "text": "等老艾再找到他的时候，他已经站在火化炉前，炉门大敞着，火光映着他的脸。",
+      "spoken": "等老艾再找到他的时候，他已经站在火化炉前，炉门大敞着，火光映着他的脸。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g087.wav",
+      "start": 403.3298,
+      "duration": 4.8227
+    },
+    {
+      "index": 88,
+      "text": "法克还认得老艾，他张了张嘴想说什么，终究没说出来。",
+      "spoken": "法克还认得老艾，他张了张嘴想说什么，终究没说出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g088.wav",
+      "start": 408.2525,
+      "duration": 3.6468
+    },
+    {
+      "index": 89,
+      "text": "他转身一步一步走进了炉膛，老艾一句话没说，上前替他合上了炉门。",
+      "spoken": "他转身一步一步走进了炉膛，老艾一句话没说，上前替他合上了炉门。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g089.wav",
+      "start": 411.9993,
+      "duration": 4.616
+    },
+    {
+      "index": 90,
+      "text": "这一夜，整条街都在崩，封锁线外的警察一波一波赶过来，一波一波填了进去。",
+      "spoken": "这一夜，整条街都在崩，封锁线外的警察一波一波赶过来，一波一波填了进去。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g090.wav",
+      "start": 416.7153,
+      "duration": 5.2321
+    },
+    {
+      "index": 91,
+      "text": "电话打到警局，那头只剩一个词，再派点人手，再派点人手。",
+      "spoken": "电话打到警局，那头只剩一个词，再派点人手，再派点人手。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g091.wav",
+      "start": 422.0474,
+      "duration": 4.0624
+    },
+    {
+      "index": 92,
+      "text": "玛德攥着罐子上印的电话号码，一个电话打了出去，一级一级往上转。",
+      "spoken": "玛德攥着罐子上印的电话号码，一个电话打了出去，一级一级往上转。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g092.wav",
+      "start": 426.2098,
+      "duration": 4.151
+    },
+    {
+      "index": 93,
+      "text": "深更半夜，电话接通了圣地亚哥一位格洛弗上校，语气平静得像在聊天气。",
+      "spoken": "深更半夜，电话接通了圣地亚哥一位格洛弗上校，语气平静得像在聊天气。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g093.wav",
+      "start": 430.4608,
+      "duration": 5.3274
+    },
+    {
+      "index": 94,
+      "text": "挂了电话，上校向上级汇报，那批丢失的复活节彩蛋找到了，在路易斯维尔。",
+      "spoken": "挂了电话，上校向上级汇报，那批丢失的复活节彩蛋找到了，在路易斯维尔。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g094.wav",
+      "start": 435.8882,
+      "duration": 4.7874
+    },
+    {
+      "index": 95,
+      "text": "坏消息是，蛋已经孵化了，好消息是，应急预案一直都在。",
+      "spoken": "坏消息是，蛋已经孵化了，好消息是，应急预案一直都在。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g095.wav",
+      "start": 440.7757,
+      "duration": 4.063
+    },
+    {
+      "index": 96,
+      "text": "凌晨时分，一枚导弹拖着火光划破夜空。",
+      "spoken": "凌晨时分，一枚导弹拖着火光划破夜空。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g096.wav",
+      "start": 444.9387,
+      "duration": 3.2218
+    },
+    {
+      "index": 97,
+      "text": "轰，蘑菇云从坟场中央升了起来，二十个街区夷为平地。",
+      "spoken": "轰，蘑菇云从坟场中央升了起来，二十个街区夷为平地。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g097.wav",
+      "start": 448.2605,
+      "duration": 4.2216
+    },
+    {
+      "index": 98,
+      "text": "火光里，一个没了半边脸的家伙摇摇晃晃站了起来，嘴里还在喊，侯丽，侯丽。",
+      "spoken": "火光里，一个没了半边脸的家伙摇摇晃晃站了起来，嘴里还在喊，侯丽，侯丽。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g098.wav",
+      "start": 452.5821,
+      "duration": 5.0505
+    },
+    {
+      "index": 99,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g099.wav",
+      "start": 457.7326,
+      "duration": 0.79
+    },
+    {
+      "index": 100,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g100.wav",
+      "start": 458.6226,
+      "duration": 1.883
+    },
+    {
+      "index": 101,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\05-活死人归来\\build\\voice_groups\\trim\\g101.wav",
+      "start": 460.6056,
+      "duration": 0.05
+    }
+  ]
+}

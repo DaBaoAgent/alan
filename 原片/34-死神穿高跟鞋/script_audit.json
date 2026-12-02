@@ -1,0 +1,62 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\34-死神穿高跟鞋\\34-死神穿高跟鞋解说稿.txt",
+  "checked_at": "2026-12-01 10:19:55",
+  "chars": 2650,
+  "sentences": 108,
+  "status": "PASS",
+  "blocking": [],
+  "changes": [],
+  "hints": [
+    {
+      "kind": "高频词组",
+      "phrase": "他说自己",
+      "count": 4
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "看了一眼",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "隐形眼镜",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "话的时候",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "船长老伦",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "那天夜里",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "老巴带着",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "巴带着人",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "老巴带着人",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "那栋房子",
+      "count": 3
+    }
+  ]
+}

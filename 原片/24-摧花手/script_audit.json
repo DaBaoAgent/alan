@@ -1,0 +1,22 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\24-摧花手\\24-摧花手解说稿.txt",
+  "checked_at": "2026-12-01 09:53:43",
+  "chars": 2727,
+  "sentences": 112,
+  "status": "PASS",
+  "blocking": [],
+  "changes": [],
+  "hints": [
+    {
+      "kind": "高频词组",
+      "phrase": "黑雨衣的",
+      "count": 3
+    },
+    {
+      "kind": "高频词组",
+      "phrase": "三个姑娘",
+      "count": 3
+    }
+  ]
+}

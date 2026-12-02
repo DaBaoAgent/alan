@@ -1,0 +1,792 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:97",
+  "duration": 475.181,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 97,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "时装屋打烊了，试衣间的灯还亮着，头牌模特把晚礼服一件件褪下来，只剩贴身的真丝衬裙，",
+      "spoken": "时装屋打烊了，试衣间的灯还亮着，头牌模特把晚礼服一件件褪下来，只剩贴身的真丝衬裙，",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.05
+    },
+    {
+      "index": 2,
+      "text": "端着杯红酒坐在沙发上等相好。",
+      "spoken": "端着杯红酒坐在沙发上等相好。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.15,
+      "duration": 2.3903
+    },
+    {
+      "index": 3,
+      "text": "灯突然灭了，她笑着往后一仰，以为是那人来闹她。",
+      "spoken": "灯突然灭了，她笑着往后一仰，以为是那人来闹她。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g003.wav",
+      "start": 8.6403,
+      "duration": 3.1946
+    },
+    {
+      "index": 4,
+      "text": "黑暗里一双黑手套贴上来，她还想扭头亲一口，尖刺却顺着脖子扎进了肉里。",
+      "spoken": "黑暗里一双黑手套贴上来，她还想扭头亲一口，尖刺却顺着脖子扎进了肉里。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g004.wav",
+      "start": 11.9349,
+      "duration": 5.213
+    },
+    {
+      "index": 5,
+      "text": "等第二天被人发现，红酒和番茄汁混了一地，她连裙子都没穿整齐，就这么嗝屁了。",
+      "spoken": "等第二天被人发现，红酒和番茄汁混了一地，她连裙子都没穿整齐，就这么嗝屁了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g005.wav",
+      "start": 17.2479,
+      "duration": 5.783
+    },
+    {
+      "index": 6,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g006.wav",
+      "start": 23.1309,
+      "duration": 3.1856
+    },
+    {
+      "index": 7,
+      "text": "带来一九六四年上映的意大利铅黄恐怖片《血与黑蕾丝》。",
+      "spoken": "带来一九六四年上映的意大利铅黄恐怖片《血与黑蕾丝》。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g007.wav",
+      "start": 26.4164,
+      "duration": 3.9
+    },
+    {
+      "index": 8,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g008.wav",
+      "start": 30.4164,
+      "duration": 1.216
+    },
+    {
+      "index": 9,
+      "text": "卡司嘛，六个漂亮姑娘配一个黑手套，死法个个不重样。",
+      "spoken": "卡司嘛，六个漂亮姑娘配一个黑手套，死法个个不重样。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g009.wav",
+      "start": 31.7324,
+      "duration": 3.8577
+    },
+    {
+      "index": 10,
+      "text": "老板娘侯丽一身黑衣站在店门口，面无表情地迎着一拨又一拨的警察。",
+      "spoken": "老板娘侯丽一身黑衣站在店门口，面无表情地迎着一拨又一拨的警察。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g010.wav",
+      "start": 35.6901,
+      "duration": 4.8741
+    },
+    {
+      "index": 11,
+      "text": "女伯爵侯丽，老公早些年出了车祸没了，留下她守着这间店和店里这群漂亮姑娘。",
+      "spoken": "女伯爵侯丽，老公早些年出了车祸没了，留下她守着这间店和店里这群漂亮姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g011.wav",
+      "start": 40.6641,
+      "duration": 5.588
+    },
+    {
+      "index": 12,
+      "text": "跟她并肩站着的是她的合伙人玛德，一个永远西装笔挺、说话滴水不漏的男人。",
+      "spoken": "跟她并肩站着的是她的合伙人玛德，一个永远西装笔挺、说话滴水不漏的男人。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g012.wav",
+      "start": 46.3522,
+      "duration": 5.4328
+    },
+    {
+      "index": 13,
+      "text": "老探长带着人把店里的人挨个过堂，头一句话就问，前天夜里店里断电那十来分钟，谁在哪儿。",
+      "spoken": "老探长带着人把店里的人挨个过堂，头一句话就问，前天夜里店里断电那十来分钟，谁在哪儿。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g013.wav",
+      "start": 51.8849,
+      "duration": 5.8431
+    },
+    {
+      "index": 14,
+      "text": "没人答得上来，问起小莉，侯丽说她活泼，就是散漫，爱迟到，没规矩。",
+      "spoken": "没人答得上来，问起小莉，侯丽说她活泼，就是散漫，爱迟到，没规矩。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g014.wav",
+      "start": 57.828,
+      "duration": 5.038
+    },
+    {
+      "index": 15,
+      "text": "倒是旁边有人多嘴，说小莉的相好是这条街上开古董店的法克。",
+      "spoken": "倒是旁边有人多嘴，说小莉的相好是这条街上开古董店的法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g015.wav",
+      "start": 62.966,
+      "duration": 4.1878
+    },
+    {
+      "index": 16,
+      "text": "老探长一查，法克这小子不光倒腾古董，还偷偷吸粉，兜里常年揣着货。",
+      "spoken": "老探长一查，法克这小子不光倒腾古董，还偷偷吸粉，兜里常年揣着货。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g016.wav",
+      "start": 67.2538,
+      "duration": 5.0631
+    },
+    {
+      "index": 17,
+      "text": "法克嘴上说想念小莉，转头又跟小莉同屋的姐妹幂幂好上了。",
+      "spoken": "法克嘴上说想念小莉，转头又跟小莉同屋的姐妹幂幂好上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g017.wav",
+      "start": 72.4169,
+      "duration": 4.0031
+    },
+    {
+      "index": 18,
+      "text": "店里替小莉收拾遗物翻出一个箱子，里面除了首饰，还压着一本日记。",
+      "spoken": "店里替小莉收拾遗物翻出一个箱子，里面除了首饰，还压着一本日记。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g018.wav",
+      "start": 76.52,
+      "duration": 4.4856
+    },
+    {
+      "index": 19,
+      "text": "小莉有个习惯爱记账，谁欠了谁的钱、谁干了什么见不得人的事，她全一笔一笔记在里头。",
+      "spoken": "小莉有个习惯爱记账，谁欠了谁的钱、谁干了什么见不得人的事，她全一笔一笔记在里头。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g019.wav",
+      "start": 81.1056,
+      "duration": 5.806
+    },
+    {
+      "index": 20,
+      "text": "幂幂翻了两页手都在抖，当场放话，这东西明天就交到警局。",
+      "spoken": "幂幂翻了两页手都在抖，当场放话，这东西明天就交到警局。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g020.wav",
+      "start": 87.0116,
+      "duration": 4.0125
+    },
+    {
+      "index": 21,
+      "text": "她先给法克去了个电话透了个风，电话那头声音发虚，说人正犯瘾，求她送点货救急。",
+      "spoken": "她先给法克去了个电话透了个风，电话那头声音发虚，说人正犯瘾，求她送点货救急。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g021.wav",
+      "start": 91.1241,
+      "duration": 6.29
+    },
+    {
+      "index": 22,
+      "text": "幂幂心一软借了车连夜冲出门，她前脚走后脚，同屋的小佩趁乱把那本日记顺走了。",
+      "spoken": "幂幂心一软借了车连夜冲出门，她前脚走后脚，同屋的小佩趁乱把那本日记顺走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g022.wav",
+      "start": 97.5141,
+      "duration": 5.3202
+    },
+    {
+      "index": 23,
+      "text": "那本子里记着小佩自己的丑事，她怀过孩子偷偷做了，还记着她未婚夫谢特欠小莉一屁股债。",
+      "spoken": "那本子里记着小佩自己的丑事，她怀过孩子偷偷做了，还记着她未婚夫谢特欠小莉一屁股债。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g023.wav",
+      "start": 102.9343,
+      "duration": 6.0927
+    },
+    {
+      "index": 24,
+      "text": "古董店里漆黑一片，幂幂推门进去喊了两声法克，没人应。",
+      "spoken": "古董店里漆黑一片，幂幂推门进去喊了两声法克，没人应。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g024.wav",
+      "start": 109.1271,
+      "duration": 4.068
+    },
+    {
+      "index": 25,
+      "text": "她摸黑往里走，刚走到货架后面，身后一双眼睛在黑暗里亮了一下。",
+      "spoken": "她摸黑往里走，刚走到货架后面，身后一双眼睛在黑暗里亮了一下。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g025.wav",
+      "start": 113.2951,
+      "duration": 4.6528
+    },
+    {
+      "index": 26,
+      "text": "一个戴白色无脸面具、扣黑礼帽、披长风衣的身影，从阴影里扑了出来。",
+      "spoken": "一个戴白色无脸面具、扣黑礼帽、披长风衣的身影，从阴影里扑了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g026.wav",
+      "start": 118.0479,
+      "duration": 4.7376
+    },
+    {
+      "index": 27,
+      "text": "那只戴着尖刺黑手套的大手一把捂住她的嘴，噗呲噗呲，一下，两下，三下。",
+      "spoken": "那只戴着尖刺黑手套的大手一把捂住她的嘴，噗呲噗呲，一下，两下，三下。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g027.wav",
+      "start": 122.8855,
+      "duration": 5.7915
+    },
+    {
+      "index": 28,
+      "text": "番茄汁溅了一货架，幂幂连喊都没喊出来，当场嗝屁。",
+      "spoken": "番茄汁溅了一货架，幂幂连喊都没喊出来，当场嗝屁。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g028.wav",
+      "start": 128.7769,
+      "duration": 3.5333
+    },
+    {
+      "index": 29,
+      "text": "杀手把她全身上下连同手包翻了个底朝天找那本日记，没有，日记不在她身上。",
+      "spoken": "杀手把她全身上下连同手包翻了个底朝天找那本日记，没有，日记不在她身上。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g029.wav",
+      "start": 132.4102,
+      "duration": 5.3931
+    },
+    {
+      "index": 30,
+      "text": "第二天法克赶回店里，看见那场面腿都软了，他不敢报警，怕自己吸粉的事儿先露馅。",
+      "spoken": "第二天法克赶回店里，看见那场面腿都软了，他不敢报警，怕自己吸粉的事儿先露馅。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g030.wav",
+      "start": 137.9033,
+      "duration": 5.8126
+    },
+    {
+      "index": 31,
+      "text": "他转头直奔小佩家，正撞上她那未婚夫谢特也在。",
+      "spoken": "他转头直奔小佩家，正撞上她那未婚夫谢特也在。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g031.wav",
+      "start": 143.8159,
+      "duration": 3.4364
+    },
+    {
+      "index": 32,
+      "text": "法克开门见山，说幂幂折在他店里，警察来了头一个怀疑的就是他，要小佩替他做个假证。",
+      "spoken": "法克开门见山，说幂幂折在他店里，警察来了头一个怀疑的就是他，要小佩替他做个假证。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g032.wav",
+      "start": 147.3523,
+      "duration": 6.4099
+    },
+    {
+      "index": 33,
+      "text": "小佩不肯，法克当场翻脸，冷笑一声说那就大家一起完蛋。",
+      "spoken": "小佩不肯，法克当场翻脸，冷笑一声说那就大家一起完蛋。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g033.wav",
+      "start": 153.8622,
+      "duration": 4.0125
+    },
+    {
+      "index": 34,
+      "text": "她男人谢特给小莉签过借条，欠着好几千美金，光凭这一条，他就是送小莉归西的头号嫌疑人。",
+      "spoken": "她男人谢特给小莉签过借条，欠着好几千美金，光凭这一条，他就是送小莉归西的头号嫌疑人。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g034.wav",
+      "start": 157.9747,
+      "duration": 6.5561
+    },
+    {
+      "index": 35,
+      "text": "谢特的脸唰地白了，三个人大眼瞪小眼，谁也没想到更狠的还在后头。",
+      "spoken": "谢特的脸唰地白了，三个人大眼瞪小眼，谁也没想到更狠的还在后头。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g035.wav",
+      "start": 164.6308,
+      "duration": 4.9575
+    },
+    {
+      "index": 36,
+      "text": "当晚小佩一个人在家越想越怕，门铃响了，开门一看是店里暗恋她多年的造型师小马。",
+      "spoken": "当晚小佩一个人在家越想越怕，门铃响了，开门一看是店里暗恋她多年的造型师小马。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g036.wav",
+      "start": 169.6883,
+      "duration": 5.7874
+    },
+    {
+      "index": 37,
+      "text": "小马提着药瓶站在门口，一脸认真地说今晚他哪儿也不去，就在这儿守着她。",
+      "spoken": "小马提着药瓶站在门口，一脸认真地说今晚他哪儿也不去，就在这儿守着她。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g037.wav",
+      "start": 175.5757,
+      "duration": 5.0327
+    },
+    {
+      "index": 38,
+      "text": "小马被她撵走一步三回头，他前脚刚走后脚，走廊尽头一个黑影无声无息摸到了门口。",
+      "spoken": "小马被她撵走一步三回头，他前脚刚走后脚，走廊尽头一个黑影无声无息摸到了门口。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g038.wav",
+      "start": 180.7084,
+      "duration": 6.0484
+    },
+    {
+      "index": 39,
+      "text": "门锁咔哒一声开了，小佩吓得退到墙根，退无可退。",
+      "spoken": "门锁咔哒一声开了，小佩吓得退到墙根，退无可退。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g039.wav",
+      "start": 186.8567,
+      "duration": 3.506
+    },
+    {
+      "index": 40,
+      "text": "那黑影戴着面具一步步逼近，掏出小本子写了几个字举到她面前，上面写的是，日记在哪。",
+      "spoken": "那黑影戴着面具一步步逼近，掏出小本子写了几个字举到她面前，上面写的是，日记在哪。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g040.wav",
+      "start": 190.4627,
+      "duration": 5.866
+    },
+    {
+      "index": 41,
+      "text": "小佩抖着嗓子喊，说那日记她早烧了，那里面记着她的丑事，她哪敢留。",
+      "spoken": "小佩抖着嗓子喊，说那日记她早烧了，那里面记着她的丑事，她哪敢留。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g041.wav",
+      "start": 196.4287,
+      "duration": 4.626
+    },
+    {
+      "index": 42,
+      "text": "面具后面没有一丝动静，半晌，杀手抬手把她打晕，扛起来钻进了夜色里。",
+      "spoken": "面具后面没有一丝动静，半晌，杀手抬手把她打晕，扛起来钻进了夜色里。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g042.wav",
+      "start": 201.1547,
+      "duration": 5.18
+    },
+    {
+      "index": 43,
+      "text": "他把小佩拖到一间废弃屋子的地下室绑在椅子上，一盆凉水泼醒，继续逼问。",
+      "spoken": "他把小佩拖到一间废弃屋子的地下室绑在椅子上，一盆凉水泼醒，继续逼问。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g043.wav",
+      "start": 206.4347,
+      "duration": 5.296
+    },
+    {
+      "index": 44,
+      "text": "小佩心一横，趁他低头翻本子的工夫挣开绳索，一把扯掉了他的面具。",
+      "spoken": "小佩心一横，趁他低头翻本子的工夫挣开绳索，一把扯掉了他的面具。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g044.wav",
+      "start": 211.8307,
+      "duration": 4.4834
+    },
+    {
+      "index": 45,
+      "text": "她张了张嘴想喊，却再也喊不出声，杀手把她往墙角拖，那里立着一只烧得通红的火炉。",
+      "spoken": "她张了张嘴想喊，却再也喊不出声，杀手把她往墙角拖，那里立着一只烧得通红的火炉。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g045.wav",
+      "start": 216.4141,
+      "duration": 5.7863
+    },
+    {
+      "index": 46,
+      "text": "第二天，炉膛里只剩一把灰，小佩就这么没了，连句话都没能留下。",
+      "spoken": "第二天，炉膛里只剩一把灰，小佩就这么没了，连句话都没能留下。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g046.wav",
+      "start": 222.3004,
+      "duration": 4.6828
+    },
+    {
+      "index": 47,
+      "text": "接连折了三个模特，城里炸开了锅，老探长断定凶手就是个见了漂亮姑娘就失控的色魔。",
+      "spoken": "接连折了三个模特，城里炸开了锅，老探长断定凶手就是个见了漂亮姑娘就失控的色魔。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g047.wav",
+      "start": 227.0832,
+      "duration": 6.166
+    },
+    {
+      "index": 48,
+      "text": "而且就在时装屋那群男人堆里，玛德、法克、谢特、小马连同娘娘腔设计师小西，全给扣进了局子。",
+      "spoken": "而且就在时装屋那群男人堆里，玛德、法克、谢特、小马连同娘娘腔设计师小西，全给扣进了局子。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g048.wav",
+      "start": 233.3492,
+      "duration": 7.386
+    },
+    {
+      "index": 49,
+      "text": "局子里五个人吵成一锅粥，谢特喊冤说他有不在场证明，法克缩在角落一个字不敢多说。",
+      "spoken": "局子里五个人吵成一锅粥，谢特喊冤说他有不在场证明，法克缩在角落一个字不敢多说。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g049.wav",
+      "start": 240.8351,
+      "duration": 6.3558
+    },
+    {
+      "index": 50,
+      "text": "小马急得满头大汗，因为警方查到他案发那晚鬼鬼祟祟蹲在小佩家门口。",
+      "spoken": "小马急得满头大汗，因为警方查到他案发那晚鬼鬼祟祟蹲在小佩家门口。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g050.wav",
+      "start": 247.291,
+      "duration": 5.0525
+    },
+    {
+      "index": 51,
+      "text": "他跳起来指着小西的鼻子就咬，一口咬定是他干的，说他这辈子碰不了女人，恨透了女人。",
+      "spoken": "他跳起来指着小西的鼻子就咬，一口咬定是他干的，说他这辈子碰不了女人，恨透了女人。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g051.wav",
+      "start": 252.4435,
+      "duration": 6.0078
+    },
+    {
+      "index": 52,
+      "text": "送去医院一查，他兜里那瓶药全是治癫痫的处方药，小马嫌疑洗清了大半。",
+      "spoken": "送去医院一查，他兜里那瓶药全是治癫痫的处方药，小马嫌疑洗清了大半。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g052.wav",
+      "start": 258.5512,
+      "duration": 4.9318
+    },
+    {
+      "index": 53,
+      "text": "可案子还是没头绪，店里人心惶惶，模特们白天强撑着走秀，晚上连家都不敢回。",
+      "spoken": "可案子还是没头绪，店里人心惶惶，模特们白天强撑着走秀，晚上连家都不敢回。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g053.wav",
+      "start": 263.5831,
+      "duration": 5.052
+    },
+    {
+      "index": 54,
+      "text": "老板娘侯丽倒是镇定，说小莉她们几个是掺和进了不干净的烂事，跟旁人没关系，明天的秀照走。",
+      "spoken": "老板娘侯丽倒是镇定，说小莉她们几个是掺和进了不干净的烂事，跟旁人没关系，明天的秀照走。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g054.wav",
+      "start": 268.735,
+      "duration": 6.228
+    },
+    {
+      "index": 55,
+      "text": "那件本该由小莉穿去走秀的裙子挂在衣架上，谁都不敢碰，最后还是小葛翻个白眼穿上了。",
+      "spoken": "那件本该由小莉穿去走秀的裙子挂在衣架上，谁都不敢碰，最后还是小葛翻个白眼穿上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g055.wav",
+      "start": 275.063,
+      "duration": 5.92
+    },
+    {
+      "index": 56,
+      "text": "那晚小葛一个人开车回乡下的大宅过夜，她不知道后备箱里早就被人塞进了不该有的东西。",
+      "spoken": "那晚小葛一个人开车回乡下的大宅过夜，她不知道后备箱里早就被人塞进了不该有的东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g056.wav",
+      "start": 281.083,
+      "duration": 6.28
+    },
+    {
+      "index": 57,
+      "text": "车子停在庄园门口，她弯腰去后备箱拿行李，小佩那张没了生气的脸正对着她。",
+      "spoken": "车子停在庄园门口，她弯腰去后备箱拿行李，小佩那张没了生气的脸正对着她。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g057.wav",
+      "start": 287.463,
+      "duration": 5.2273
+    },
+    {
+      "index": 58,
+      "text": "小葛吓得一屁股坐在地上，黑暗中背后响起一个阴恻恻的声音，说今晚就是她了。",
+      "spoken": "小葛吓得一屁股坐在地上，黑暗中背后响起一个阴恻恻的声音，说今晚就是她了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g058.wav",
+      "start": 292.7903,
+      "duration": 5.2529
+    },
+    {
+      "index": 59,
+      "text": "一双黑手套从背后捂住了她的口鼻，她拼命蹬腿也挣不脱，手脚渐渐软了下去。",
+      "spoken": "一双黑手套从背后捂住了她的口鼻，她拼命蹬腿也挣不脱，手脚渐渐软了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g059.wav",
+      "start": 298.1432,
+      "duration": 5.2098
+    },
+    {
+      "index": 60,
+      "text": "天亮，管家一声惨叫惊醒了整个庄园，又折一个。",
+      "spoken": "天亮，管家一声惨叫惊醒了整个庄园，又折一个。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g060.wav",
+      "start": 303.4529,
+      "duration": 3.5791
+    },
+    {
+      "index": 61,
+      "text": "老探长看着报告傻了眼，小葛出事那会儿，那五个男人全都锁在局子里，铁打的不在场证明。",
+      "spoken": "老探长看着报告傻了眼，小葛出事那会儿，那五个男人全都锁在局子里，铁打的不在场证明。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g061.wav",
+      "start": 307.1321,
+      "duration": 5.7096
+    },
+    {
+      "index": 62,
+      "text": "凶手不是他们，那会是谁，他只好把人都放了。",
+      "spoken": "凶手不是他们，那会是谁，他只好把人都放了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g062.wav",
+      "start": 312.9417,
+      "duration": 2.9231
+    },
+    {
+      "index": 63,
+      "text": "玛德走出警局拐个弯进了时装屋，反手关上门，两个人沉默半晌终于摊了牌。",
+      "spoken": "玛德走出警局拐个弯进了时装屋，反手关上门，两个人沉默半晌终于摊了牌。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g063.wav",
+      "start": 315.9647,
+      "duration": 5.2131
+    },
+    {
+      "index": 64,
+      "text": "侯丽那位前夫压根不是什么车祸没的，是侯丽和玛德当年合伙做掉的。",
+      "spoken": "侯丽那位前夫压根不是什么车祸没的，是侯丽和玛德当年合伙做掉的。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g064.wav",
+      "start": 321.2778,
+      "duration": 4.6851
+    },
+    {
+      "index": 65,
+      "text": "这桩旧案本该烂在肚子里，偏偏小莉撞破了真相。",
+      "spoken": "这桩旧案本该烂在肚子里，偏偏小莉撞破了真相。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g065.wav",
+      "start": 326.0629,
+      "duration": 3.3516
+    },
+    {
+      "index": 66,
+      "text": "她没有报警，而是选了另一条路，勒索，一次，两次，三次，狮子大开口越要越多。",
+      "spoken": "她没有报警，而是选了另一条路，勒索，一次，两次，三次，狮子大开口越要越多。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g066.wav",
+      "start": 329.5145,
+      "duration": 5.5699
+    },
+    {
+      "index": 67,
+      "text": "玛德忍无可忍，在一个停电的深夜戴上面具穿上风衣，跟上了走秀散场的小莉。",
+      "spoken": "玛德忍无可忍，在一个停电的深夜戴上面具穿上风衣，跟上了走秀散场的小莉。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g067.wav",
+      "start": 335.1844,
+      "duration": 5.6763
+    },
+    {
+      "index": 68,
+      "text": "小莉一没，她那本要命的日记反倒成了新的催命符，谁碰它谁就没命。",
+      "spoken": "小莉一没，她那本要命的日记反倒成了新的催命符，谁碰它谁就没命。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g068.wav",
+      "start": 340.9607,
+      "duration": 4.8046
+    },
+    {
+      "index": 69,
+      "text": "幂幂碰了，没了，小佩偷了，没了，那本日记早被烧成了灰，可凶手不知道还在满世界找它。",
+      "spoken": "幂幂碰了，没了，小佩偷了，没了，那本日记早被烧成了灰，可凶手不知道还在满世界找它。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g069.wav",
+      "start": 345.8653,
+      "duration": 6.626
+    },
+    {
+      "index": 70,
+      "text": "玛德吐了口气说，好在警方现在认准了色魔作案这条线。",
+      "spoken": "玛德吐了口气说，好在警方现在认准了色魔作案这条线。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g070.wav",
+      "start": 352.5913,
+      "duration": 3.9641
+    },
+    {
+      "index": 71,
+      "text": "只要再送走一个把戏做圆，这案子就永远钉牢在邪路上，再也没人翻旧账。",
+      "spoken": "只要再送走一个把戏做圆，这案子就永远钉牢在邪路上，再也没人翻旧账。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g071.wav",
+      "start": 356.6554,
+      "duration": 4.7226
+    },
+    {
+      "index": 72,
+      "text": "玛德压低声音说，她越是不露面越没人怀疑，那最后一单只能由她亲自动手。",
+      "spoken": "玛德压低声音说，她越是不露面越没人怀疑，那最后一单只能由她亲自动手。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g072.wav",
+      "start": 361.478,
+      "duration": 5.14
+    },
+    {
+      "index": 73,
+      "text": "这一晚她换上平底鞋避开所有路灯，摸进了一座公寓。",
+      "spoken": "这一晚她换上平底鞋避开所有路灯，摸进了一座公寓。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g073.wav",
+      "start": 366.718,
+      "duration": 3.5763
+    },
+    {
+      "index": 74,
+      "text": "浴缸里模特小桃正泡着澡哼着歌，水流声哗哗的，盖住了脚步声。",
+      "spoken": "浴缸里模特小桃正泡着澡哼着歌，水流声哗哗的，盖住了脚步声。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g074.wav",
+      "start": 370.3943,
+      "duration": 4.5592
+    },
+    {
+      "index": 75,
+      "text": "等小桃察觉已经晚了，侯丽一把把她的脑袋按进了水里。",
+      "spoken": "等小桃察觉已经晚了，侯丽一把把她的脑袋按进了水里。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g075.wav",
+      "start": 375.0535,
+      "duration": 3.708
+    },
+    {
+      "index": 76,
+      "text": "侯丽把面具、礼帽、长风衣一件件摆在小桃身边，摆成一个畏罪现场。",
+      "spoken": "侯丽把面具、礼帽、长风衣一件件摆在小桃身边，摆成一个畏罪现场。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g076.wav",
+      "start": 378.8615,
+      "duration": 4.6259
+    },
+    {
+      "index": 77,
+      "text": "远远看去，活脱脱就是小桃这个连环杀手眼看败露，自己在浴室里了断了，案子该结了吧。",
+      "spoken": "远远看去，活脱脱就是小桃这个连环杀手眼看败露，自己在浴室里了断了，案子该结了吧。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g077.wav",
+      "start": 383.5875,
+      "duration": 5.6218
+    },
+    {
+      "index": 78,
+      "text": "侯丽正要开门溜走，门外擂鼓似的砸门声响起来，是警察，来得比预想快得多。",
+      "spoken": "侯丽正要开门溜走，门外擂鼓似的砸门声响起来，是警察，来得比预想快得多。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g078.wav",
+      "start": 389.3092,
+      "duration": 5.2026
+    },
+    {
+      "index": 79,
+      "text": "她慌不择路翻出二楼的窗想踩着窗台溜下去，脚下一滑整个人栽了下去。",
+      "spoken": "她慌不择路翻出二楼的窗想踩着窗台溜下去，脚下一滑整个人栽了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g079.wav",
+      "start": 394.6118,
+      "duration": 5.2102
+    },
+    {
+      "index": 80,
+      "text": "二楼窗下一顶支棱着的遮阳棚兜住了她，棚布被她砸了个大窟窿，侯丽捡回一条命。",
+      "spoken": "二楼窗下一顶支棱着的遮阳棚兜住了她，棚布被她砸了个大窟窿，侯丽捡回一条命。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g080.wav",
+      "start": 399.9221,
+      "duration": 5.1761
+    },
+    {
+      "index": 81,
+      "text": "玛德今晚偏偏不在，他早算准了警察会来，早算准了，她会翻那扇窗。",
+      "spoken": "玛德今晚偏偏不在，他早算准了警察会来，早算准了，她会翻那扇窗。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g081.wav",
+      "start": 405.1982,
+      "duration": 4.5158
+    },
+    {
+      "index": 82,
+      "text": "她要真摔没了，所有人都会以为她就是那个畏罪自尽的凶手，案子就地了结，真相再没人知道。",
+      "spoken": "她要真摔没了，所有人都会以为她就是那个畏罪自尽的凶手，案子就地了结，真相再没人知道。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g082.wav",
+      "start": 409.814,
+      "duration": 6.4913
+    },
+    {
+      "index": 83,
+      "text": "而玛德早就哄着她秘密领了证，她这一走，这家产、这店面、这钱全是他一个人的。",
+      "spoken": "而玛德早就哄着她秘密领了证，她这一走，这家产、这店面、这钱全是他一个人的。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g083.wav",
+      "start": 416.4054,
+      "duration": 5.4619
+    },
+    {
+      "index": 84,
+      "text": "侯丽挣扎着爬起来，浑身是伤，一步一步走回了时装屋。",
+      "spoken": "侯丽挣扎着爬起来，浑身是伤，一步一步走回了时装屋。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g084.wav",
+      "start": 421.9672,
+      "duration": 3.6424
+    },
+    {
+      "index": 85,
+      "text": "办公室里玛德正哼着小曲翻她的抽屉，珠宝首饰一件件往怀里揣，准备跑路。",
+      "spoken": "办公室里玛德正哼着小曲翻她的抽屉，珠宝首饰一件件往怀里揣，准备跑路。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g085.wav",
+      "start": 425.7096,
+      "duration": 5.2922
+    },
+    {
+      "index": 86,
+      "text": "门开了，玛德抬头，手停在半空，脸上全是见了鬼的表情。",
+      "spoken": "门开了，玛德抬头，手停在半空，脸上全是见了鬼的表情。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g086.wav",
+      "start": 431.1018,
+      "duration": 4.0281
+    },
+    {
+      "index": 87,
+      "text": "侯丽扶着门框站在门口，浑身狼狈，眼神却冷得像冰。",
+      "spoken": "侯丽扶着门框站在门口，浑身狼狈，眼神却冷得像冰。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g087.wav",
+      "start": 435.23,
+      "duration": 3.8
+    },
+    {
+      "index": 88,
+      "text": "玛德挤出笑迎上去，说她没事就好，他这颗心总算落了地。",
+      "spoken": "玛德挤出笑迎上去，说她没事就好，他这颗心总算落了地。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g088.wav",
+      "start": 439.13,
+      "duration": 4.1139
+    },
+    {
+      "index": 89,
+      "text": "侯丽一抬手挡开他，一字一句把话挑明，说她全明白了。",
+      "spoken": "侯丽一抬手挡开他，一字一句把话挑明，说她全明白了。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g089.wav",
+      "start": 443.3439,
+      "duration": 3.6617
+    },
+    {
+      "index": 90,
+      "text": "他娶她是为了她的房子、她的店、她的钱，他爱的是她的一切，独独不是她。",
+      "spoken": "他娶她是为了她的房子、她的店、她的钱，他爱的是她的一切，独独不是她。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g090.wav",
+      "start": 447.1056,
+      "duration": 5.2232
+    },
+    {
+      "index": 91,
+      "text": "今晚那扇窗，也是他早就算好的，玛德脸上的笑一寸一寸僵住。",
+      "spoken": "今晚那扇窗，也是他早就算好的，玛德脸上的笑一寸一寸僵住。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g091.wav",
+      "start": 452.4288,
+      "duration": 4.6583
+    },
+    {
+      "index": 92,
+      "text": "她没给他扑上来的机会，反手一击又快又狠，玛德闷哼一声摔在了地板上。",
+      "spoken": "她没给他扑上来的机会，反手一击又快又狠，玛德闷哼一声摔在了地板上。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g092.wav",
+      "start": 457.1871,
+      "duration": 5.0428
+    },
+    {
+      "index": 93,
+      "text": "侯丽居高临下看了他最后一眼，拿起电话拨通了警局，报了名字，报了地址。",
+      "spoken": "侯丽居高临下看了他最后一眼，拿起电话拨通了警局，报了名字，报了地址。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g093.wav",
+      "start": 462.3298,
+      "duration": 5.0209
+    },
+    {
+      "index": 94,
+      "text": "她放下电话靠着玛德滑坐在地上，整个人再没了力气，窗外警笛声由远及近。",
+      "spoken": "她放下电话靠着玛德滑坐在地上，整个人再没了力气，窗外警笛声由远及近。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g094.wav",
+      "start": 467.4507,
+      "duration": 5.0584
+    },
+    {
+      "index": 95,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g095.wav",
+      "start": 472.6091,
+      "duration": 0.7476
+    },
+    {
+      "index": 96,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g096.wav",
+      "start": 473.4567,
+      "duration": 1.574
+    },
+    {
+      "index": 97,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\01-血与黑蕾丝\\build\\voice_groups\\trim\\g097.wav",
+      "start": 475.1307,
+      "duration": 0.05
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:111",
+  "duration": 478.614,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 111,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "夜店的灯一暗，那个穿黑风衣的女人把女医生抵在吧台边，一杯红酒递到她唇边，",
+      "spoken": "夜店的灯一暗，那个穿黑风衣的女人把女医生抵在吧台边，一杯红酒递到她唇边，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 5.4931
+    },
+    {
+      "index": 2,
+      "text": "两个人贴得连呼吸都搅在一起。",
+      "spoken": "两个人贴得连呼吸都搅在一起。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g002.wav",
+      "start": 5.5931,
+      "duration": 1.998
+    },
+    {
+      "index": 3,
+      "text": "后巷的墙根下还留着上一夜的味道，谁都当这是一桩艳遇。",
+      "spoken": "后巷的墙根下还留着上一夜的味道，谁都当这是一桩艳遇。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g003.wav",
+      "start": 7.6911,
+      "duration": 3.63
+    },
+    {
+      "index": 4,
+      "text": "第二天清早，女医生在那间公寓里撞见一个一夜老了几十岁的男人，",
+      "spoken": "第二天清早，女医生在那间公寓里撞见一个一夜老了几十岁的男人，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g004.wav",
+      "start": 11.4211,
+      "duration": 4.378
+    },
+    {
+      "index": 5,
+      "text": "回头又见风衣女人倚在门边冲她笑。",
+      "spoken": "回头又见风衣女人倚在门边冲她笑。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g005.wav",
+      "start": 15.8991,
+      "duration": 2.436
+    },
+    {
+      "index": 6,
+      "text": "再往那间房里看，昨夜还温着的那张床上，已经躺了个彻底凉透的人，嗝屁得一点动静都没有。",
+      "spoken": "再往那间房里看，昨夜还温着的那张床上，已经躺了个彻底凉透的人，嗝屁得一点动静都没有。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g006.wav",
+      "start": 18.4351,
+      "duration": 5.8812
+    },
+    {
+      "index": 7,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g007.wav",
+      "start": 24.4163,
+      "duration": 2.826
+    },
+    {
+      "index": 8,
+      "text": "带来一九八三年上映的美英合拍哥特吸血鬼片《千年血后》。",
+      "spoken": "带来一九八三年上映的美英合拍哥特吸血鬼片《千年血后》。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g008.wav",
+      "start": 27.3423,
+      "duration": 3.908
+    },
+    {
+      "index": 9,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g009.wav",
+      "start": 31.3503,
+      "duration": 1.2975
+    },
+    {
+      "index": 10,
+      "text": "卡司嘛，德纳芙配萨兰登，一冷一热撞出火花。",
+      "spoken": "卡司嘛，德纳芙配萨兰登，一冷一热撞出火花。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g010.wav",
+      "start": 32.7478,
+      "duration": 3.4126
+    },
+    {
+      "index": 11,
+      "text": "先别急着对号入座，这栋公寓里的旧事，可比这场艳遇早了上千年。",
+      "spoken": "先别急着对号入座，这栋公寓里的旧事，可比这场艳遇早了上千年。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g011.wav",
+      "start": 36.2604,
+      "duration": 4.646
+    },
+    {
+      "index": 12,
+      "text": "镜头拉开，八十年代的纽约，一座夜店烟雾缭绕，台上哥特乐队的主唱正吼得撕心裂肺。",
+      "spoken": "镜头拉开，八十年代的纽约，一座夜店烟雾缭绕，台上哥特乐队的主唱正吼得撕心裂肺。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g012.wav",
+      "start": 41.0064,
+      "duration": 6.2331
+    },
+    {
+      "index": 13,
+      "text": "舞池边，侯丽端着酒杯冷眼扫着全场，她身边站着她男人玛德，黑风衣，一张脸白得发光，",
+      "spoken": "舞池边，侯丽端着酒杯冷眼扫着全场，她身边站着她男人玛德，黑风衣，一张脸白得发光，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g013.wav",
+      "start": 47.3395,
+      "duration": 6.6487
+    },
+    {
+      "index": 14,
+      "text": "病态又优雅。",
+      "spoken": "病态又优雅。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g014.wav",
+      "start": 54.0882,
+      "duration": 1.05
+    },
+    {
+      "index": 15,
+      "text": "侯丽看中了一对年轻情侣，朝那小伙子举了举杯。",
+      "spoken": "侯丽看中了一对年轻情侣，朝那小伙子举了举杯。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g015.wav",
+      "start": 55.2382,
+      "duration": 3.3086
+    },
+    {
+      "index": 16,
+      "text": "天上掉的馅饼哪有不要的，两个人屁颠屁颠跟回了那栋公寓。",
+      "spoken": "天上掉的馅饼哪有不要的，两个人屁颠屁颠跟回了那栋公寓。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g016.wav",
+      "start": 58.6468,
+      "duration": 4.09
+    },
+    {
+      "index": 17,
+      "text": "公寓里白鸽扑棱棱地飞，烛火摇曳，大提琴声低低地响。",
+      "spoken": "公寓里白鸽扑棱棱地飞，烛火摇曳，大提琴声低低地响。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g017.wav",
+      "start": 62.8368,
+      "duration": 4.4039
+    },
+    {
+      "index": 18,
+      "text": "侯丽解开衣领，露出脖子上那枚金色的十字吊坠，坠子是带刃的。",
+      "spoken": "侯丽解开衣领，露出脖子上那枚金色的十字吊坠，坠子是带刃的。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g018.wav",
+      "start": 67.3407,
+      "duration": 4.5766
+    },
+    {
+      "index": 19,
+      "text": "她凑过去，在小伙子脖颈上落下一个吻，十字坠子跟着寒光一闪。",
+      "spoken": "她凑过去，在小伙子脖颈上落下一个吻，十字坠子跟着寒光一闪。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g019.wav",
+      "start": 72.0173,
+      "duration": 4.4031
+    },
+    {
+      "index": 20,
+      "text": "噗呲，番茄汁喷了她一手，小伙子喉咙一凉，人就软了下去。",
+      "spoken": "噗呲，番茄汁喷了她一手，小伙子喉咙一凉，人就软了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g020.wav",
+      "start": 76.5204,
+      "duration": 4.1531
+    },
+    {
+      "index": 21,
+      "text": "那边，玛德也把姑娘伺候妥当了，手法一样干脆。",
+      "spoken": "那边，玛德也把姑娘伺候妥当了，手法一样干脆。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g021.wav",
+      "start": 80.7735,
+      "duration": 3.6731
+    },
+    {
+      "index": 22,
+      "text": "两具热乎的身体拖进地下室，塞进焚化炉，轰隆隆一把火，烧成青烟。",
+      "spoken": "两具热乎的身体拖进地下室，塞进焚化炉，轰隆隆一把火，烧成青烟。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g022.wav",
+      "start": 84.5465,
+      "duration": 4.9034
+    },
+    {
+      "index": 23,
+      "text": "第二天，这夫妻俩照样人模人样地出门，去给学生们上音乐课。",
+      "spoken": "第二天，这夫妻俩照样人模人样地出门，去给学生们上音乐课。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g023.wav",
+      "start": 89.5499,
+      "duration": 4.073
+    },
+    {
+      "index": 24,
+      "text": "好家伙，这俩哪是什么音乐老师，分明是两条披着人皮的狼。",
+      "spoken": "好家伙，这俩哪是什么音乐老师，分明是两条披着人皮的狼。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g024.wav",
+      "start": 93.7229,
+      "duration": 4.5852
+    },
+    {
+      "index": 25,
+      "text": "这位女主人真名叫米丽安，咱们按老规矩叫她侯丽，她身边那位约翰，咱们叫他玛德。",
+      "spoken": "这位女主人真名叫米丽安，咱们按老规矩叫她侯丽，她身边那位约翰，咱们叫他玛德。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g025.wav",
+      "start": 98.4081,
+      "duration": 5.4825
+    },
+    {
+      "index": 26,
+      "text": "侯丽是打古埃及一路活下来的老妖怪，什么王朝更迭、瘟疫战乱，她都是冷眼旁观的看客。",
+      "spoken": "侯丽是打古埃及一路活下来的老妖怪，什么王朝更迭、瘟疫战乱，她都是冷眼旁观的看客。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g026.wav",
+      "start": 103.9906,
+      "duration": 6.0031
+    },
+    {
+      "index": 27,
+      "text": "几千年里，她一直物色好看的人带回身边，喂他们自己的血，许诺他们永生。",
+      "spoken": "几千年里，她一直物色好看的人带回身边，喂他们自己的血，许诺他们永生。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g027.wav",
+      "start": 110.0937,
+      "duration": 4.9229
+    },
+    {
+      "index": 28,
+      "text": "可这永生是打了折扣的，她那些情人一个接一个，活到两百来岁就开始肉眼可见地垮掉。",
+      "spoken": "可这永生是打了折扣的，她那些情人一个接一个，活到两百来岁就开始肉眼可见地垮掉。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g028.wav",
+      "start": 115.1166,
+      "duration": 5.6832
+    },
+    {
+      "index": 29,
+      "text": "最后都被她送上了阁楼，一屋子棺材，每一口里都躺着一位她爱过的男人。",
+      "spoken": "最后都被她送上了阁楼，一屋子棺材，每一口里都躺着一位她爱过的男人。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g029.wav",
+      "start": 120.8998,
+      "duration": 4.5015
+    },
+    {
+      "index": 30,
+      "text": "玛德是她两百年前在十八世纪的巴黎勾上的，那时候他是个拉大提琴的才子。",
+      "spoken": "玛德是她两百年前在十八世纪的巴黎勾上的，那时候他是个拉大提琴的才子。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g030.wav",
+      "start": 125.5012,
+      "duration": 5.1216
+    },
+    {
+      "index": 31,
+      "text": "跟了侯丽两百年，玛德最近也开始不对劲了。",
+      "spoken": "跟了侯丽两百年，玛德最近也开始不对劲了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g031.wav",
+      "start": 130.7229,
+      "duration": 2.6259
+    },
+    {
+      "index": 32,
+      "text": "先是睡不着，整夜整夜睁着眼，听侯丽在楼下跟白鸽说话。",
+      "spoken": "先是睡不着，整夜整夜睁着眼，听侯丽在楼下跟白鸽说话。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g032.wav",
+      "start": 133.4487,
+      "duration": 4.0715
+    },
+    {
+      "index": 33,
+      "text": "再往后，某天早上他对镜梳头，发现鬓角多了几根白发，他没当回事。",
+      "spoken": "再往后，某天早上他对镜梳头，发现鬓角多了几根白发，他没当回事。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g033.wav",
+      "start": 137.6202,
+      "duration": 4.756
+    },
+    {
+      "index": 34,
+      "text": "第二天鱼尾纹爬上眼角，第三天手背上的皮肤开始打褶，几天工夫，",
+      "spoken": "第二天鱼尾纹爬上眼角，第三天手背上的皮肤开始打褶，几天工夫，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g034.wav",
+      "start": 142.4762,
+      "duration": 5.2519
+    },
+    {
+      "index": 35,
+      "text": "一个正当盛年的男人活活老了几十岁。",
+      "spoken": "一个正当盛年的男人活活老了几十岁。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g035.wav",
+      "start": 147.8281,
+      "duration": 2.681
+    },
+    {
+      "index": 36,
+      "text": "玛德懂了，侯丽当年许诺的永生骗了他一半，命是留下了，青春留不住。",
+      "spoken": "玛德懂了，侯丽当年许诺的永生骗了他一半，命是留下了，青春留不住。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g036.wav",
+      "start": 150.6091,
+      "duration": 4.4729
+    },
+    {
+      "index": 37,
+      "text": "他急了，听说城里有个专研究衰老的女医生，就找上了门。",
+      "spoken": "他急了，听说城里有个专研究衰老的女医生，就找上了门。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g037.wav",
+      "start": 155.182,
+      "duration": 3.6831
+    },
+    {
+      "index": 38,
+      "text": "这位女医生就是幂幂，睡眠与衰老研究中心的一把好手。",
+      "spoken": "这位女医生就是幂幂，睡眠与衰老研究中心的一把好手。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g038.wav",
+      "start": 158.9651,
+      "duration": 3.579
+    },
+    {
+      "index": 39,
+      "text": "她平时带着男朋友法克、同事老查，拿猴子做加速衰老的实验。",
+      "spoken": "她平时带着男朋友法克、同事老查，拿猴子做加速衰老的实验。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g039.wav",
+      "start": 162.6441,
+      "duration": 4.2275
+    },
+    {
+      "index": 40,
+      "text": "玛德去那天，幂幂正忙，护士进来嘀咕，说来了个怪病人，连年龄都不肯报。",
+      "spoken": "玛德去那天，幂幂正忙，护士进来嘀咕，说来了个怪病人，连年龄都不肯报。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g040.wav",
+      "start": 166.9716,
+      "duration": 4.6644
+    },
+    {
+      "index": 41,
+      "text": "玛德坐在候诊室等着，那二十分钟在别人眼里是一瞬，在他身上像过了一个世纪。",
+      "spoken": "玛德坐在候诊室等着，那二十分钟在别人眼里是一瞬，在他身上像过了一个世纪。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g041.wav",
+      "start": 171.7359,
+      "duration": 5.3099
+    },
+    {
+      "index": 42,
+      "text": "皱纹一层压着一层往他脸上爬，头发一寸一寸白下去。",
+      "spoken": "皱纹一层压着一层往他脸上爬，头发一寸一寸白下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g042.wav",
+      "start": 177.1458,
+      "duration": 3.4546
+    },
+    {
+      "index": 43,
+      "text": "等幂幂出来见人，眼前这位已经是个风烛残年的老头子。",
+      "spoken": "等幂幂出来见人，眼前这位已经是个风烛残年的老头子。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g043.wav",
+      "start": 180.7004,
+      "duration": 4.003
+    },
+    {
+      "index": 44,
+      "text": "幂幂当他脑子有病，说的话一个字都不信，敷衍两句就要送客。",
+      "spoken": "幂幂当他脑子有病，说的话一个字都不信，敷衍两句就要送客。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g044.wav",
+      "start": 184.8034,
+      "duration": 4.357
+    },
+    {
+      "index": 45,
+      "text": "玛德急了，扯着嗓子喊，说自己身体里流着不干净的血，正以肉眼可见的速度烂下去，求她救救他。",
+      "spoken": "玛德急了，扯着嗓子喊，说自己身体里流着不干净的血，正以肉眼可见的速度烂下去，求她救救他。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g045.wav",
+      "start": 189.2604,
+      "duration": 6.2427
+    },
+    {
+      "index": 46,
+      "text": "玛德跌跌撞撞走到门口，一回头，幂幂才看清，那副背影已经佝偻得像个小老头。",
+      "spoken": "玛德跌跌撞撞走到门口，一回头，幂幂才看清，那副背影已经佝偻得像个小老头。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g046.wav",
+      "start": 195.6032,
+      "duration": 5.8129
+    },
+    {
+      "index": 47,
+      "text": "她追出去想帮忙，玛德自尊心作祟，一把甩开她的手，头也不回走了。",
+      "spoken": "她追出去想帮忙，玛德自尊心作祟，一把甩开她的手，头也不回走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g047.wav",
+      "start": 201.516,
+      "duration": 4.6432
+    },
+    {
+      "index": 48,
+      "text": "玛德灰溜溜地回了家，他实在想不明白，凭什么侯丽就能永远不老。",
+      "spoken": "玛德灰溜溜地回了家，他实在想不明白，凭什么侯丽就能永远不老。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g048.wav",
+      "start": 206.2592,
+      "duration": 4.5435
+    },
+    {
+      "index": 49,
+      "text": "他还有个歪主意，家里有个女学生小爱丽丝，隔三差五来上课，侯丽待她好得出奇。",
+      "spoken": "他还有个歪主意，家里有个女学生小爱丽丝，隔三差五来上课，侯丽待她好得出奇。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g049.wav",
+      "start": 210.9027,
+      "duration": 5.2261
+    },
+    {
+      "index": 50,
+      "text": "玛德心想，侯丽喂我血保我年轻，那我再喝点活人的热血，说不定也能缓过来。",
+      "spoken": "玛德心想，侯丽喂我血保我年轻，那我再喝点活人的热血，说不定也能缓过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g050.wav",
+      "start": 216.2288,
+      "duration": 5.1723
+    },
+    {
+      "index": 51,
+      "text": "玛德把门一关，露出獠牙，把小姑娘拖进了里屋，没一会儿，番茄汁顺着门缝淌了一地。",
+      "spoken": "玛德把门一关，露出獠牙，把小姑娘拖进了里屋，没一会儿，番茄汁顺着门缝淌了一地。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g051.wav",
+      "start": 221.5011,
+      "duration": 5.6043
+    },
+    {
+      "index": 52,
+      "text": "他彻底垮了，跪在侯丽脚边，求她给他个了断。",
+      "spoken": "他彻底垮了，跪在侯丽脚边，求她给他个了断。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g052.wav",
+      "start": 227.2054,
+      "duration": 3.2369
+    },
+    {
+      "index": 53,
+      "text": "侯丽头一回掉了泪，她抱着他哭，说没有用的，这条路没有出口。",
+      "spoken": "侯丽头一回掉了泪，她抱着他哭，说没有用的，这条路没有出口。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g053.wav",
+      "start": 230.5423,
+      "duration": 4.3233
+    },
+    {
+      "index": 54,
+      "text": "当天夜里，玛德在地下室昏了过去，侯丽把他抱起来，一步一步走上阁楼。",
+      "spoken": "当天夜里，玛德在地下室昏了过去，侯丽把他抱起来，一步一步走上阁楼。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g054.wav",
+      "start": 234.9656,
+      "duration": 4.6479
+    },
+    {
+      "index": 55,
+      "text": "她打开一口空棺材，把玛德放进去，盖上盖子。",
+      "spoken": "她打开一口空棺材，把玛德放进去，盖上盖子。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g055.wav",
+      "start": 239.7136,
+      "duration": 3.0141
+    },
+    {
+      "index": 56,
+      "text": "棺材里很快传出压抑的呜咽，跟阁楼里其他棺材的呜咽混在了一起，两百年，到头了。",
+      "spoken": "棺材里很快传出压抑的呜咽，跟阁楼里其他棺材的呜咽混在了一起，两百年，到头了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g056.wav",
+      "start": 242.8277,
+      "duration": 5.686
+    },
+    {
+      "index": 57,
+      "text": "幂幂放不下那个怪病人，顺着线索摸到了那栋公寓，开门的是侯丽，",
+      "spoken": "幂幂放不下那个怪病人，顺着线索摸到了那栋公寓，开门的是侯丽，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g057.wav",
+      "start": 248.6137,
+      "duration": 4.2538
+    },
+    {
+      "index": 58,
+      "text": "一张脸冷艳得没有一丝岁月的痕迹。",
+      "spoken": "一张脸冷艳得没有一丝岁月的痕迹。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g058.wav",
+      "start": 252.9674,
+      "duration": 2.35
+    },
+    {
+      "index": 59,
+      "text": "幂幂问，那位布莱洛克先生，在吗。",
+      "spoken": "幂幂问，那位布莱洛克先生，在吗。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g059.wav",
+      "start": 255.4174,
+      "duration": 2.4574
+    },
+    {
+      "index": 60,
+      "text": "侯丽微微一笑，说我丈夫去瑞士了，一时半会儿回不来。",
+      "spoken": "侯丽微微一笑，说我丈夫去瑞士了，一时半会儿回不来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g060.wav",
+      "start": 257.9748,
+      "duration": 3.536
+    },
+    {
+      "index": 61,
+      "text": "幂幂留了话，说他要是回来请务必联系我，他的病我想再帮他看看。",
+      "spoken": "幂幂留了话，说他要是回来请务必联系我，他的病我想再帮他看看。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g061.wav",
+      "start": 261.6108,
+      "duration": 4.4237
+    },
+    {
+      "index": 62,
+      "text": "没过几天，阿探长找上门问起小爱丽丝的失踪。",
+      "spoken": "没过几天，阿探长找上门问起小爱丽丝的失踪。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g062.wav",
+      "start": 266.1345,
+      "duration": 3.182
+    },
+    {
+      "index": 63,
+      "text": "侯丽一脸无辜，说那姑娘好些天没来上课了，我也正惦记着。",
+      "spoken": "侯丽一脸无辜，说那姑娘好些天没来上课了，我也正惦记着。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g063.wav",
+      "start": 269.4165,
+      "duration": 3.5674
+    },
+    {
+      "index": 64,
+      "text": "又过了些天，幂幂实在坐不住，再一次登门，还是打听约翰。",
+      "spoken": "又过了些天，幂幂实在坐不住，再一次登门，还是打听约翰。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g064.wav",
+      "start": 273.0839,
+      "duration": 3.896
+    },
+    {
+      "index": 65,
+      "text": "侯丽这回没再提瑞士，她只是定定地看着幂幂，看了很久。",
+      "spoken": "侯丽这回没再提瑞士，她只是定定地看着幂幂，看了很久。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g065.wav",
+      "start": 277.0798,
+      "duration": 3.938
+    },
+    {
+      "index": 66,
+      "text": "然后轻轻说了一句，今晚，留下来吧。",
+      "spoken": "然后轻轻说了一句，今晚，留下来吧。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g066.wav",
+      "start": 281.1178,
+      "duration": 2.403
+    },
+    {
+      "index": 67,
+      "text": "音乐，红酒，烛光，侯丽一点一点靠近，幂幂鬼使神差，没有躲开。",
+      "spoken": "音乐，红酒，烛光，侯丽一点一点靠近，幂幂鬼使神差，没有躲开。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g067.wav",
+      "start": 283.6209,
+      "duration": 5.0136
+    },
+    {
+      "index": 68,
+      "text": "再往后的事，你们都懂的原因，艾伦就不细说了。",
+      "spoken": "再往后的事，你们都懂的原因，艾伦就不细说了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g068.wav",
+      "start": 288.7345,
+      "duration": 3.2378
+    },
+    {
+      "index": 69,
+      "text": "只知道那一夜，幂幂的手臂上多了两排浅浅的牙印，侯丽把自己的血渡进了她身体里。",
+      "spoken": "只知道那一夜，幂幂的手臂上多了两排浅浅的牙印，侯丽把自己的血渡进了她身体里。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g069.wav",
+      "start": 292.0723,
+      "duration": 5.198
+    },
+    {
+      "index": 70,
+      "text": "幂幂回了家，法克张罗了一桌子菜，可幂幂看着那盘牛排一阵反胃，一口都咽不下去。",
+      "spoken": "幂幂回了家，法克张罗了一桌子菜，可幂幂看着那盘牛排一阵反胃，一口都咽不下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g070.wav",
+      "start": 297.3703,
+      "duration": 5.3715
+    },
+    {
+      "index": 71,
+      "text": "法克问她那三个多钟头到底去哪儿了，问着问着俩人吵了起来。",
+      "spoken": "法克问她那三个多钟头到底去哪儿了，问着问着俩人吵了起来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g071.wav",
+      "start": 302.8418,
+      "duration": 3.8062
+    },
+    {
+      "index": 72,
+      "text": "夜里，幂幂抱着马桶吐了个昏天黑地。",
+      "spoken": "夜里，幂幂抱着马桶吐了个昏天黑地。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g072.wav",
+      "start": 306.748,
+      "duration": 2.6408
+    },
+    {
+      "index": 73,
+      "text": "第二天，实验室里，老查拿着幂幂的血样，脸色铁青。",
+      "spoken": "第二天，实验室里，老查拿着幂幂的血样，脸色铁青。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g073.wav",
+      "start": 309.4888,
+      "duration": 3.718
+    },
+    {
+      "index": 74,
+      "text": "她血液里多了一种东西，一种不属于人类的血，正一寸一寸吃掉她自己的血。",
+      "spoken": "她血液里多了一种东西，一种不属于人类的血，正一寸一寸吃掉她自己的血。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g074.wav",
+      "start": 313.3068,
+      "duration": 4.5924
+    },
+    {
+      "index": 75,
+      "text": "幂幂慌了，冲到侯丽家，质问她到底对自己做了什么。",
+      "spoken": "幂幂慌了，冲到侯丽家，质问她到底对自己做了什么。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g075.wav",
+      "start": 317.9992,
+      "duration": 3.4921
+    },
+    {
+      "index": 76,
+      "text": "侯丽不装了，说从现在起你是我的人了，你会活很久，久到看着身边人一个个先走。",
+      "spoken": "侯丽不装了，说从现在起你是我的人了，你会活很久，久到看着身边人一个个先走。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g076.wav",
+      "start": 321.5914,
+      "duration": 5.483
+    },
+    {
+      "index": 77,
+      "text": "她还说，第一顿我给你备好了，一个男人晚上就送过来。",
+      "spoken": "她还说，第一顿我给你备好了，一个男人晚上就送过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g077.wav",
+      "start": 327.1744,
+      "duration": 3.52
+    },
+    {
+      "index": 78,
+      "text": "幂幂听得直反胃，一把推开侯丽，吼着说她宁可活活饿着也不碰那种东西。",
+      "spoken": "幂幂听得直反胃，一把推开侯丽，吼着说她宁可活活饿着也不碰那种东西。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g078.wav",
+      "start": 330.7944,
+      "duration": 5.186
+    },
+    {
+      "index": 79,
+      "text": "侯丽也不恼，哄着她扶她到客房躺下，说你睡一觉就都明白了。",
+      "spoken": "侯丽也不恼，哄着她扶她到客房躺下，说你睡一觉就都明白了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g079.wav",
+      "start": 336.0804,
+      "duration": 4.204
+    },
+    {
+      "index": 80,
+      "text": "幂幂蜷在床上浑身发抖，体内那股渴像火一样烧起来，越烧越烈。",
+      "spoken": "幂幂蜷在床上浑身发抖，体内那股渴像火一样烧起来，越烧越烈。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g080.wav",
+      "start": 340.3844,
+      "duration": 4.7649
+    },
+    {
+      "index": 81,
+      "text": "半夜，门开了，进来的是法克，他等不到幂幂回家，一路找到了这栋公寓。",
+      "spoken": "半夜，门开了，进来的是法克，他等不到幂幂回家，一路找到了这栋公寓。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g081.wav",
+      "start": 345.2492,
+      "duration": 4.9424
+    },
+    {
+      "index": 82,
+      "text": "侯丽把他领上楼，指着客房说，你女朋友在里面等你。",
+      "spoken": "侯丽把他领上楼，指着客房说，你女朋友在里面等你。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g082.wav",
+      "start": 350.2916,
+      "duration": 3.5206
+    },
+    {
+      "index": 83,
+      "text": "法克推门进去，还没来得及开口，客房的门砰的一声关上了。",
+      "spoken": "法克推门进去，还没来得及开口，客房的门砰的一声关上了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g083.wav",
+      "start": 353.9122,
+      "duration": 3.8152
+    },
+    {
+      "index": 84,
+      "text": "里面传出一声闷哼，接着是咕咚咕咚吞咽的声音，番茄汁顺着门缝一点一点渗了出来。",
+      "spoken": "里面传出一声闷哼，接着是咕咚咕咚吞咽的声音，番茄汁顺着门缝一点一点渗了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g084.wav",
+      "start": 357.8274,
+      "duration": 5.903
+    },
+    {
+      "index": 85,
+      "text": "天亮，幂幂瘫坐在地上，看着自己的双手，看着躺着的法克，眼泪无声地淌。",
+      "spoken": "天亮，幂幂瘫坐在地上，看着自己的双手，看着躺着的法克，眼泪无声地淌。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g085.wav",
+      "start": 363.8305,
+      "duration": 5.4585
+    },
+    {
+      "index": 86,
+      "text": "她明白了，侯丽没骗她，这就是瘾，一旦开了头就再也戒不掉。",
+      "spoken": "她明白了，侯丽没骗她，这就是瘾，一旦开了头就再也戒不掉。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g086.wav",
+      "start": 369.3889,
+      "duration": 4.1931
+    },
+    {
+      "index": 87,
+      "text": "她不要，她宁可干干净净地了断，也不要变成侯丽阁楼上下一口棺材里的呜咽。",
+      "spoken": "她不要，她宁可干干净净地了断，也不要变成侯丽阁楼上下一口棺材里的呜咽。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g087.wav",
+      "start": 373.682,
+      "duration": 5.208
+    },
+    {
+      "index": 88,
+      "text": "她抹干眼泪走了出去，侯丽迎上来想抱她，安慰说很快你就会忘了这些旧日子。",
+      "spoken": "她抹干眼泪走了出去，侯丽迎上来想抱她，安慰说很快你就会忘了这些旧日子。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g088.wav",
+      "start": 378.99,
+      "duration": 5.1597
+    },
+    {
+      "index": 89,
+      "text": "幂幂也笑了，笑得很甜，她踮起脚搂住侯丽的脖子，亲了上去。",
+      "spoken": "幂幂也笑了，笑得很甜，她踮起脚搂住侯丽的脖子，亲了上去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g089.wav",
+      "start": 384.2497,
+      "duration": 4.428
+    },
+    {
+      "index": 90,
+      "text": "就在侯丽放松警惕的一瞬间，幂幂一把拽下她脖子上那枚带刃的十字坠子，",
+      "spoken": "就在侯丽放松警惕的一瞬间，幂幂一把拽下她脖子上那枚带刃的十字坠子，",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g090.wav",
+      "start": 388.7777,
+      "duration": 4.7095
+    },
+    {
+      "index": 91,
+      "text": "反手往自己脖子上划了下去。",
+      "spoken": "反手往自己脖子上划了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g091.wav",
+      "start": 393.5872,
+      "duration": 1.6949
+    },
+    {
+      "index": 92,
+      "text": "番茄汁顺着锁骨淌下来，幂幂铆足了劲儿箍住侯丽，把嘴贴上她的嘴，逼她咽下自己的血。",
+      "spoken": "番茄汁顺着锁骨淌下来，幂幂铆足了劲儿箍住侯丽，把嘴贴上她的嘴，逼她咽下自己的血。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g092.wav",
+      "start": 395.3821,
+      "duration": 5.796
+    },
+    {
+      "index": 93,
+      "text": "侯丽瞪大了眼睛，她怎么也没想到，幂幂会来这么一手。",
+      "spoken": "侯丽瞪大了眼睛，她怎么也没想到，幂幂会来这么一手。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g093.wav",
+      "start": 401.2781,
+      "duration": 3.5025
+    },
+    {
+      "index": 94,
+      "text": "这一口血，把侯丽攒了几千年的命全给冲垮了。",
+      "spoken": "这一口血，把侯丽攒了几千年的命全给冲垮了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g094.wav",
+      "start": 404.8806,
+      "duration": 3.1141
+    },
+    {
+      "index": 95,
+      "text": "侯丽抱着没了声息的幂幂，跌跌撞撞往阁楼上走，想把她放进那口空棺材里。",
+      "spoken": "侯丽抱着没了声息的幂幂，跌跌撞撞往阁楼上走，想把她放进那口空棺材里。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g095.wav",
+      "start": 408.0948,
+      "duration": 4.7701
+    },
+    {
+      "index": 96,
+      "text": "刚走到楼梯口，轰隆隆一阵响动，阁楼里那些棺材一口接一口，从里头被顶开了。",
+      "spoken": "刚走到楼梯口，轰隆隆一阵响动，阁楼里那些棺材一口接一口，从里头被顶开了。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g096.wav",
+      "start": 412.9649,
+      "duration": 5.3888
+    },
+    {
+      "index": 97,
+      "text": "侯丽几百年来那些睡过去的情人，一个接一个爬了出来，呜咽着朝她涌过来。",
+      "spoken": "侯丽几百年来那些睡过去的情人，一个接一个爬了出来，呜咽着朝她涌过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g097.wav",
+      "start": 418.4537,
+      "duration": 4.8775
+    },
+    {
+      "index": 98,
+      "text": "侯丽被逼到楼梯口的栏杆边，一个踉跄，仰面栽了下去。",
+      "spoken": "侯丽被逼到楼梯口的栏杆边，一个踉跄，仰面栽了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g098.wav",
+      "start": 423.4312,
+      "duration": 3.504
+    },
+    {
+      "index": 99,
+      "text": "半空中，她那张美了几千年的脸以肉眼可见的速度垮塌、干瘪。",
+      "spoken": "半空中，她那张美了几千年的脸以肉眼可见的速度垮塌、干瘪。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g099.wav",
+      "start": 427.0352,
+      "duration": 4.6424
+    },
+    {
+      "index": 100,
+      "text": "她砸在楼下大厅的地板上，尘埃扬起老高，那些爬出棺材的老情人也同一瞬间塌成一地灰。",
+      "spoken": "她砸在楼下大厅的地板上，尘埃扬起老高，那些爬出棺材的老情人也同一瞬间塌成一地灰。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g100.wav",
+      "start": 431.7776,
+      "duration": 6.1193
+    },
+    {
+      "index": 101,
+      "text": "几天后，阿探长再来敲开那扇门，开门的却是个房产中介，正领着人看房。",
+      "spoken": "几天后，阿探长再来敲开那扇门，开门的却是个房产中介，正领着人看房。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g101.wav",
+      "start": 437.9968,
+      "duration": 5.473
+    },
+    {
+      "index": 102,
+      "text": "中介说，房主出国了，房子急着出手。",
+      "spoken": "中介说，房主出国了，房子急着出手。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g102.wav",
+      "start": 443.5698,
+      "duration": 2.8657
+    },
+    {
+      "index": 103,
+      "text": "侯丽和玛德就像从没存在过一样，蒸发了，小爱丽丝的失踪案至今还是桩悬案。",
+      "spoken": "侯丽和玛德就像从没存在过一样，蒸发了，小爱丽丝的失踪案至今还是桩悬案。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g103.wav",
+      "start": 446.5356,
+      "duration": 5.3431
+    },
+    {
+      "index": 104,
+      "text": "镜头一转，伦敦，巴比肯的塔楼，黄昏的阳台上，幂幂一袭白衣完好无损地站着。",
+      "spoken": "镜头一转，伦敦，巴比肯的塔楼，黄昏的阳台上，幂幂一袭白衣完好无损地站着。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g104.wav",
+      "start": 451.9786,
+      "duration": 5.71
+    },
+    {
+      "index": 105,
+      "text": "她身边又多了两张年轻的脸，一左一右依偎着她，那画面像极了当年的侯丽和玛德。",
+      "spoken": "她身边又多了两张年轻的脸，一左一右依偎着她，那画面像极了当年的侯丽和玛德。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g105.wav",
+      "start": 457.7886,
+      "duration": 5.6835
+    },
+    {
+      "index": 106,
+      "text": "而在公寓深处的储藏室里，一口蒙着布的棺材轻轻动了一下。",
+      "spoken": "而在公寓深处的储藏室里，一口蒙着布的棺材轻轻动了一下。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g106.wav",
+      "start": 463.5722,
+      "duration": 3.984
+    },
+    {
+      "index": 107,
+      "text": "棺材里传出一声沙哑的呼唤，一声一声叫着幂幂的名字，是侯丽。",
+      "spoken": "棺材里传出一声沙哑的呼唤，一声一声叫着幂幂的名字，是侯丽。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g107.wav",
+      "start": 467.6561,
+      "duration": 4.296
+    },
+    {
+      "index": 108,
+      "text": "这场永生就像一条锁链，一代一代传了下去，没有人挣脱得开。",
+      "spoken": "这场永生就像一条锁链，一代一代传了下去，没有人挣脱得开。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g108.wav",
+      "start": 472.0521,
+      "duration": 3.85
+    },
+    {
+      "index": 109,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g109.wav",
+      "start": 476.0021,
+      "duration": 0.7313
+    },
+    {
+      "index": 110,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g110.wav",
+      "start": 476.8334,
+      "duration": 1.6311
+    },
+    {
+      "index": 111,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\11-千年血后\\build\\voice_groups\\trim\\g111.wav",
+      "start": 478.5645,
+      "duration": 0.05
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\31-躯干\\31-躯干解说稿.txt",
+  "chars": 2650,
+  "checked_at": "2026-12-01 10:20:01",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "闷响",
+        "read": "mèn xiǎng",
+        "note": "闷 mèn（低沉）",
+        "lines": [
+          77
+        ],
+        "samples": [
+          "肩膀撞了两下，只闷响。"
+        ],
+        "fix": null
+      },
+      {
+        "word": "倒在",
+        "read": "dǎo zài",
+        "note": "倒 dǎo（倒下），不读 dào",
+        "lines": [
+          72,
+          96
+        ],
+        "samples": [
+          "趴在楼梯口，小厄倒在沙发上，幂幂在门",
+          "脚下一软，人被扑倒在床边，手撑在床沿"
+        ],
+        "fix": "摔在"
+      }
+    ],
+    "idiom": [],
+    "rare": [],
+    "names": []
+  },
+  "fix_history": []
+}

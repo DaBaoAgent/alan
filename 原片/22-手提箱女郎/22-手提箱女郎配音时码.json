@@ -1,0 +1,912 @@
+{
+  "preset": "dabao",
+  "voice_id": "dabao",
+  "model": "gpt-sovits-v5turbo",
+  "speed": 1.0,
+  "split": "groups:112",
+  "duration": 484.648,
+  "normalize": [
+    "name_dot_strip",
+    "space_to_comma"
+  ],
+  "groups": 112,
+  "gap_ms": 100,
+  "chunks": [
+    {
+      "index": 1,
+      "text": "罗马老城的夏夜，一个金发姑娘把裙子从肩上滑下来，赤脚踩进浴缸，水声哗哗地漫了半栋楼。",
+      "spoken": "罗马老城的夏夜，一个金发姑娘把裙子从肩上滑下来，赤脚踩进浴缸，水声哗哗地漫了半栋楼。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g001.wav",
+      "start": 0.0,
+      "duration": 6.5286
+    },
+    {
+      "index": 2,
+      "text": "隔着水汽，她看见对面窗里有个女人的身影在挣扎，然后慢慢倒了下去。",
+      "spoken": "隔着水汽，她看见对面窗里有个女人的身影在挣扎，然后慢慢倒了下去。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g002.wav",
+      "start": 6.6286,
+      "duration": 4.6831
+    },
+    {
+      "index": 3,
+      "text": "她裹着浴巾扑到窗边，只看见窗帘还在动。",
+      "spoken": "她裹着浴巾扑到窗边，只看见窗帘还在动。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g003.wav",
+      "start": 11.4117,
+      "duration": 2.7966
+    },
+    {
+      "index": 4,
+      "text": "第二天一早，是她自己沉在自己的浴缸里，水面上浮着一层红，嗝屁得连句求救都没留下。",
+      "spoken": "第二天一早，是她自己沉在自己的浴缸里，水面上浮着一层红，嗝屁得连句求救都没留下。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g004.wav",
+      "start": 14.3083,
+      "duration": 6.0219
+    },
+    {
+      "index": 5,
+      "text": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "spoken": "欢迎回到艾伦的频道，今天艾伦的全网首发。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g005.wav",
+      "start": 20.4302,
+      "duration": 2.78
+    },
+    {
+      "index": 6,
+      "text": "带来一九六三年上映的意大利铅黄电影《手提箱女郎》。",
+      "spoken": "带来一九六三年上映的意大利铅黄电影《手提箱女郎》。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g006.wav",
+      "start": 23.3102,
+      "duration": 3.668
+    },
+    {
+      "index": 7,
+      "text": "本片生肉自翻。",
+      "spoken": "本片生肉自翻。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g007.wav",
+      "start": 27.0782,
+      "duration": 1.09
+    },
+    {
+      "index": 8,
+      "text": "卡司嘛，西班牙美人配美国硬朗小生，雨夜里一站就够。",
+      "spoken": "卡司嘛，西班牙美人配美国硬朗小生，雨夜里一站就够。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g008.wav",
+      "start": 28.2682,
+      "duration": 3.6378
+    },
+    {
+      "index": 9,
+      "text": "侯丽是美国姑娘，金发碧眼，最爱捧着推理小说看到天亮。",
+      "spoken": "侯丽是美国姑娘，金发碧眼，最爱捧着推理小说看到天亮。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g009.wav",
+      "start": 32.006,
+      "duration": 3.918
+    },
+    {
+      "index": 10,
+      "text": "这回她头一回来意大利，拖着那只旧手提箱投奔姨妈，想晒晒地中海的太阳。",
+      "spoken": "这回她头一回来意大利，拖着那只旧手提箱投奔姨妈，想晒晒地中海的太阳。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g010.wav",
+      "start": 36.024,
+      "duration": 5.0617
+    },
+    {
+      "index": 11,
+      "text": "可姨妈病得不轻，全靠药吊着，照顾她的主治医生是罗马小伙玛德，年轻帅气，一见面就行吻手礼，",
+      "spoken": "可姨妈病得不轻，全靠药吊着，照顾她的主治医生是罗马小伙玛德，年轻帅气，一见面就行吻手礼，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g011.wav",
+      "start": 41.1857,
+      "duration": 7.08
+    },
+    {
+      "index": 12,
+      "text": "把侯丽整得脸红。",
+      "spoken": "把侯丽整得脸红。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g012.wav",
+      "start": 48.3657,
+      "duration": 1.2569
+    },
+    {
+      "index": 13,
+      "text": "当天夜里姨妈的心脏病犯了，等侯丽发现，人已经咽了气。",
+      "spoken": "当天夜里姨妈的心脏病犯了，等侯丽发现，人已经咽了气。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g013.wav",
+      "start": 49.7227,
+      "duration": 3.8108
+    },
+    {
+      "index": 14,
+      "text": "侯丽慌了神，披上外套就往外冲，要去医院找玛德报信。",
+      "spoken": "侯丽慌了神，披上外套就往外冲，要去医院找玛德报信。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g014.wav",
+      "start": 53.6334,
+      "duration": 3.7467
+    },
+    {
+      "index": 15,
+      "text": "罗马的夜雨说来就来，把她淋成了落汤鸡，她抄近道穿过西班牙广场，黑灯瞎火，忽然蹿出个抢包的。",
+      "spoken": "罗马的夜雨说来就来，把她淋成了落汤鸡，她抄近道穿过西班牙广场，黑灯瞎火，忽然蹿出个抢包的。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g015.wav",
+      "start": 57.4801,
+      "duration": 6.3633
+    },
+    {
+      "index": 16,
+      "text": "那人一把抢走她的包，还顺手给了她后脑勺一下子，侯丽眼前一黑，栽摔在石阶上。",
+      "spoken": "那人一把抢走她的包，还顺手给了她后脑勺一下子，侯丽眼前一黑，栽摔在石阶上。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g016.wav",
+      "start": 63.9434,
+      "duration": 5.2968
+    },
+    {
+      "index": 17,
+      "text": "不知过了多久，一声尖叫把她惊醒。",
+      "spoken": "不知过了多久，一声尖叫把她惊醒。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g017.wav",
+      "start": 69.3403,
+      "duration": 2.548
+    },
+    {
+      "index": 18,
+      "text": "她晕晕乎乎睁开眼，隔着雨幕，看见不远处一栋楼前，一个女人正被人按着拼命挣扎。",
+      "spoken": "她晕晕乎乎睁开眼，隔着雨幕，看见不远处一栋楼前，一个女人正被人按着拼命挣扎。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g018.wav",
+      "start": 71.9883,
+      "duration": 6.1746
+    },
+    {
+      "index": 19,
+      "text": "紧接着，她看见一个大胡子的男人从女人背上拔出刀，随手一甩，寒光一闪，侯丽眼一黑又晕了过去。",
+      "spoken": "紧接着，她看见一个大胡子的男人从女人背上拔出刀，随手一甩，寒光一闪，侯丽眼一黑又晕了过去。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g019.wav",
+      "start": 78.2629,
+      "duration": 7.2458
+    },
+    {
+      "index": 20,
+      "text": "再醒来，她已经躺进了医院。",
+      "spoken": "再醒来，她已经躺进了医院。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g020.wav",
+      "start": 85.6087,
+      "duration": 1.92
+    },
+    {
+      "index": 21,
+      "text": "她抓着大夫的白大褂就喊，说有人出事了，她看见一个姑娘被捅了，番茄汁流了一地。",
+      "spoken": "她抓着大夫的白大褂就喊，说有人出事了，她看见一个姑娘被捅了，番茄汁流了一地。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g021.wav",
+      "start": 87.6287,
+      "duration": 5.4729
+    },
+    {
+      "index": 22,
+      "text": "结果满屋子人没一个信她，探长晃着脑袋说，姑娘你大老远飞来，姨妈刚走，脑袋上还挨了一闷棍。",
+      "spoken": "结果满屋子人没一个信她，探长晃着脑袋说，姑娘你大老远飞来，姨妈刚走，脑袋上还挨了一闷棍。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g022.wav",
+      "start": 93.2016,
+      "duration": 6.2635
+    },
+    {
+      "index": 23,
+      "text": "侯丽急得直跺脚，说她这辈子滴酒没沾过，她真的看见了。",
+      "spoken": "侯丽急得直跺脚，说她这辈子滴酒没沾过，她真的看见了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g023.wav",
+      "start": 99.5651,
+      "duration": 3.8571
+    },
+    {
+      "index": 24,
+      "text": "姨妈下葬那天，来了个一身黑衣的贵妇，自称幂幂，说是姨妈多年的老朋友，就住在西班牙广场边上。",
+      "spoken": "姨妈下葬那天，来了个一身黑衣的贵妇，自称幂幂，说是姨妈多年的老朋友，就住在西班牙广场边上。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g024.wav",
+      "start": 103.5222,
+      "duration": 6.7414
+    },
+    {
+      "index": 25,
+      "text": "她说话慢条斯理，一看就是大户人家的太太，拉着侯丽的手说自己这两天要出趟远门。",
+      "spoken": "她说话慢条斯理，一看就是大户人家的太太，拉着侯丽的手说自己这两天要出趟远门。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g025.wav",
+      "start": 110.3636,
+      "duration": 5.5883
+    },
+    {
+      "index": 26,
+      "text": "老宅子空着，不如让侯丽搬来住，替她看房子，侯丽正愁没地方待，一口答应了。",
+      "spoken": "老宅子空着，不如让侯丽搬来住，替她看房子，侯丽正愁没地方待，一口答应了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g026.wav",
+      "start": 116.0519,
+      "duration": 5.2516
+    },
+    {
+      "index": 27,
+      "text": "那栋老宅子有个碎嘴的看门大妈。",
+      "spoken": "那栋老宅子有个碎嘴的看门大妈。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g027.wav",
+      "start": 121.4035,
+      "duration": 2.4804
+    },
+    {
+      "index": 28,
+      "text": "侯丽问这宅子为啥空着，大妈压低声说，十年前这楼前出过大事。",
+      "spoken": "侯丽问这宅子为啥空着，大妈压低声说，十年前这楼前出过大事。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g028.wav",
+      "start": 123.9839,
+      "duration": 4.4231
+    },
+    {
+      "index": 29,
+      "text": "住这儿的克雷文家姑娘小艾，就在楼门口被人捅倒。",
+      "spoken": "住这儿的克雷文家姑娘小艾，就在楼门口被人捅倒。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g029.wav",
+      "start": 128.507,
+      "duration": 3.2372
+    },
+    {
+      "index": 30,
+      "text": "侯丽心里咯噔一下，她雨夜看见的那一幕，怎么跟大妈说的这么像。",
+      "spoken": "侯丽心里咯噔一下，她雨夜看见的那一幕，怎么跟大妈说的这么像。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g030.wav",
+      "start": 131.8441,
+      "duration": 4.2629
+    },
+    {
+      "index": 31,
+      "text": "夜里侯丽睡不着，翻老宅的书架，翻出一沓泛黄的旧报纸。",
+      "spoken": "夜里侯丽睡不着，翻老宅的书架，翻出一沓泛黄的旧报纸。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g031.wav",
+      "start": 136.207,
+      "duration": 4.1045
+    },
+    {
+      "index": 32,
+      "text": "头条全是十年前的老案子，罗马出了个字母杀手，专挑年轻姑娘下手，受害者的姓一个挨一个，",
+      "spoken": "头条全是十年前的老案子，罗马出了个字母杀手，专挑年轻姑娘下手，受害者的姓一个挨一个，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g032.wav",
+      "start": 140.4115,
+      "duration": 6.4613
+    },
+    {
+      "index": 33,
+      "text": "按字母表排。",
+      "spoken": "按字母表排。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g033.wav",
+      "start": 146.9728,
+      "duration": 0.908
+    },
+    {
+      "index": 34,
+      "text": "A开头一个，B开头一个，第三个姓克雷文，C开头，就是这家的小艾，杀手送完C就收了手，",
+      "spoken": "A开头一个，B开头一个，第三个姓克雷文，C开头，就是这家的小艾，杀手送完C就收了手，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g034.wav",
+      "start": 147.9808,
+      "duration": 6.4231
+    },
+    {
+      "index": 35,
+      "text": "一晃十年。",
+      "spoken": "一晃十年。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g035.wav",
+      "start": 154.5039,
+      "duration": 0.838
+    },
+    {
+      "index": 36,
+      "text": "侯丽接起来，那头没人说话，只有粗重的喘气声，半晌，一个变了调的声音一字一句地说，D，",
+      "spoken": "侯丽接起来，那头没人说话，只有粗重的喘气声，半晌，一个变了调的声音一字一句地说，D，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g036.wav",
+      "start": 155.4419,
+      "duration": 5.7716
+    },
+    {
+      "index": 37,
+      "text": "下一个是D。",
+      "spoken": "下一个是D。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g037.wav",
+      "start": 161.3135,
+      "duration": 1.0031
+    },
+    {
+      "index": 38,
+      "text": "侯丽后脖颈的汗毛全竖了起来，她姓戴维斯，D开头。",
+      "spoken": "侯丽后脖颈的汗毛全竖了起来，她姓戴维斯，D开头。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g038.wav",
+      "start": 162.4166,
+      "duration": 3.7558
+    },
+    {
+      "index": 39,
+      "text": "侯丽把电话的事讲给玛德听，玛德也上了心，一有空就来陪她。",
+      "spoken": "侯丽把电话的事讲给玛德听，玛德也上了心，一有空就来陪她。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g039.wav",
+      "start": 166.2724,
+      "duration": 4.1154
+    },
+    {
+      "index": 40,
+      "text": "晚上玛德送她回老宅，在门口磨蹭半天，说她一个人在这人生地不熟的罗马，他看着就心疼。",
+      "spoken": "晚上玛德送她回老宅，在门口磨蹭半天，说她一个人在这人生地不熟的罗马，他看着就心疼。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g040.wav",
+      "start": 170.4878,
+      "duration": 6.5726
+    },
+    {
+      "index": 41,
+      "text": "刚进屋，电话又响了，这回电话里的声音让她去一栋空屋子，说到了那儿就知道真相。",
+      "spoken": "刚进屋，电话又响了，这回电话里的声音让她去一栋空屋子，说到了那儿就知道真相。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g041.wav",
+      "start": 177.1604,
+      "duration": 5.9299
+    },
+    {
+      "index": 42,
+      "text": "侯丽壮着胆子去了，推开虚掩的门，屋里黑漆漆的，空无一人。",
+      "spoken": "侯丽壮着胆子去了，推开虚掩的门，屋里黑漆漆的，空无一人。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g042.wav",
+      "start": 183.1903,
+      "duration": 3.9948
+    },
+    {
+      "index": 43,
+      "text": "角落里一台老式录音机咔哒一声自己转了起来，磁带里传出阴恻恻的男声。",
+      "spoken": "角落里一台老式录音机咔哒一声自己转了起来，磁带里传出阴恻恻的男声。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g043.wav",
+      "start": 187.2851,
+      "duration": 4.9325
+    },
+    {
+      "index": 44,
+      "text": "让她别怕，一直走到最后一扇门前，还说她知道得太多了，毕竟她的姓是D开头。",
+      "spoken": "让她别怕，一直走到最后一扇门前，还说她知道得太多了，毕竟她的姓是D开头。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g044.wav",
+      "start": 192.3176,
+      "duration": 5.7156
+    },
+    {
+      "index": 45,
+      "text": "侯丽腿都软了，正要跑，门外传来脚步声，把她堵了个正着，来人正是玛德，他不放心跟了过来。",
+      "spoken": "侯丽腿都软了，正要跑，门外传来脚步声，把她堵了个正着，来人正是玛德，他不放心跟了过来。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g045.wav",
+      "start": 198.1332,
+      "duration": 5.9855
+    },
+    {
+      "index": 46,
+      "text": "两人一查，这空屋子是租出去的，租客的名字叫法克。",
+      "spoken": "两人一查，这空屋子是租出去的，租客的名字叫法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g046.wav",
+      "start": 204.2187,
+      "duration": 3.892
+    },
+    {
+      "index": 47,
+      "text": "侯丽一拍脑门，报纸上见过，就是当年追字母案追到魔怔的那个记者。",
+      "spoken": "侯丽一拍脑门，报纸上见过，就是当年追字母案追到魔怔的那个记者。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g047.wav",
+      "start": 208.2107,
+      "duration": 4.1323
+    },
+    {
+      "index": 48,
+      "text": "隔天傍晚，老宅的门铃响了，门外站着一个胡子拉碴、落魄潦倒的中年男人，自称法克。",
+      "spoken": "隔天傍晚，老宅的门铃响了，门外站着一个胡子拉碴、落魄潦倒的中年男人，自称法克。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g048.wav",
+      "start": 212.443,
+      "duration": 5.5763
+    },
+    {
+      "index": 49,
+      "text": "他说他盯了侯丽好几天，那晚侯丽晕在街边是他先发现的。",
+      "spoken": "他说他盯了侯丽好几天，那晚侯丽晕在街边是他先发现的。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g049.wav",
+      "start": 218.1193,
+      "duration": 4.0157
+    },
+    {
+      "index": 50,
+      "text": "后来警察来了他躲了起来，却亲耳听见她说看见一个女人被捅了。",
+      "spoken": "后来警察来了他躲了起来，却亲耳听见她说看见一个女人被捅了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g050.wav",
+      "start": 222.235,
+      "duration": 4.616
+    },
+    {
+      "index": 51,
+      "text": "就这一句话，法克浑身的血都热了，十年前他查字母案查到倾家荡产，坚信被抓的斯特是冤枉的，",
+      "spoken": "就这一句话，法克浑身的血都热了，十年前他查字母案查到倾家荡产，坚信被抓的斯特是冤枉的，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g051.wav",
+      "start": 226.951,
+      "duration": 6.5131
+    },
+    {
+      "index": 52,
+      "text": "可没人信他。",
+      "spoken": "可没人信他。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g052.wav",
+      "start": 233.5641,
+      "duration": 0.836
+    },
+    {
+      "index": 53,
+      "text": "如今侯丽送上门来，他像抓住救命稻草，非要拉着她一起查，侯丽看他可怜，点头应了。",
+      "spoken": "如今侯丽送上门来，他像抓住救命稻草，非要拉着她一起查，侯丽看他可怜，点头应了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g053.wav",
+      "start": 234.5,
+      "duration": 6.1216
+    },
+    {
+      "index": 54,
+      "text": "侯丽把雨夜看见的细节一股脑倒给法克，她记得那姑娘的脸，记得出事的位置，",
+      "spoken": "侯丽把雨夜看见的细节一股脑倒给法克，她记得那姑娘的脸，记得出事的位置，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g054.wav",
+      "start": 240.7216,
+      "duration": 4.893
+    },
+    {
+      "index": 55,
+      "text": "还记得那个拔刀的大胡子。",
+      "spoken": "还记得那个拔刀的大胡子。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g055.wav",
+      "start": 245.7146,
+      "duration": 1.703
+    },
+    {
+      "index": 56,
+      "text": "法克翻着当年的卷宗越看越皱眉，侯丽看见的现场跟十年前小艾的案子，几乎是同一个地方，",
+      "spoken": "法克翻着当年的卷宗越看越皱眉，侯丽看见的现场跟十年前小艾的案子，几乎是同一个地方，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g056.wav",
+      "start": 247.5177,
+      "duration": 6.126
+    },
+    {
+      "index": 57,
+      "text": "同一种手法。",
+      "spoken": "同一种手法。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g057.wav",
+      "start": 253.7437,
+      "duration": 0.8751
+    },
+    {
+      "index": 58,
+      "text": "第二天，侯丽等不到人，干脆找到法克住的地方，门虚掩着，屋里静得吓人。",
+      "spoken": "第二天，侯丽等不到人，干脆找到法克住的地方，门虚掩着，屋里静得吓人。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g058.wav",
+      "start": 254.7188,
+      "duration": 5.1331
+    },
+    {
+      "index": 59,
+      "text": "打字机上压着一封没打完的认罪遗书，把十年前的三桩案子连同雨夜那桩全认了下来。",
+      "spoken": "打字机上压着一封没打完的认罪遗书，把十年前的三桩案子连同雨夜那桩全认了下来。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g059.wav",
+      "start": 259.9519,
+      "duration": 5.726
+    },
+    {
+      "index": 60,
+      "text": "遗书里还夹着一张侯丽的照片，上头歪歪扭扭写着四个字，下一个是她。",
+      "spoken": "遗书里还夹着一张侯丽的照片，上头歪歪扭扭写着四个字，下一个是她。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g060.wav",
+      "start": 265.7778,
+      "duration": 5.0291
+    },
+    {
+      "index": 61,
+      "text": "侯丽吓得腿一软，可更让她头皮发麻的是，法克本人已经直挺挺躺在里屋，没了气息。",
+      "spoken": "侯丽吓得腿一软，可更让她头皮发麻的是，法克本人已经直挺挺躺在里屋，没了气息。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g061.wav",
+      "start": 270.9069,
+      "duration": 5.4
+    },
+    {
+      "index": 62,
+      "text": "警察来了一看，畏罪自尽，结案。",
+      "spoken": "警察来了一看，畏罪自尽，结案。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g062.wav",
+      "start": 276.4069,
+      "duration": 2.408
+    },
+    {
+      "index": 63,
+      "text": "没几天，报纸又炸了锅，台伯河里浮起一具女尸。",
+      "spoken": "没几天，报纸又炸了锅，台伯河里浮起一具女尸。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g063.wav",
+      "start": 278.9149,
+      "duration": 3.728
+    },
+    {
+      "index": 64,
+      "text": "侯丽被叫去停尸房认尸，只看了一眼，眼泪就下来了，正是那个雨夜她亲眼看着被捅倒的姑娘。",
+      "spoken": "侯丽被叫去停尸房认尸，只看了一眼，眼泪就下来了，正是那个雨夜她亲眼看着被捅倒的姑娘。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g064.wav",
+      "start": 282.7429,
+      "duration": 6.012
+    },
+    {
+      "index": 65,
+      "text": "探长说，这姑娘叫小薇，洗衣房打工的，她爹正是十年前被定罪的那个疯子斯特。",
+      "spoken": "探长说，这姑娘叫小薇，洗衣房打工的，她爹正是十年前被定罪的那个疯子斯特。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g065.wav",
+      "start": 288.855,
+      "duration": 5.6426
+    },
+    {
+      "index": 66,
+      "text": "侯丽心里咯噔一下，替人顶包的斯特，他女儿怎么也出了事。",
+      "spoken": "侯丽心里咯噔一下，替人顶包的斯特，他女儿怎么也出了事。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g066.wav",
+      "start": 294.5976,
+      "duration": 3.868
+    },
+    {
+      "index": 67,
+      "text": "临走时探长拿出个证物袋，里头是颗铜纽扣，说是从女尸攥紧的手心里抠出来的。",
+      "spoken": "临走时探长拿出个证物袋，里头是颗铜纽扣，说是从女尸攥紧的手心里抠出来的。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g067.wav",
+      "start": 298.5656,
+      "duration": 5.9723
+    },
+    {
+      "index": 68,
+      "text": "侯丽盯着它总觉得眼熟，鬼使神差，趁人不注意顺走了。",
+      "spoken": "侯丽盯着它总觉得眼熟，鬼使神差，趁人不注意顺走了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g068.wav",
+      "start": 304.6378,
+      "duration": 3.8129
+    },
+    {
+      "index": 69,
+      "text": "夜里侯丽盯着那颗纽扣越看越眼熟，猛地想起来，搬进老宅第一天，幂幂提过丈夫的书房常年上锁，",
+      "spoken": "夜里侯丽盯着那颗纽扣越看越眼熟，猛地想起来，搬进老宅第一天，幂幂提过丈夫的书房常年上锁，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g069.wav",
+      "start": 308.5507,
+      "duration": 6.6828
+    },
+    {
+      "index": 70,
+      "text": "谁都不让进。",
+      "spoken": "谁都不让进。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g070.wav",
+      "start": 315.3335,
+      "duration": 0.8583
+    },
+    {
+      "index": 71,
+      "text": "幂幂的丈夫是罗马城里有名的精神病学教授，留着大胡子，侯丽管他叫老胡子。",
+      "spoken": "幂幂的丈夫是罗马城里有名的精神病学教授，留着大胡子，侯丽管他叫老胡子。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g071.wav",
+      "start": 316.2917,
+      "duration": 4.9946
+    },
+    {
+      "index": 72,
+      "text": "她越想越不对劲，翻身下床摸到书房门口，门虚掩着。",
+      "spoken": "她越想越不对劲，翻身下床摸到书房门口，门虚掩着。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g072.wav",
+      "start": 321.3864,
+      "duration": 3.6646
+    },
+    {
+      "index": 73,
+      "text": "侯丽正要开口，却看见老胡子缓缓站起身转了过来，四目相对，侯丽如遭雷击。",
+      "spoken": "侯丽正要开口，却看见老胡子缓缓站起身转了过来，四目相对，侯丽如遭雷击。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g073.wav",
+      "start": 325.151,
+      "duration": 5.7125
+    },
+    {
+      "index": 74,
+      "text": "这个老胡子，就是雨夜那个从女人背上拔刀的大胡子。",
+      "spoken": "这个老胡子，就是雨夜那个从女人背上拔刀的大胡子。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g074.wav",
+      "start": 330.9636,
+      "duration": 3.4125
+    },
+    {
+      "index": 75,
+      "text": "还没等她喊出声，老胡子脸色一僵，整个人晃了晃，扑通一声栽摔在地，后背上插着一把刀，",
+      "spoken": "还没等她喊出声，老胡子脸色一僵，整个人晃了晃，扑通一声栽摔在地，后背上插着一把刀，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g075.wav",
+      "start": 334.4761,
+      "duration": 6.19
+    },
+    {
+      "index": 76,
+      "text": "番茄汁洇开一大片。",
+      "spoken": "番茄汁洇开一大片。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g076.wav",
+      "start": 340.7661,
+      "duration": 1.5121
+    },
+    {
+      "index": 77,
+      "text": "侯丽捂着嘴往后退，身后传来一个凉飕飕的声音，侯丽啊侯丽，你可真能折腾。",
+      "spoken": "侯丽捂着嘴往后退，身后传来一个凉飕飕的声音，侯丽啊侯丽，你可真能折腾。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g077.wav",
+      "start": 342.3781,
+      "duration": 5.0231
+    },
+    {
+      "index": 78,
+      "text": "她回头一看，幂幂站在门口，手里握着一把黑洞洞的手枪，正对着她。",
+      "spoken": "她回头一看，幂幂站在门口，手里握着一把黑洞洞的手枪，正对着她。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g078.wav",
+      "start": 347.5012,
+      "duration": 4.5331
+    },
+    {
+      "index": 79,
+      "text": "幂幂说，那姑娘叫小薇，洗衣房打工，老实姑娘一个，可惜她知道得太多了。",
+      "spoken": "幂幂说，那姑娘叫小薇，洗衣房打工，老实姑娘一个，可惜她知道得太多了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g079.wav",
+      "start": 352.1343,
+      "duration": 4.98
+    },
+    {
+      "index": 80,
+      "text": "小薇不是别人，正是斯特的女儿，十年前被当成字母杀手抓走、在疯人院里喊冤喊到咽气的那个斯特。",
+      "spoken": "小薇不是别人，正是斯特的女儿，十年前被当成字母杀手抓走、在疯人院里喊冤喊到咽气的那个斯特。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g080.wav",
+      "start": 357.2143,
+      "duration": 7.0033
+    },
+    {
+      "index": 81,
+      "text": "小薇不知从哪儿翻出真相，晓得她爹是冤枉的，跑来勒索幂幂，要一大笔封口费。",
+      "spoken": "小薇不知从哪儿翻出真相，晓得她爹是冤枉的，跑来勒索幂幂，要一大笔封口费。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g081.wav",
+      "start": 364.3175,
+      "duration": 5.2273
+    },
+    {
+      "index": 82,
+      "text": "幂幂说，钱她有的是，可这世上能守住秘密的只有一种人，没了的人。",
+      "spoken": "幂幂说，钱她有的是，可这世上能守住秘密的只有一种人，没了的人。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g082.wav",
+      "start": 369.6448,
+      "duration": 4.41
+    },
+    {
+      "index": 83,
+      "text": "所以那天雨夜她亲自动手，一刀把小薇送走，让丈夫老胡子拖走尸首扔进台伯河。",
+      "spoken": "所以那天雨夜她亲自动手，一刀把小薇送走，让丈夫老胡子拖走尸首扔进台伯河。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g083.wav",
+      "start": 374.1548,
+      "duration": 5.916
+    },
+    {
+      "index": 84,
+      "text": "谁知半道冒出个意外，台阶上躺着个被打晕的美国姑娘，正正好好把全程看了个满眼。",
+      "spoken": "谁知半道冒出个意外，台阶上躺着个被打晕的美国姑娘，正正好好把全程看了个满眼。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g084.wav",
+      "start": 380.1708,
+      "duration": 5.57
+    },
+    {
+      "index": 85,
+      "text": "没人信的证人，比没有证人还安全。",
+      "spoken": "没人信的证人，比没有证人还安全。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g085.wav",
+      "start": 385.8408,
+      "duration": 2.276
+    },
+    {
+      "index": 86,
+      "text": "于是她将计就计，让老胡子逢人就给侯丽扣帽子，说她是超能力、通灵，重现十年前旧案。",
+      "spoken": "于是她将计就计，让老胡子逢人就给侯丽扣帽子，说她是超能力、通灵，重现十年前旧案。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g086.wav",
+      "start": 388.2168,
+      "duration": 6.4329
+    },
+    {
+      "index": 87,
+      "text": "十年前她爹留下大笔遗产，姐妹俩本该一人一半，可她妹妹小艾嫌她疯，说要送她去精神病院，",
+      "spoken": "十年前她爹留下大笔遗产，姐妹俩本该一人一半，可她妹妹小艾嫌她疯，说要送她去精神病院，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g087.wav",
+      "start": 394.7497,
+      "duration": 6.1085
+    },
+    {
+      "index": 88,
+      "text": "好一个人独吞家产。",
+      "spoken": "好一个人独吞家产。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g088.wav",
+      "start": 400.9582,
+      "duration": 1.3231
+    },
+    {
+      "index": 89,
+      "text": "幂幂恨得牙痒痒，想把我关进去，那我先送你上路。",
+      "spoken": "幂幂恨得牙痒痒，想把我关进去，那我先送你上路。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g089.wav",
+      "start": 402.3813,
+      "duration": 3.2283
+    },
+    {
+      "index": 90,
+      "text": "她先送走一个姓A的姑娘，又送走一个姓B的姑娘，把字母杀手的局铺得严严实实。",
+      "spoken": "她先送走一个姓A的姑娘，又送走一个姓B的姑娘，把字母杀手的局铺得严严实实。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g090.wav",
+      "start": 405.7096,
+      "duration": 5.9329
+    },
+    {
+      "index": 91,
+      "text": "最后一刀落在自己亲妹妹头上，小艾姓克雷文，C开头。",
+      "spoken": "最后一刀落在自己亲妹妹头上，小艾姓克雷文，C开头。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g091.wav",
+      "start": 411.7425,
+      "duration": 4.1239
+    },
+    {
+      "index": 92,
+      "text": "幂幂揣着遗产嫁了人，当她的阔太太，一藏就是十年。",
+      "spoken": "幂幂揣着遗产嫁了人，当她的阔太太，一藏就是十年。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g092.wav",
+      "start": 415.9664,
+      "duration": 3.648
+    },
+    {
+      "index": 93,
+      "text": "侯丽问，那法克呢。",
+      "spoken": "侯丽问，那法克呢。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g093.wav",
+      "start": 419.7144,
+      "duration": 1.3738
+    },
+    {
+      "index": 94,
+      "text": "幂幂说，那个老记者咬着案子不放，追到她家门口来了。",
+      "spoken": "幂幂说，那个老记者咬着案子不放，追到她家门口来了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g094.wav",
+      "start": 421.1882,
+      "duration": 3.488
+    },
+    {
+      "index": 95,
+      "text": "她只能请他吃了顿断头饭，让他写下认罪遗书再送他上路。",
+      "spoken": "她只能请他吃了顿断头饭，让他写下认罪遗书再送他上路。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g095.wav",
+      "start": 424.7762,
+      "duration": 3.97
+    },
+    {
+      "index": 96,
+      "text": "做成畏罪自尽的样子，反正一个落魄记者，谁会在意他是怎么没的。",
+      "spoken": "做成畏罪自尽的样子，反正一个落魄记者，谁会在意他是怎么没的。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g096.wav",
+      "start": 428.8462,
+      "duration": 4.1628
+    },
+    {
+      "index": 97,
+      "text": "侯丽全明白了，她这个目击证人，从头到尾都是幂幂棋盘上的一颗子。",
+      "spoken": "侯丽全明白了，她这个目击证人，从头到尾都是幂幂棋盘上的一颗子。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g097.wav",
+      "start": 433.109,
+      "duration": 4.346
+    },
+    {
+      "index": 98,
+      "text": "幂幂抬起枪口，笑得温温柔柔，侯丽啊，要怪就怪你知道得太多。",
+      "spoken": "幂幂抬起枪口，笑得温温柔柔，侯丽啊，要怪就怪你知道得太多。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g098.wav",
+      "start": 437.555,
+      "duration": 4.9479
+    },
+    {
+      "index": 99,
+      "text": "就在这时，地上传来一声闷响。",
+      "spoken": "就在这时，地上传来一声闷响。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g099.wav",
+      "start": 442.6029,
+      "duration": 2.2031
+    },
+    {
+      "index": 100,
+      "text": "老胡子不知什么时候又睁开了眼，拼着最后一口气，从怀里摸出一把枪，对准了幂幂。",
+      "spoken": "老胡子不知什么时候又睁开了眼，拼着最后一口气，从怀里摸出一把枪，对准了幂幂。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g100.wav",
+      "start": 444.906,
+      "duration": 5.2076
+    },
+    {
+      "index": 101,
+      "text": "砰。",
+      "spoken": "砰。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g101.wav",
+      "start": 450.2135,
+      "duration": 0.2859
+    },
+    {
+      "index": 102,
+      "text": "枪声震得侯丽耳朵嗡嗡响，幂幂难以置信地低头，看着自己胸口洇开的红，慢慢软下去，",
+      "spoken": "枪声震得侯丽耳朵嗡嗡响，幂幂难以置信地低头，看着自己胸口洇开的红，慢慢软下去，",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g102.wav",
+      "start": 450.5995,
+      "duration": 5.55
+    },
+    {
+      "index": 103,
+      "text": "摔在了丈夫身边。",
+      "spoken": "摔在了丈夫身边。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g103.wav",
+      "start": 456.2495,
+      "duration": 1.156
+    },
+    {
+      "index": 104,
+      "text": "老胡子开完这一枪，也再没了动静。",
+      "spoken": "老胡子开完这一枪，也再没了动静。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g104.wav",
+      "start": 457.5055,
+      "duration": 2.488
+    },
+    {
+      "index": 105,
+      "text": "玛德带着警察冲进来的时候，侯丽哇的一声哭了出来。",
+      "spoken": "玛德带着警察冲进来的时候，侯丽哇的一声哭了出来。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g105.wav",
+      "start": 460.0935,
+      "duration": 3.328
+    },
+    {
+      "index": 106,
+      "text": "缓过劲来，玛德说，跟我回美国吧，嫁给我。",
+      "spoken": "缓过劲来，玛德说，跟我回美国吧，嫁给我。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g106.wav",
+      "start": 463.5215,
+      "duration": 3.1239
+    },
+    {
+      "index": 107,
+      "text": "侯丽说，嫁可以，但她有个条件，从今往后不许提凶案，不许看推理小说，不许讨论，更不许瞎想。",
+      "spoken": "侯丽说，嫁可以，但她有个条件，从今往后不许提凶案，不许看推理小说，不许讨论，更不许瞎想。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g107.wav",
+      "start": 466.7454,
+      "duration": 6.6159
+    },
+    {
+      "index": 108,
+      "text": "玛德举起手发誓，说这辈子都不让那两个字脏了她的耳朵。",
+      "spoken": "玛德举起手发誓，说这辈子都不让那两个字脏了她的耳朵。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g108.wav",
+      "start": 473.4612,
+      "duration": 3.8323
+    },
+    {
+      "index": 109,
+      "text": "罗马的阳光洒在两人身上，姑娘拖着她那只旧手提箱，终于要回家了。",
+      "spoken": "罗马的阳光洒在两人身上，姑娘拖着她那只旧手提箱，终于要回家了。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g109.wav",
+      "start": 477.3936,
+      "duration": 4.5119
+    },
+    {
+      "index": 110,
+      "text": "（电影结束。",
+      "spoken": "（电影结束。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g110.wav",
+      "start": 482.0055,
+      "duration": 0.6931
+    },
+    {
+      "index": 111,
+      "text": "我要去遛狗了，白了个白。",
+      "spoken": "我要去遛狗了，白了个白。",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g111.wav",
+      "start": 482.7985,
+      "duration": 1.6998
+    },
+    {
+      "index": 112,
+      "text": "）",
+      "spoken": "）",
+      "file": "D:\\@kaifa\\Alan\\films\\22-手提箱女郎\\build\\voice_groups\\trim\\g112.wav",
+      "start": 484.5983,
+      "duration": 0.05
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "原片",
+  "text": "D:\\@kaifa\\Alan\\原片\\25-灰天鹅绒上的四只苍蝇\\25-灰天鹅绒上的四只苍蝇解说稿.txt",
+  "chars": 2676,
+  "checked_at": "2026-12-01 09:53:43",
+  "status": "PASS",
+  "fixes": [],
+  "spacing": {
+    "converted": 0,
+    "leftover": 0
+  },
+  "dots": [],
+  "blocking": [],
+  "warnings": [],
+  "items": {
+    "polyphone": [
+      {
+        "word": "咽气",
+        "read": "yàn qì",
+        "note": "咽 yàn（断气），不读 yān / yè",
+        "lines": [
+          84,
+          93,
+          110
+        ],
+        "samples": [
+          "那病人的父亲一咽气，症状忽然全没了",
+          "做了个试验，说人咽气前看见的东西会留",
+          "继父一咽气，她的病好了，可"
+        ],
+        "fix": null
+      },
+      {
+        "word": "蒙蒙亮",
+        "read": "méng méng liàng",
+        "note": "蒙 méng（朦胧），不读 mēng",
+        "lines": [
+          40
+        ],
+        "samples": [
+          "起来抽烟，抽到天蒙蒙亮。"
+        ],
+        "fix": null
+      }
+    ],
+    "idiom": [],
+    "rare": [],
+    "names": []
+  },
+  "fix_history": []
+}
