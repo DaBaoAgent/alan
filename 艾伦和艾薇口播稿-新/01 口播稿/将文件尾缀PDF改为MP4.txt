@@ -1,0 +1,15 @@
+---
+type: 资料
+tags: [BaiduSyncdisk]
+source: BaiduSyncdisk
+created: 2026-10-21
+---
+
+# 将文件尾缀PDF改为MP4.txt
+
+- 源文件: `D:\BaiduSyncdisk\3 艾伦和艾薇\艾伦和艾薇解说稿\将文件尾缀PDF改为MP4.txt`
+- 来源: BaiduSyncdisk（nanoMuse 每日同步）
+- 同步时间: 2026-10-21 22:06:32
+
+---
+（空文件）
